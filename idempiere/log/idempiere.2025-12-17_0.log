@@ -1,0 +1,196 @@
+*** 2025-12-17 09:36:30.42 idempiere Log (CLogFile) ***
+09:36:30.418 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+09:36:30.423 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+09:36:30.432-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+09:36:35.479-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:36:35.528-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:36:35.531-----------> EMail.isValid: From is invalid=null [26]
+09:36:35.531-----------> EMail.isValid: From is invalid=null [26]
+09:36:35.543-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+09:36:37.472           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+09:36:38.743-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+09:36:39.213-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+09:36:39.480-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+09:36:41.898-----------> Sysnova_Validator.initialize:  [26]
+09:36:41.957-----------> Sysnova_Validator.initialize:  [26]
+09:37:43.833-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [256]
+09:37:43.839-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [256]
+09:37:43.844-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [256]
+09:37:43.849-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [256]
+09:37:43.868-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [256]
+09:37:43.874-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [256]
+09:37:43.881-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [256]
+09:37:43.886-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [256]
+09:37:43.892-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [256]
+09:37:43.897-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [256]
+09:37:43.902-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [256]
+09:37:43.907-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [256]
+09:37:43.911-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [256]
+09:37:43.916-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [256]
+09:37:43.922-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [256]
+09:37:43.930-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [256]
+09:37:43.934-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [256]
+09:37:43.940-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [256]
+09:37:43.945-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [256]
+09:37:43.949-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [256]
+09:37:43.954-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [256]
+09:37:43.964-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [256]
+09:37:43.969-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [256]
+09:37:43.975-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [256]
+09:37:43.979-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [256]
+09:37:43.984-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [256]
+09:37:43.988-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Cash Bill Receive By Treasury [256]
+09:37:43.994-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [256]
+09:37:43.999-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [256]
+09:37:44.004-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [256]
+09:37:44.009-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Treasury Payment [256]
+09:37:44.013-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Multiple Bill Payment [256]
+09:37:44.020-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [256]
+09:37:44.640-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [256]
+09:38:42.156-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [234]
+09:49:42.416===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [225]
+09:54:07.658===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [226]
+09:56:36.398-----------> AbstractWebApp.sessionDestroyed: Failed to cleanup session [180]
+java.lang.NullPointerException: Cannot invoke "javax.servlet.http.HttpSession.removeAttribute(String)" because the return value of "org.zkoss.zk.ui.Session.getNativeSession()" is null
+	at org.zkoss.zk.ui.http.SessionAgent.remove(SessionAgent.java:43)
+	at org.zkoss.zk.ui.http.SimpleSessionCache.remove(SimpleSessionCache.java:45)
+	at org.zkoss.zk.ui.impl.AbstractWebApp.sessionDestroyed(AbstractWebApp.java:379)
+	at org.zkoss.zk.ui.http.WebManager.sessionDestroyed(WebManager.java:527)
+	at org.zkoss.zk.ui.http.HttpSessionListener23.sessionDestroyed(HttpSessionListener23.java:55)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.lambda$onSessionDestroyed$1(SessionHandler.java:708)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1524)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1511)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.onSessionDestroyed(SessionHandler.java:711)
+	at org.eclipse.jetty.session.AbstractSessionManager.invalidate(AbstractSessionManager.java:816)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.expireAll(DefaultSessionIdManager.java:417)
+	at org.eclipse.jetty.session.AbstractSessionManager.scavenge(AbstractSessionManager.java:1146)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.scavenge(DefaultSessionIdManager.java:452)
+	at org.eclipse.jetty.session.HouseKeeper.scavenge(HouseKeeper.java:237)
+	at org.eclipse.jetty.session.HouseKeeper$Runner.run(HouseKeeper.java:53)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+09:56:36.417-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [177]
+09:56:36.923-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [173]
+09:56:37.434-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [177]
+09:59:09.632-----------> Msg.getMsg: NOT found:  Please Select Forward To. [226]
+09:59:17.408-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>   [226]
+09:59:20.069-----------> Msg.getMsg: NOT found: info [170]
+10:00:29.851-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>  <font color=red size=3><b> N.B. This Document will be Completed. There will be no further way to forward. </b> </font> [177]
+10:00:32.816-----------> Msg.getMsg: NOT found: info [173]
+10:01:04.066-----------> GridTable.saveWarning: FillMandatory - Document Type, Business Partner, Partner Location, Movement Type
+ [173]
+10:01:25.100-----------> GridTable.saveWarning: FillMandatory - Business Partner, Partner Location
+ [177]
+10:03:42.723-----------> MWarehouse.getDefaultLocator: No default locator for Warehouse Dhaka [233]
+10:05:52.340-----------> Msg.getMsg: NOT found: Do you want to delete ? [177]
+10:06:13.476-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000053-Bill Checking,DocNoSequence_ID=0] [177]
+10:06:13.690-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Save successfully. <br> Make sure your printer is ready.</font><br><font size=2 face=verdana> Bill No : BILL800048 is saved.</n> [177]
+10:06:26.305-----------> Msg.getMsg: NOT found: Bill To Be Assigned [383]
+10:06:34.709-----------> Msg.getMsg: NOT found: Bill To Be Assigned [173]
+10:06:38.301-----------> Msg.getMsg: NOT found: Bill To Be Assigned [177]
+10:07:24.803===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [177]
+10:07:58.721===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [173]
+10:08:07.912-----------> Msg.getMsg: NOT found: Bill To Be Assigned [173]
+10:08:12.758-----------> Msg.getMsg: NOT found: Bill To Be Assigned [177]
+10:08:19.137-----------> Msg.getMsg: NOT found: Bill To Be Assigned [177]
+10:08:19.285-----------> Msg.getMsg: NOT found: Assignement Saved Successfully. [177]
+10:08:29.931===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [403]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:444)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+10:10:46.686-----------> Msg.getMsg: NOT found: info [383]
+10:11:38.065-----------> Msg.getMsg: NOT found: info [383]
+10:12:17.748===========> DefaultScriptErrorListener.onEvent: Clients.evalJavascript error! message: Uncaught TypeError: Cannot set properties of undefined (setting 'busy'), stack: TypeError: Cannot set properties of undefined (setting 'busy')
+    at <anonymous>:1:49
+    at <anonymous>:1:57
+    at h (https://172.16.9.76:8444/webui/zkau/web/8ca4fecc/js/zk.wpd:5:110043)
+    at g.globalEval (https://172.16.9.76:8444/webui/zkau/web/8ca4fecc/js/zk.wpd:5:112087)
+    at e.script (https://172.16.9.76:8444/webui/zkau/web/8ca4fecc/js/zk.wpd:5:22798)
+    at l (https://172.16.9.76:8444/webui/zkau/web/8ca4fecc/js/zk.wpd:5:7869)
+    at m (https://172.16.9.76:8444/webui/zkau/web/8ca4fecc/js/zk.wpd:5:9319)
+    at M._doCmds (https://172.16.9.76:8444/webui/zkau/web/8ca4fecc/js/zk.wpd:5:13380)
+    at M.afterResponse (https://172.16.9.76:8444/webui/zkau/web/8ca4fecc/js/zk.wpd:5:19562)
+    at M._onResponseReady (https://172.16.9.76:8444/webui/zkau/web/8ca4fecc/js/zk.wpd:5:17563) [383]
+10:13:37.793-----------> Msg.getMsg: NOT found: Bill To Be Assigned [403]
+10:14:07.389-----------> Msg.getMsg: NOT found: Bill To Be Assigned [403]
+10:14:15.583-----------> Msg.getMsg: NOT found: Bill To Be Assigned [383]
+10:28:13.655===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [430]
+10:32:40.498-----------> Msg.getMsg: NOT found:  Please Select Forward To. [173]
+10:32:45.531-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>   [177]
+10:32:47.072-----------> Msg.getMsg: NOT found: info [173]
+10:34:00.587-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>  <font color=red size=3><b> N.B. This Document will be Completed. There will be no further way to forward. </b> </font> [402]
+10:34:03.783-----------> Msg.getMsg: NOT found: info [402]
+10:34:17.558-----------> Msg.getMsg: NOT found: Bill To Be Assigned [177]
+10:34:30.721===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [173]
+10:34:52.361-----------> Msg.getMsg: NOT found: Bill To Be Assigned [173]
+10:35:31.200-----------> Msg.getMsg: NOT found:  Do you want to save ? [173]
+10:35:32.420-----------> Msg.getMsg: NOT found: Bill To Be Assigned [177]
+10:35:32.662-----------> Msg.getMsg: NOT found: Bill Received Successfully. [177]
+10:35:40.603-----------> Msg.getMsg: NOT found: Bill To Be Assigned [177]
+10:41:32.960===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [173]
+10:42:12.114===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [173]
+10:43:45.428-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [177]
+10:43:45.434-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [177]
+10:43:45.438-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [177]
+10:43:45.442-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [177]
+10:43:45.455-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [177]
+10:43:45.455-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [177]
+10:43:45.455-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [177]
+10:43:45.460-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [177]
+10:43:45.460-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [177]
+10:43:45.460-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [177]
+10:43:45.461-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [177]
+10:43:45.461-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [177]
+10:43:45.461-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [177]
+10:43:45.461-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [177]
+10:43:45.461-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [177]
+10:43:45.461-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [177]
+10:43:45.466-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [177]
+10:43:45.470-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [177]
+10:43:45.475-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [177]
+10:43:45.480-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [177]
+10:43:45.484-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [177]
+10:43:45.489-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [177]
+10:43:45.489-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [177]
+10:43:45.489-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [177]
+10:43:45.494-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [177]
+10:43:45.500-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [177]
+10:43:45.505-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Cash Bill Receive By Treasury [177]
+10:43:45.509-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [177]
+10:43:45.509-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [177]
+10:43:45.510-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [177]
+10:43:45.514-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Treasury Payment [177]
+10:43:45.519-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Multiple Bill Payment [177]
+10:43:45.523-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [177]
+10:43:45.613-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [177]
+10:47:58.428===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [494]
+10:49:07.553===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [430]
+10:50:00.465===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [430]

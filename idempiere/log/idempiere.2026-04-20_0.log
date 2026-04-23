@@ -1,0 +1,124 @@
+*** 2026-04-20 00:55:16.493 idempiere Log (CLogFile) ***
+00:55:16.492 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+00:55:16.493 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+00:55:16.496-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+00:55:18.759-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+00:55:18.774-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+00:55:18.774-----------> EMail.isValid: From is invalid=null [35]
+00:55:18.774-----------> EMail.isValid: From is invalid=null [35]
+00:55:18.777-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+00:55:19.385           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+00:55:20.090-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+00:55:20.379-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+00:55:20.532-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+00:55:21.434-----------> Sysnova_Validator.initialize:  [35]
+00:57:21.541-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [462]
+01:07:09.059-----------> ProxyLeakTask.run: Connection leak detection triggered for org.postgresql.jdbc.PgConnection@5c828ecd on thread qtp1014207141-381, stack trace follows [370]
+java.lang.Exception: Apparent connection leak detected
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:99)
+	at org.compiere.db.DB_PostgreSQL.getCachedConnection(DB_PostgreSQL.java:633)
+	at org.compiere.db.CConnection.getConnection(CConnection.java:1146)
+	at org.compiere.util.DB.createConnection(DB.java:451)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.sysnova.fixedasset.webui.apps.form.WAssetAssigment1.getIDandNameByID(WAssetAssigment1.java:874)
+
+01:07:10.457-----------> ProxyLeakTask.run: Connection leak detection triggered for org.postgresql.jdbc.PgConnection@c3135e0 on thread qtp1014207141-452, stack trace follows [370]
+java.lang.Exception: Apparent connection leak detected
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:99)
+	at org.compiere.db.DB_PostgreSQL.getCachedConnection(DB_PostgreSQL.java:633)
+	at org.compiere.db.CConnection.getConnection(CConnection.java:1146)
+	at org.compiere.util.DB.createConnection(DB.java:451)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.sysnova.fixedasset.webui.apps.form.WAssetAssigment1.getIDandNameByID(WAssetAssigment1.java:874)
+
+01:36:52.309-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [694]
+01:36:52.309-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [694]
+01:36:52.310-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [694]
+01:36:52.309-----------> MWFActivity.run: MWFNode[50110-(DocPrepare),Action=DocumentAction=PR] [694]
+org.idempiere.fa.exceptions.AssetAlreadyDepreciatedException: AssetAlreadyDepreciated
+	at org.compiere.model.MAssetTransfer.prepareIt(MAssetTransfer.java:175)
+	at org.compiere.process.DocumentEngine.prepareIt(DocumentEngine.java:491)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:315)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MAssetTransfer.processIt(MAssetTransfer.java:267)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+01:36:52.312-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [694]
+01:36:52.322===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_f5ae238b-cbb3-4600-8e6a-927290882e21] - AD_WF_Activity.AD_WF_Activity_ID=1003067 [694]
+01:36:52.323===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_f5ae238b-cbb3-4600-8e6a-927290882e21] - AD_WF_Activity.AD_WF_Activity_ID=1003067 [694]
+01:36:52.359===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_f5ae238b-cbb3-4600-8e6a-927290882e21] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003189 [694]
+01:36:52.360===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_f5ae238b-cbb3-4600-8e6a-927290882e21] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003189 [694]
+01:37:04.703-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [556]
+01:37:04.703-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [556]
+01:37:04.703-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [556]
+01:37:04.703-----------> MWFActivity.run: MWFNode[50110-(DocPrepare),Action=DocumentAction=PR] [556]
+org.idempiere.fa.exceptions.AssetAlreadyDepreciatedException: AssetAlreadyDepreciated
+	at org.compiere.model.MAssetTransfer.prepareIt(MAssetTransfer.java:175)
+	at org.compiere.process.DocumentEngine.prepareIt(DocumentEngine.java:491)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:315)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MAssetTransfer.processIt(MAssetTransfer.java:267)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+01:37:04.706-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [556]
+01:37:04.711===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_239b8d04-ee2c-4786-93fa-04452e402e8a] - AD_WF_Activity.AD_WF_Activity_ID=1003070 [556]
+01:37:04.711===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_239b8d04-ee2c-4786-93fa-04452e402e8a] - AD_WF_Activity.AD_WF_Activity_ID=1003070 [556]
+01:37:04.748===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_239b8d04-ee2c-4786-93fa-04452e402e8a] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003192 [556]
+01:37:04.749===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_239b8d04-ee2c-4786-93fa-04452e402e8a] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003192 [556]
+01:46:24.299===========> Doc_AssetTransfer.post: Resubmit - Cannot lock A_Asset_Transfer_ID=1000031, Force=false,RePost=true [455]
+02:11:32.557-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [381]
+02:11:44.763-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [381]
+02:11:46.521-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [381]
+02:12:03.311-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [381]
+02:14:36.357-----------> ProxyLeakTask.run: Connection leak detection triggered for org.postgresql.jdbc.PgConnection@4cc013ae on thread qtp1014207141-454, stack trace follows [370]
+java.lang.Exception: Apparent connection leak detected
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:99)
+	at org.compiere.db.DB_PostgreSQL.getCachedConnection(DB_PostgreSQL.java:633)
+	at org.compiere.db.CConnection.getConnection(CConnection.java:1146)
+	at org.compiere.util.DB.createConnection(DB.java:451)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.sysnova.fixedasset.webui.apps.form.WAssetAssigment1.getIDandNameByID(WAssetAssigment1.java:875)
+

@@ -1,0 +1,58 @@
+*** 2025-09-23 16:41:02.833 idempiere Log (CLogFile) ***
+16:41:02.832 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+16:41:02.834 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+16:41:02.842-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+16:41:03.439-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+16:41:04.117-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+16:41:04.566-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+16:41:09.622-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:41:09.629-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:41:09.629-----------> EMail.isValid: From is invalid=null [26]
+16:41:09.630-----------> EMail.isValid: From is invalid=null [26]
+16:41:09.634-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+16:41:11.034           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+16:41:14.428-----------> Sysnova_Validator.initialize:  [26]
+16:43:14.470-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [253]
+16:43:18.323===========> MBPGroup.loadPO: NO Data found for C_BP_Group_ID=1000000 [294]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:166)
+	at org.compiere.model.X_C_BP_Group.<init>(X_C_BP_Group.java:41)
+	at org.compiere.model.MBPGroup.<init>(MBPGroup.java:222)
+	at org.compiere.model.MBPGroup.get(MBPGroup.java:81)
+	at org.compiere.model.MBPGroup.getCopy(MBPGroup.java:99)
+	at org.compiere.model.MBPartner.getBPGroup(MBPartner.java:897)
+	at org.compiere.model.MBPartner.beforeSave(MBPartner.java:978)
+	at org.compiere.model.PO.save(PO.java:2438)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+
+16:43:18.430===========> MBPartner.saveError: Error - * Not found *:  Business Partner Group [294]
+16:43:18.437-----------> MBPartner.save: beforeSave failed - MBPartner[ID=0,Value=ABC001,Name=ABC Traders,Open=0.0] [294]
+16:45:11.071===========> CreateBPartnerAPI.process: Error: * Not found *:  Business Partner Group [294]
+org.adempiere.exceptions.AdempiereException: Error: * Not found *:  Business Partner Group
+	at org.compiere.model.PO.saveEx(PO.java:2659)
+	at org.sysnova.process.CreateBPartnerAPI.doIt(CreateBPartnerAPI.java:89)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+17:51:04.232-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [235]
+17:51:05.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [287]
+17:51:06.223-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [237]
+18:18:57.817-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [287]
+18:18:59.921-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [235]
+18:19:01.952-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [235]
+18:52:04.220-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [232]
+18:52:05.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [235]
+18:52:06.217-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [229]
+
+*** 2025-09-23 19:00:51.398 idempiere Log (CLogFile) ***

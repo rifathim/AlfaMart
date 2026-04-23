@@ -1,0 +1,103 @@
+*** 2026-02-01 16:32:20.724 idempiere Log (CLogFile) ***
+16:32:20.723 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+16:32:20.724 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+16:32:20.726-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+16:32:22.870-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+16:32:22.889-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+16:32:22.890-----------> EMail.isValid: From is invalid=null [35]
+16:32:22.890-----------> EMail.isValid: From is invalid=null [35]
+16:32:22.893-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+16:32:23.468           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+16:32:24.175-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+16:32:24.452-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfatest/172.16.253.22:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+16:32:24.593-----------> Node: [172.16.9.212]:5701 [adempiere.alfatest/172.16.253.22:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+16:32:25.575-----------> Sysnova_Validator.initialize:  [35]
+16:32:46.707===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [445]
+16:33:19.560-----------> Fact.checkAccounts: Cannot post to Summary Account 0111100 - Cash: FactLine=[319:1000224,MAccount=[1000937,*-0111100-_-_-_-_],Cur=322, DR=0.0|0.0, CR=500.00|500.00] [445]
+16:33:23.816-----------> Fact.checkAccounts: Cannot post to Summary Account 0111100 - Cash: FactLine=[319:1000224,MAccount=[1000937,*-0111100-_-_-_-_],Cur=322, DR=0.0|0.0, CR=500.00|500.00] [445]
+16:34:25.710-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [457]
+16:34:43.711-----------> Fact.checkAccounts: Cannot post to Summary Account 0111100 - Cash: FactLine=[319:1000224,MAccount=[1000937,*-0111100-_-_-_-_],Cur=322, DR=0.0|0.0, CR=500.00|500.00] [392]
+16:37:09.538-----------> Msg.getMsg: NOT found: VatCurrent_Acct Error. Account Not Found [444]
+16:37:09.538-----------> Doc_InOut.createFacts: VatCurrent_Acct Error. Account Not Found [444]
+16:39:23.829-----------> Msg.getMsg: NOT found: VatCurrent_Acct Error. Account Not Found [445]
+16:39:24.039-----------> Doc_InOut.createFacts: VatCurrent_Acct Error. Account Not Found [445]
+16:40:04.753-----------> Fact.checkAccounts: Cannot post to Summary Account 0111100 - Cash: FactLine=[319:1000224,MAccount=[1000937,*-0111100-_-_-_-_],Cur=322, DR=0.0|0.0, CR=545.50|545.50] [389]
+16:40:38.170-----------> Fact.checkAccounts: Cannot post to Summary Account 0111100 - Cash: FactLine=[319:1000224,MAccount=[1000937,*-0111100-_-_-_-_],Cur=322, DR=0.0|0.0, CR=545.50|545.50] [389]
+16:41:00.711-----------> Fact.checkAccounts: Cannot post to Summary Account 0111100 - Cash: FactLine=[319:1000224,MAccount=[1000937,*-0111100-_-_-_-_],Cur=322, DR=0.0|0.0, CR=545.50|545.50] [443]
+16:44:09.609-----------> Fact.checkAccounts: Cannot post to Summary Account 0111100 - Cash: FactLine=[319:1000224,MAccount=[1000937,*-0111100-_-_-_-_],Cur=322, DR=0.0|0.0, CR=545.50|545.50] [389]
+16:44:51.000-----------> Fact.checkAccounts: Cannot post to Summary Account 0111100 - Cash: FactLine=[319:1000224,MAccount=[1000937,*-0111100-_-_-_-_],Cur=322, DR=0.0|0.0, CR=545.50|545.50] [443]
+16:45:09.227-----------> Fact.checkAccounts: Cannot post to Summary Account 0111100 - Cash: FactLine=[319:1000224,MAccount=[1000937,*-0111100-_-_-_-_],Cur=322, DR=0.0|0.0, CR=545.50|545.50] [443]
+16:45:55.375-----------> Fact.checkAccounts: Cannot post to Summary Account 0111100 - Cash: FactLine=[319:1000224,MAccount=[1000937,*-0111100-_-_-_-_],Cur=322, DR=0.0|0.0, CR=545.50|545.50] [443]
+17:42:44.401-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000101-Purchase Order Local,DocNoSequence_ID=0] [738]
+17:43:16.432-----------> Msg.translate: NOT found: TDS Not Selected [738]
+17:43:16.433===========> MOrderLineExt.saveError:  - TDS Not Selected [738]
+17:43:16.433-----------> MOrderLineExt.save: beforeSave failed - MOrderLine[0, Line=10, Ordered=1, Delivered=0, Invoiced=0, Reserved=0, LineNet=0] [738]
+17:43:16.437-----------> GridTable.saveWarning:  - TDS Not Selected [738]
+17:43:28.629-----------> MOrderLineExt.save: beforeSave - MOrderLine[0, Line=10, Ordered=1, Delivered=0, Invoiced=0, Reserved=0, LineNet=100] [738]
+org.adempiere.exceptions.ProductNotOnPriceListException: Product is not on Price List -> Line No:10, Product: 100046 - ISPAHANI BEST LEAF TEA 500GR, Price List: Standard, Date: 01/02/2026
+	at org.compiere.model.MOrderLine.beforeSave(MOrderLine.java:847)
+	at org.sysnova.general.model.MOrderLineExt.beforeSave(MOrderLineExt.java:143)
+	at org.compiere.model.PO.save(PO.java:2438)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2763)
+
+17:43:28.659-----------> GridTable.saveWarning: Error - Product is not on Price List -> Line No:10, Product: 100046 - ISPAHANI BEST LEAF TEA 500GR, Price List: Standard, Date: 01/02/2026 [738]
+17:44:47.475-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000101-Purchase Order Local,DocNoSequence_ID=0] [791]
+17:45:05.386-----------> MOrderLineExt.save: beforeSave - MOrderLine[0, Line=10, Ordered=1, Delivered=0, Invoiced=0, Reserved=0, LineNet=1000] [791]
+org.adempiere.exceptions.ProductNotOnPriceListException: Product is not on Price List -> Line No:10, Product: 100046 - ISPAHANI BEST LEAF TEA 500GR, Price List: Standard, Date: 01/16/2026
+	at org.compiere.model.MOrderLine.beforeSave(MOrderLine.java:847)
+	at org.sysnova.general.model.MOrderLineExt.beforeSave(MOrderLineExt.java:143)
+	at org.compiere.model.PO.save(PO.java:2438)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2763)
+
+17:45:05.390-----------> GridTable.saveWarning: Error - Product is not on Price List -> Line No:10, Product: 100046 - ISPAHANI BEST LEAF TEA 500GR, Price List: Standard, Date: 01/16/2026 [791]
+17:45:11.419-----------> MOrderLineExt.save: beforeSave - MOrderLine[0, Line=10, Ordered=1, Delivered=0, Invoiced=0, Reserved=0, LineNet=1000] [738]
+org.adempiere.exceptions.ProductNotOnPriceListException: Product is not on Price List -> Line No:10, Product: 100046 - ISPAHANI BEST LEAF TEA 500GR, Price List: Standard, Date: 01/16/2026
+	at org.compiere.model.MOrderLine.beforeSave(MOrderLine.java:847)
+	at org.sysnova.general.model.MOrderLineExt.beforeSave(MOrderLineExt.java:143)
+	at org.compiere.model.PO.save(PO.java:2438)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.saveAndNavigate(AbstractADWindowContent.java:1675)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.setActiveTab(AbstractADWindowContent.java:1653)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onEvent(AbstractADWindowContent.java:1509)
+	at org.adempiere.webui.adwindow.ADWindowContent.onEvent(ADWindowContent.java:167)
+	at org.adempiere.webui.adwindow.CompositeADTabbox$4.onEvent(CompositeADTabbox.java:404)
+
+17:45:11.423-----------> GridTable.saveWarning: Error - Product is not on Price List -> Line No:10, Product: 100046 - ISPAHANI BEST LEAF TEA 500GR, Price List: Standard, Date: 01/16/2026 [738]
+18:47:11.074-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1054]
+18:47:11.590-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [443]
+18:47:12.095-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1055]

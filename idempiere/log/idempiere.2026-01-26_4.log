@@ -1,0 +1,21 @@
+*** 2026-01-26 15:33:30.151 idempiere Log (CLogFile) ***
+15:33:30.151 Setup.<init>: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [1]
+15:33:30.186 ConfigurationData.load: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiereEnv.properties [1]
+15:33:30.237 AnnotationBasedModelFactory.lambda$0: AnnotationBasedModelFactory loaded 751 classes in 0.503s [43]
+15:33:37.028 Config.test: OK: JavaHome=/usr/lib/jvm/java-17-openjdk-amd64 [225]
+15:33:37.028 Config.test: OK: Version=17.0.17 [225]
+15:33:37.029 ConfigurationData.testAdempiere: OK: AdempiereHome = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere [225]
+15:33:37.031 KeyStoreMgt.<init>: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [225]
+15:33:37.035 ConfigurationData.testAdempiere: OK: KeyStore = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [225]
+15:33:37.035 Config.test: OK: AppsServer = /0.0.0.0 [225]
+15:33:37.044 Config.test: OK: Web Port = 8081 [225]
+15:33:37.094 Config.test: OK: SSL Port = 8444 [225]
+15:33:37.095 ConfigPostgreSQL.test: OK: Database Server = /172.16.253.22 [225]
+15:33:37.100 ConfigPostgreSQL.test: OK: Database Port = 5559 [225]
+15:33:37.200 ConfigPostgreSQL.test: OK: System Connection = jdbc:postgresql://172.16.253.22:5559/template1 [225]
+15:33:37.209===========> ConfigPostgreSQL.testJDBC: org.postgresql.util.PSQLException: FATAL: no such database: adempiere [225]
+15:33:37.210-----------> ConfigurationData.test: Database imported? Cannot connect to User: adempiere/******** [225]
+15:33:37.211===========> ConfigurationPanel$1.finished: Error JDBC Connection 
+(Database imported? Cannot connect to User: adempiere/********) [222]
+
+*** 2026-01-26 15:33:49.865 idempiere Log (CLogFile) ***

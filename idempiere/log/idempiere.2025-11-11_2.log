@@ -1,0 +1,68 @@
+*** 2025-11-11 15:58:45.005 idempiere Log (CLogFile) ***
+15:58:45.004 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+15:58:45.005 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+15:58:45.014-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+15:58:53.252-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+15:58:53.263-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+15:58:53.266-----------> EMail.isValid: From is invalid=null [26]
+15:58:53.266-----------> EMail.isValid: From is invalid=null [26]
+15:58:53.280-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+15:58:55.094           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+15:58:57.255-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+15:58:58.057-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+15:58:58.543-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+15:58:58.607-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Could not resolve module: org.idempiere.test [312]
+  Unresolved requirement: Import-Package: org.assertj.core.api; version="3.22.0"
+ [24]
+15:59:01.892-----------> Sysnova_Validator.initialize:  [26]
+15:59:01.986-----------> Sysnova_Validator.initialize:  [26]
+16:01:02.098-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [254]
+16:46:52.259-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Exception in org.apache.felix.scr.impl.manager.SingleComponentManager.getService() [24]
+16:47:46.570-----------> Msg.translate: NOT found: TDS Not Selected [341]
+16:47:46.570===========> MOrderLineExt.saveError:  - TDS Not Selected [341]
+16:47:46.571-----------> MOrderLineExt.save: beforeSave failed - MOrderLine[0, Line=10, Ordered=2, Delivered=0, Invoiced=0, Reserved=0, LineNet=200.00] [341]
+16:47:46.573-----------> GridTable.saveWarning:  - TDS Not Selected [341]
+16:48:18.765-----------> Msg.translate: NOT found: VDS Not Selected [341]
+16:48:18.765===========> MOrderLineExt.saveError:  - VDS Not Selected [341]
+16:48:18.765-----------> MOrderLineExt.save: beforeSave failed - MOrderLine[0, Line=10, Ordered=2, Delivered=0, Invoiced=0, Reserved=0, LineNet=200.00] [341]
+16:48:18.766-----------> GridTable.saveWarning:  - VDS Not Selected [341]
+16:48:30.252-----------> Msg.translate: NOT found: VAT Rate Not Selected [293]
+16:48:30.253===========> MOrderLineExt.saveError:  - VAT Rate Not Selected [293]
+16:48:30.253-----------> MOrderLineExt.save: beforeSave failed - MOrderLine[0, Line=10, Ordered=2, Delivered=0, Invoiced=0, Reserved=0, LineNet=200.00] [293]
+16:48:30.256-----------> GridTable.saveWarning:  - VAT Rate Not Selected [293]
+16:48:58.618-----------> MWFActivity.run: MWFNode[1000043-Manager1Approval,Action=UserChoice:AD_Column_ID=2175] [365]
+org.adempiere.exceptions.AdempiereException: Cannot Approve - No Approver
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1366)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:988)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:436)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:291)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1005)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:436)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:291)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1005)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:598)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:48:58.629===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_0f6a07cb-e696-4cd9-9085-e8580b42b39a] - AD_WF_Activity.AD_WF_Activity_ID=1000734 [365]
+16:48:58.629===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_0f6a07cb-e696-4cd9-9085-e8580b42b39a] - AD_WF_Activity.AD_WF_Activity_ID=1000734 [365]
+16:48:58.645===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_0f6a07cb-e696-4cd9-9085-e8580b42b39a] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1000742 [365]
+16:48:58.645===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_0f6a07cb-e696-4cd9-9085-e8580b42b39a] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1000742 [365]
+16:53:24.984-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@3c67e3a6 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [453]
+16:53:29.988-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@32a01a5a (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [453]
+16:53:34.995-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@73f18da9 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [453]
+16:53:40.003-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@3ba3ba82 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [453]
+16:53:43.773-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@15fc7291 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [289]
+16:53:45.010-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@6a00d1a (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [453]
+16:53:47.444-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@4206adc5 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [450]
+16:53:48.780-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@71777cf7 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [289]
+16:53:50.018-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@7c9e38d8 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [453]
+16:53:52.450-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@36328e4d (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [450]

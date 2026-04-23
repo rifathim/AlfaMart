@@ -1,0 +1,128 @@
+*** 2025-12-22 12:32:21.638 idempiere Log (CLogFile) ***
+12:32:21.638 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+12:32:21.639 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+12:32:21.645-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+12:32:25.231-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:32:25.257-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:32:25.258-----------> EMail.isValid: From is invalid=null [26]
+12:32:25.259-----------> EMail.isValid: From is invalid=null [26]
+12:32:25.274-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+12:32:26.945           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+12:32:28.628-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+12:32:29.160-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+12:32:29.467-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+12:32:32.759-----------> Sysnova_Validator.initialize:  [26]
+12:32:32.901-----------> Sysnova_Validator.initialize:  [26]
+12:33:13.380===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [194]
+12:34:33.100-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [255]
+12:52:26.202-----------> AbstractWebApp.sessionDestroyed: Failed to cleanup session [203]
+java.lang.NullPointerException: Cannot invoke "javax.servlet.http.HttpSession.removeAttribute(String)" because the return value of "org.zkoss.zk.ui.Session.getNativeSession()" is null
+	at org.zkoss.zk.ui.http.SessionAgent.remove(SessionAgent.java:43)
+	at org.zkoss.zk.ui.http.SimpleSessionCache.remove(SimpleSessionCache.java:45)
+	at org.zkoss.zk.ui.impl.AbstractWebApp.sessionDestroyed(AbstractWebApp.java:379)
+	at org.zkoss.zk.ui.http.WebManager.sessionDestroyed(WebManager.java:527)
+	at org.zkoss.zk.ui.http.HttpSessionListener23.sessionDestroyed(HttpSessionListener23.java:55)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.lambda$onSessionDestroyed$1(SessionHandler.java:708)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1524)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1511)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.onSessionDestroyed(SessionHandler.java:711)
+	at org.eclipse.jetty.session.AbstractSessionManager.invalidate(AbstractSessionManager.java:816)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.expireAll(DefaultSessionIdManager.java:417)
+	at org.eclipse.jetty.session.AbstractSessionManager.scavenge(AbstractSessionManager.java:1146)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.scavenge(DefaultSessionIdManager.java:452)
+	at org.eclipse.jetty.session.HouseKeeper.scavenge(HouseKeeper.java:237)
+	at org.eclipse.jetty.session.HouseKeeper$Runner.run(HouseKeeper.java:53)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+12:52:32.650===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [199]
+13:56:35.604-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [369]
+13:56:36.140-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [195]
+13:56:36.645-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [399]
+14:41:29.823===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [399]
+14:41:40.233===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [399]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:444)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+14:43:26.882-----------> Msg.getMsg: NOT found: info [399]
+14:54:09.365-----------> MWFActivity.run: MWFNode[193-(DocPrepare),Action=DocumentAction=PR] [280]
+org.adempiere.exceptions.AdempiereException: VAT Rate Not Selected for C_InvoiceLine.Line: 10
+	at org.sysnova.model.CalculateTDSVDSInv.VDSCalculation(CalculateTDSVDSInv.java:996)
+	at org.sysnova.model.CalculateTDSVDSInv.CalculateItemVDSIncluding(CalculateTDSVDSInv.java:1033)
+	at org.sysnova.model.CalculateTDSVDSInv.TDSVDS(CalculateTDSVDSInv.java:118)
+	at org.sysnova.model.MInvoiceExt.calculateTaxTotal(MInvoiceExt.java:87)
+	at org.compiere.model.MInvoice.prepareIt(MInvoice.java:1738)
+	at org.compiere.process.DocumentEngine.prepareIt(DocumentEngine.java:491)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:315)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MInvoice.processIt(MInvoice.java:1673)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+14:54:09.401===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_0b685009-a07c-4b96-b142-99d739723dd2] - AD_WF_Activity.AD_WF_Activity_ID=1001639 [280]
+14:54:09.403===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_0b685009-a07c-4b96-b142-99d739723dd2] - AD_WF_Activity.AD_WF_Activity_ID=1001639 [280]
+14:54:09.470===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_0b685009-a07c-4b96-b142-99d739723dd2] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1001683 [280]
+14:54:09.471===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_0b685009-a07c-4b96-b142-99d739723dd2] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1001683 [280]
+14:56:09.647-----------> Msg.getMsg: NOT found: info [195]
+14:57:16.753===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [399]
+14:57:45.575-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>   [199]
+14:57:47.648-----------> Msg.getMsg: NOT found: info [399]
+14:58:57.136-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>  <font color=red size=3><b> N.B. This Document will be Completed. There will be no further way to forward. </b> </font> [195]
+14:59:00.239-----------> Msg.getMsg: NOT found: info [399]
+14:59:19.267===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [195]
+14:59:33.862-----------> Msg.getMsg: NOT found: Bill To Be Assigned [199]
+15:07:32.562===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [199]
+15:07:40.538-----------> Msg.getMsg: NOT found: Bill To Be Assigned [199]
+15:16:12.215-----------> Msg.getMsg: NOT found: Bill To Be Assigned [399]
+15:21:34.941-----------> Msg.getMsg: NOT found: Bill To Be Assigned [199]
+15:25:35.024===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [199]
+15:25:38.747-----------> Msg.getMsg: NOT found: Bill To Be Assigned [199]
+15:27:07.762===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [399]
+15:27:13.401-----------> Msg.getMsg: NOT found: Bill To Be Assigned [399]
+15:29:36.313-----------> Msg.getMsg: NOT found: Bill To Be Assigned [199]
+15:29:36.800-----------> Msg.getMsg: NOT found: Bill Received Successfully. [199]
+15:29:50.630-----------> Msg.getMsg: NOT found: Bill To Be Assigned [195]
+15:32:38.580-----------> Msg.getMsg: NOT found: </br> SMS can not be sent. [195]
+15:32:38.621-----------> Msg.getMsg: NOT found: Bill To Be Assigned [195]
+15:32:39.029-----------> Msg.getMsg: NOT found: Payment Received Successfully. [195]
+15:32:39.049-----------> Msg.getMsg: NOT found: Bill To Be Assigned [195]

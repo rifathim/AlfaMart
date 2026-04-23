@@ -1,0 +1,20 @@
+*** 2025-09-24 13:57:08.994 idempiere Log (CLogFile) ***
+13:57:08.993 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+13:57:08.995 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+13:57:09.000-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+13:57:09.580-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+13:57:10.087-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+13:57:10.450-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+13:57:14.506-----------> Providers.checkProviderRuntime: A provider com.sysnova.idempiere.rest.CreateBPartnerServlet registered in SERVER runtime does not implement any provider interfaces applicable in the SERVER runtime. Due to constraint configuration problems the provider com.sysnova.idempiere.rest.CreateBPartnerServlet will be ignored.  [26]
+13:57:15.561-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+13:57:15.567-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+13:57:15.568-----------> EMail.isValid: From is invalid=null [26]
+13:57:15.568-----------> EMail.isValid: From is invalid=null [26]
+13:57:15.577-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+13:57:16.798           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+13:57:19.793-----------> Sysnova_Validator.initialize:  [26]
+13:59:19.843-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [234]
+14:15:53.116-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [208]
+14:15:53.125-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [208]
+
+*** 2025-09-24 14:47:28.682 idempiere Log (CLogFile) ***

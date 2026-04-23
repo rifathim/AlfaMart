@@ -1,0 +1,117 @@
+*** 2025-12-15 09:41:50.067 idempiere Log (CLogFile) ***
+09:41:50.066 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+09:41:50.068 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+09:41:50.075-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+09:41:54.071-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:41:54.103-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:41:54.104-----------> EMail.isValid: From is invalid=null [26]
+09:41:54.104-----------> EMail.isValid: From is invalid=null [26]
+09:41:54.110-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+09:41:55.823           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+09:41:57.425-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+09:41:58.055-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+09:41:58.424-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+09:42:01.039-----------> Sysnova_Validator.initialize:  [26]
+09:42:01.120-----------> Sysnova_Validator.initialize:  [26]
+09:44:01.299-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [231]
+09:51:07.445===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [224]
+09:51:11.006===========> MOrg.loadPO: NO Data found for AD_Org_UU='6458df9f-1b2d-4754-af97-bad165d619fb' [254]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.loadByUU(PO.java:1500)
+	at org.compiere.model.MTable.getPOByUU(MTable.java:742)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:369)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+	at fi.jawsy.jawwa.zk.atmosphere.AtmosphereServerPush$EventListenerWrapper.onEvent(AtmosphereServerPush.java:219)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleInfo.invoke(DesktopImpl.java:1828)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleListener.onEvent(DesktopImpl.java:1843)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+
+09:56:02.305===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [324]
+10:01:34.288-----------> Msg.getMsg: NOT found: info [326]
+10:04:04.790-----------> X_T_Bill_MR.set_Value: Column not updateable - T_Bill_Checking_ID - NewValue=1000011 - OldValue=1000011 [328]
+10:04:04.806===========> X_T_Bill_MR.saveError: ColumnReadonly - Column not updateable - T_Bill_Checking_ID - NewValue=1000011 - OldValue=1000011 [328]
+10:04:13.035-----------> X_T_Bill_MR.set_Value: Column not updateable - C_Invoice_ID - NewValue=1000082 - OldValue=1000082 [328]
+10:04:13.054===========> X_T_Bill_MR.saveError: ColumnReadonly - Column not updateable - C_Invoice_ID - NewValue=1000082 - OldValue=1000082 [328]
+10:04:33.782-----------> X_T_Bill_MR.set_Value: Column not updateable - DocumentNo - NewValue=1000005 - OldValue=1000005 [328]
+10:04:33.799===========> X_T_Bill_MR.saveError: ColumnReadonly - Column not updateable - DocumentNo - NewValue=1000005 - OldValue=1000005 [328]
+10:04:36.016-----------> X_T_Bill_MR.set_Value: Column not updateable - M_InOut_ID - NewValue=1000033 - OldValue=1000033 [328]
+10:04:36.036===========> X_T_Bill_MR.saveError: ColumnReadonly - Column not updateable - M_InOut_ID - NewValue=1000033 - OldValue=1000033 [328]
+10:04:38.545===========> X_T_Bill_MR.saveError: ColumnReadonly - Shipment/Receipt - Column not updateable - M_InOut_ID - NewValue=1000033 - OldValue=1000033 [328]
+10:05:03.578-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [308]
+10:05:03.583-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [308]
+10:05:03.607-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [308]
+10:05:03.615-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [308]
+10:05:03.620-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [308]
+10:05:03.636-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [308]
+10:05:03.637-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [308]
+10:05:03.637-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [308]
+10:05:03.644-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [308]
+10:05:03.645-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [308]
+10:05:03.645-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [308]
+10:05:03.646-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [308]
+10:05:03.646-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [308]
+10:05:03.647-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [308]
+10:05:03.647-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [308]
+10:05:03.648-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [308]
+10:05:03.648-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [308]
+10:05:03.654-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [308]
+10:05:03.658-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [308]
+10:05:03.664-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [308]
+10:05:03.672-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [308]
+10:05:03.677-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [308]
+10:05:03.685-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [308]
+10:05:03.686-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [308]
+10:05:03.686-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [308]
+10:05:03.691-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [308]
+10:05:03.696-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [308]
+10:05:03.696-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [308]
+10:05:03.706-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [308]
+10:05:03.710-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [308]
+10:05:03.710-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [308]
+10:05:04.174-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [308]
+10:11:30.875-----------> X_T_Bill_MR.set_Value: Column not updateable - T_Bill_Checking_ID - NewValue=1000011 - OldValue=1000011 [324]
+10:11:30.888===========> X_T_Bill_MR.saveError: ColumnReadonly - Column not updateable - T_Bill_Checking_ID - NewValue=1000011 - OldValue=1000011 [324]
+10:11:36.022-----------> X_T_Bill_MR.set_Value: Column not updateable - C_Invoice_ID - NewValue=1000082 - OldValue=1000082 [324]
+10:11:36.042===========> X_T_Bill_MR.saveError: ColumnReadonly - Column not updateable - C_Invoice_ID - NewValue=1000082 - OldValue=1000082 [324]
+10:11:50.984-----------> X_T_Bill_MR.set_Value: Column not updateable - DocumentNo - NewValue=1000005 - OldValue=1000005 [324]
+10:11:51.002===========> X_T_Bill_MR.saveError: ColumnReadonly - Column not updateable - DocumentNo - NewValue=1000005 - OldValue=1000005 [324]
+10:11:55.071-----------> AbstractWebApp.sessionDestroyed: Failed to cleanup session [178]
+java.lang.NullPointerException: Cannot invoke "javax.servlet.http.HttpSession.removeAttribute(String)" because the return value of "org.zkoss.zk.ui.Session.getNativeSession()" is null
+	at org.zkoss.zk.ui.http.SessionAgent.remove(SessionAgent.java:43)
+	at org.zkoss.zk.ui.http.SimpleSessionCache.remove(SimpleSessionCache.java:45)
+	at org.zkoss.zk.ui.impl.AbstractWebApp.sessionDestroyed(AbstractWebApp.java:379)
+	at org.zkoss.zk.ui.http.WebManager.sessionDestroyed(WebManager.java:527)
+	at org.zkoss.zk.ui.http.HttpSessionListener23.sessionDestroyed(HttpSessionListener23.java:55)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.lambda$onSessionDestroyed$1(SessionHandler.java:708)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1524)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1511)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.onSessionDestroyed(SessionHandler.java:711)
+	at org.eclipse.jetty.session.AbstractSessionManager.invalidate(AbstractSessionManager.java:816)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.expireAll(DefaultSessionIdManager.java:417)
+	at org.eclipse.jetty.session.AbstractSessionManager.scavenge(AbstractSessionManager.java:1146)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.scavenge(DefaultSessionIdManager.java:452)
+	at org.eclipse.jetty.session.HouseKeeper.scavenge(HouseKeeper.java:237)
+	at org.eclipse.jetty.session.HouseKeeper$Runner.run(HouseKeeper.java:53)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:11:55.078-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [372]
+10:11:55.585-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [372]
+10:11:56.095-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [254]

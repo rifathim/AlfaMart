@@ -1,0 +1,413 @@
+*** 2025-12-11 12:11:29.128 idempiere Log (CLogFile) ***
+12:11:29.128 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+12:11:29.129 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+12:11:29.139-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+12:11:32.747-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:11:32.778-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:11:32.778-----------> EMail.isValid: From is invalid=null [26]
+12:11:32.779-----------> EMail.isValid: From is invalid=null [26]
+12:11:32.787-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+12:11:34.663           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+12:11:36.394-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+12:11:37.103-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+12:11:37.421-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+12:11:40.281-----------> Sysnova_Validator.initialize:  [26]
+12:11:40.351-----------> Sysnova_Validator.initialize:  [26]
+12:12:11.211===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [180]
+12:13:40.514-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [240]
+12:15:22.620===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [264]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:444)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+12:18:19.941-----------> Msg.getMsg: NOT found: Bill To Be Assigned [178]
+12:18:19.983===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [178]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.<init>(WBillCheckAssignment.java:180)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+
+12:18:45.768===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [233]
+12:18:55.636-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.PRCmnt [180]
+12:18:55.641-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.DeductedVatamnt [180]
+12:19:23.563===========> WInvWiseTAXVATDeduction.getAllInvoiceLine:  Select C_InvoiceLine_ID  from C_InvoiceLine  where isActive='Y' and C_Invoice_ID in () [184]
+org.postgresql.util.PSQLException: ERROR: syntax error at or near ")"
+  Position: 87; State=42601; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.getAllInvoiceLine(WInvWiseTAXVATDeduction.java:338)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.initForm(WInvWiseTAXVATDeduction.java:286)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.<init>(WInvWiseTAXVATDeduction.java:254)
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:2564)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+
+12:21:12.266-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Exception in org.apache.felix.scr.impl.manager.SingleComponentManager.getService() [24]
+12:22:09.523-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000053-Bill Checking,DocNoSequence_ID=0] [262]
+12:22:09.655-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Save successfully. <br> Make sure your printer is ready.</font><br><font size=2 face=verdana> Bill No : 2025121101 is saved.</n> [262]
+12:22:36.038-----------> Msg.getMsg: NOT found: Bill To Be Assigned [178]
+12:22:36.108===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [178]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.<init>(WBillCheckAssignment.java:180)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+
+12:22:47.648-----------> Msg.getMsg: NOT found: Bill To Be Assigned [178]
+12:22:47.720===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [178]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.clear(WBillCheckAssignment.java:928)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.cmd_save(WBillCheckAssignment.java:861)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment$1.onCallback(WBillCheckAssignment.java:771)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment$1.onCallback(WBillCheckAssignment.java:1)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:337)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+
+12:22:47.876-----------> Msg.getMsg: NOT found: Assignement Saved Successfully. [178]
+12:23:30.673-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.PRCmnt [178]
+12:23:30.675-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.DeductedVatamnt [178]
+12:23:30.736===========> WBillChecking.onEvent:  Select distinct r.c_rfq_id,r.documentno,mr.m_requisition_id,mr.documentno as reqno,o.c_order_id  from c_order o  left join c_rfqline rl on (o.c_order_id = rl.c_order_id)  left join c_rfq r on (r.c_rfq_id = rl.c_rfq_id) 	left join m_requisitionline mrl on (mrl.m_requisitionline_id = rl.m_requisitionline_id)  left join m_requisition mr on (mr.m_requisition_id = mrl.m_requisition_id)   where o.c_order_id =1000068 [178]
+org.postgresql.util.PSQLException: ERROR: column rl.c_order_id does not exist
+  Hint: Perhaps you meant to reference the column "o.c_order_id".
+  Position: 157; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:2063)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+
+12:24:22.202-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.PRCmnt [346]
+12:24:22.202-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.DeductedVatamnt [346]
+12:26:01.286-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.PRCmnt [262]
+12:26:01.287-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.DeductedVatamnt [262]
+12:26:30.402-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.PRCmnt [346]
+12:26:30.403-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.DeductedVatamnt [346]
+12:29:39.335-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.PRCmnt [262]
+12:29:39.337-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.DeductedVatamnt [262]
+12:31:33.160===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [262]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:422)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+12:32:28.280-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.PRCmnt [262]
+12:32:28.281-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.DeductedVatamnt [262]
+12:32:28.366===========> WBillChecking.onEvent:  Select distinct r.c_rfq_id,r.documentno,mr.m_requisition_id,mr.documentno as reqno,o.c_order_id  from c_order o  left join c_rfqline rl on (o.c_order_id = rl.c_order_id)  left join c_rfq r on (r.c_rfq_id = rl.c_rfq_id) 	left join m_requisitionline mrl on (mrl.m_requisitionline_id = rl.m_requisitionline_id)  left join m_requisition mr on (mr.m_requisition_id = mrl.m_requisition_id)   where o.c_order_id =1000068 [262]
+org.postgresql.util.PSQLException: ERROR: column rl.c_order_id does not exist
+  Hint: Perhaps you meant to reference the column "o.c_order_id".
+  Position: 157; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:2063)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+
+12:33:15.468-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.PRCmnt [346]
+12:33:15.468-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.DeductedVatamnt [346]
+12:35:48.177-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.PRCmnt [180]
+12:35:48.178-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.DeductedVatamnt [180]
+12:35:48.249===========> WBillChecking.onEvent:  Select distinct r.c_rfq_id,r.documentno,mr.m_requisition_id,mr.documentno as reqno,o.c_order_id  from c_order o  left join c_rfqline rl on (o.c_order_id = rl.c_order_id)  left join c_rfq r on (r.c_rfq_id = rl.c_rfq_id) 	left join m_requisitionline mrl on (mrl.m_requisitionline_id = rl.m_requisitionline_id)  left join m_requisition mr on (mr.m_requisition_id = mrl.m_requisition_id)   where o.c_order_id =1000068 [180]
+org.postgresql.util.PSQLException: ERROR: column rl.c_order_id does not exist
+  Hint: Perhaps you meant to reference the column "o.c_order_id".
+  Position: 157; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:2063)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+
+12:37:06.031-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000053-Bill Checking,DocNoSequence_ID=0] [346]
+12:37:06.121-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Save successfully. <br> Make sure your printer is ready.</font><br><font size=2 face=verdana> Bill No : 2025121102 is saved.</n> [346]
+12:37:18.214-----------> Msg.getMsg: NOT found: Bill To Be Assigned [262]
+12:37:18.286===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [262]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.<init>(WBillCheckAssignment.java:180)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+
+12:37:27.008-----------> Msg.getMsg: NOT found: Bill To Be Assigned [262]
+12:37:27.087===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [262]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.clear(WBillCheckAssignment.java:928)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.cmd_save(WBillCheckAssignment.java:861)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment$1.onCallback(WBillCheckAssignment.java:771)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment$1.onCallback(WBillCheckAssignment.java:1)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:337)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+
+12:37:27.263-----------> Msg.getMsg: NOT found: Assignement Saved Successfully. [262]
+12:37:59.014-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.PRCmnt [178]
+12:37:59.014-----------> X_T_Bill_Checking.get_Value: Column not found - T_Bill_Checking.DeductedVatamnt [178]
+12:38:25.858-----------> MInvoiceExt.get_Value: Column not found - C_Invoice.Isinvoicefinancing [262]
+12:38:46.041-----------> MInvoiceExt.get_Value: Column not found - C_Invoice.Isinvoicefinancing [262]
+12:38:46.042-----------> MInvoiceExt.get_Value: Column not found - C_Invoice.Isinvoicefinancing [262]
+12:38:47.288-----------> MBillChecking.set_Value: Column not updateable - C_RfQ_ID - NewValue=null - OldValue=null [180]
+12:38:47.289===========> MBillChecking.saveError: ColumnReadonly - Column not updateable - C_RfQ_ID - NewValue=null - OldValue=null [180]
+12:38:47.290-----------> MBillChecking.set_Value: Column not updateable - M_Requisition_ID - NewValue=null - OldValue=null [180]
+12:38:47.291===========> MBillChecking.saveError: ColumnReadonly - Column not updateable - M_Requisition_ID - NewValue=null - OldValue=null [180]
+12:38:47.292===========> MBillChecking.set_Value: Column not found - T_Bill_Checking.PRCmnt [180]
+12:38:47.307===========> MBillChecking.saveError: ColumnNotFound - T_Bill_Checking.PRCmnt [180]
+12:38:47.317===========> MBillChecking.set_Value: Column not found - T_Bill_Checking.DeductedVatamnt [180]
+12:38:47.335===========> MBillChecking.saveError: ColumnNotFound - T_Bill_Checking.DeductedVatamnt [180]
+12:38:47.356-----------> MBillChecking.set_Value: Column not updateable - Supervisor_ID - NewValue=null - OldValue=null [180]
+12:38:47.357===========> MBillChecking.saveError: ColumnReadonly - Column not updateable - Supervisor_ID - NewValue=null - OldValue=null [180]
+12:38:47.357-----------> MBillChecking.set_Value: Column not updateable - C_Invoice_ID - NewValue=1000061 - OldValue=null [180]
+12:38:47.357===========> MBillChecking.saveError: ColumnReadonly - Column not updateable - C_Invoice_ID - NewValue=1000061 - OldValue=null [180]
+12:38:47.378-----------> MBillChecking.set_Value: Column not updateable - C_BPartner_ID - NewValue=1000005 - OldValue=1000005 [180]
+12:38:47.379===========> MBillChecking.saveError: ColumnReadonly - Column not updateable - C_BPartner_ID - NewValue=1000005 - OldValue=1000005 [180]
+12:38:47.404===========> MBillChecking.saveError: ColumnReadonly - Business Partner - Column not updateable - C_BPartner_ID - NewValue=1000005 - OldValue=1000005 [180]
+12:41:15.885-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [262]
+12:41:15.890-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [262]
+12:41:15.895-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [262]
+12:41:15.899-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [262]
+12:41:15.905-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [262]
+12:41:15.917-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [262]
+12:41:15.917-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [262]
+12:41:15.917-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [262]
+12:41:15.921-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [262]
+12:41:15.922-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [262]
+12:41:15.922-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [262]
+12:41:15.922-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [262]
+12:41:15.922-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [262]
+12:41:15.922-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [262]
+12:41:15.922-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [262]
+12:41:15.923-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [262]
+12:41:15.923-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [262]
+12:41:15.927-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [262]
+12:41:15.932-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [262]
+12:41:15.936-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [262]
+12:41:15.941-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [262]
+12:41:15.945-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [262]
+12:41:15.949-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [262]
+12:41:15.949-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [262]
+12:41:15.950-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [262]
+12:41:15.954-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [262]
+12:41:15.958-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [262]
+12:41:15.959-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [262]
+12:41:15.963-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [262]
+12:41:15.967-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [262]
+12:41:15.967-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [262]
+12:41:16.428-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [262]
+12:48:29.423===========> M_Element.saveError: SaveErrorNotUnique - DB Column Name [420]
+12:48:29.427-----------> M_Element.save: beforeSave failed - M_Element[0-Isinvoicefinancing] [420]
+12:48:29.428-----------> GridTable.saveWarning: SaveErrorNotUnique - DB Column Name [420]
+12:48:57.433===========> M_Element.saveError: SaveErrorNotUnique - DB Column Name [180]
+12:48:57.434-----------> M_Element.save: beforeSave failed - M_Element[0-Isinvoicefinancing] [180]
+12:48:57.434-----------> GridTable.saveWarning: SaveErrorNotUnique - DB Column Name [180]
+12:49:01.634===========> M_Element.saveError: SaveErrorNotUnique - DB Column Name [420]
+12:49:01.635-----------> M_Element.save: beforeSave failed - M_Element[0-Isinvoicefinancing] [420]
+12:49:01.635-----------> GridTable.saveWarning: SaveErrorNotUnique - DB Column Name [420]
+12:51:59.883-----------> MInvoiceExt.get_Value: Column not found - C_Invoice.Isinvoicefinancing [178]
+12:51:59.884-----------> MInvoiceExt.get_Value: Column not found - C_Invoice.Isinvoicefinancing [178]
+12:52:29.686-----------> MInvoiceExt.get_Value: Column not found - C_Invoice.Isinvoicefinancing [262]
+12:52:29.687-----------> MInvoiceExt.get_Value: Column not found - C_Invoice.Isinvoicefinancing [262]
+13:19:12.199-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [178]
+13:19:12.705-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [420]
+13:19:13.214-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [178]
+13:38:22.704-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [180]
+13:38:23.704-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [180]
+13:38:24.711-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [262]
+13:52:35.304-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [448]
+13:52:35.913-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [180]
+13:52:36.422-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [448]
+13:52:48.591-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [178]
+13:52:49.100-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [178]
+13:52:49.614-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [448]

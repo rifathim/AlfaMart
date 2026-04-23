@@ -1,0 +1,282 @@
+*** 2025-10-19 14:43:30.922 idempiere Log (CLogFile) ***
+14:43:30.921 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+14:43:30.923 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+14:43:30.944-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+14:43:36.511-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+14:43:36.518-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+14:43:36.518-----------> EMail.isValid: From is invalid=null [26]
+14:43:36.519-----------> EMail.isValid: From is invalid=null [26]
+14:43:36.526-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+14:43:38.009           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+14:43:39.505-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+14:43:40.279-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+14:43:40.689-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+14:43:40.741-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Could not resolve module: org.idempiere.test [312]
+  Unresolved requirement: Import-Package: org.assertj.core.api; version="3.22.0"
+ [24]
+14:43:43.256-----------> Sysnova_Validator.initialize:  [26]
+14:43:43.314-----------> Sysnova_Validator.initialize:  [26]
+14:43:45.768-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [191]
+14:43:45.771-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [191]
+14:43:45.773-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [191]
+14:43:45.776-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [191]
+14:43:45.781-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [191]
+14:43:45.784-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [191]
+14:43:45.786-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [191]
+14:43:45.789-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [191]
+14:43:45.791-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [191]
+14:43:45.794-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [191]
+14:43:45.797-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [191]
+14:43:45.800-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [191]
+14:43:45.805-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [191]
+14:43:45.811-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [191]
+14:43:46.056-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [191]
+14:45:43.393-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [252]
+14:47:51.385===========> DB.executeUpdate: INSERT INTO AD_Column (AD_Column_ID,Version,Name,AD_Table_ID,ColumnName,FieldLength,IsKey,IsParent,IsMandatory,IsTranslated,IsIdentifier,SeqNo,IsEncrypted,AD_Reference_ID,AD_Reference_Value_ID,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,AD_Element_ID,IsUpdateable,IsSelectionColumn,EntityType,IsSyncDatabase,IsAlwaysUpdateable,IsAutocomplete,IsAllowLogging,AD_Column_UU,IsAllowCopy,SeqNoSelection,IsToolbarButton,IsSecure,IsHtml,IsPartitionKey) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Column_809e15ac-7f53-4518-a2c0-714b8ba52db7] [246]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor99.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.saveAndNavigate(AbstractADWindowContent.java:1675)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onPrevious(AbstractADWindowContent.java:1131)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:340)
+
+14:47:51.407===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists. [246]
+14:47:51.409-----------> MColumn.doInsert: [POSaveAD_Column_809e15ac-7f53-4518-a2c0-714b8ba52db7]Not inserted - AD_Column [246]
+14:47:51.442===========> MColumn.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists. [246]
+14:47:51.444-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists. [246]
+14:48:01.808===========> DB.executeUpdate: INSERT INTO AD_Column (AD_Column_ID,Version,Name,AD_Table_ID,ColumnName,FieldLength,IsKey,IsParent,IsMandatory,IsTranslated,IsIdentifier,SeqNo,IsEncrypted,AD_Reference_ID,AD_Reference_Value_ID,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,AD_Element_ID,IsUpdateable,IsSelectionColumn,EntityType,IsSyncDatabase,IsAlwaysUpdateable,IsAutocomplete,IsAllowLogging,AD_Column_UU,IsAllowCopy,SeqNoSelection,IsToolbarButton,IsSecure,IsHtml,IsPartitionKey) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Column_8a188f54-109c-4d2e-bfb8-a945f47a361b] [246]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor99.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.saveAndNavigate(AbstractADWindowContent.java:1675)
+	at org.adempiere.webui.adwindow.GridView.updateModelIndex(GridView.java:1367)
+	at org.adempiere.webui.adwindow.GridView.onSelectedRowChange(GridView.java:1187)
+	at org.adempiere.webui.adwindow.GridView.onEvent(GridView.java:1081)
+
+14:48:01.814===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists. [246]
+14:48:01.814-----------> MColumn.doInsert: [POSaveAD_Column_8a188f54-109c-4d2e-bfb8-a945f47a361b]Not inserted - AD_Column [246]
+14:48:01.823===========> MColumn.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists. [246]
+14:48:01.825-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists. [246]
+14:48:11.318===========> DB.executeUpdate: INSERT INTO AD_Column (AD_Column_ID,Version,Name,AD_Table_ID,ColumnName,FieldLength,IsKey,IsParent,IsMandatory,IsTranslated,IsIdentifier,SeqNo,IsEncrypted,AD_Reference_ID,AD_Reference_Value_ID,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,AD_Element_ID,IsUpdateable,IsSelectionColumn,EntityType,IsSyncDatabase,IsAlwaysUpdateable,IsAutocomplete,IsAllowLogging,AD_Column_UU,IsAllowCopy,SeqNoSelection,IsToolbarButton,IsSecure,IsHtml,IsPartitionKey) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Column_63cc4eea-1250-4a63-829d-77c47ae58ede] [246]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor99.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.saveAndNavigate(AbstractADWindowContent.java:1675)
+	at org.adempiere.webui.adwindow.GridView.updateModelIndex(GridView.java:1367)
+	at org.adempiere.webui.adwindow.GridView.onSelectedRowChange(GridView.java:1187)
+	at org.adempiere.webui.adwindow.GridView.onEvent(GridView.java:1081)
+
+14:48:11.322===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists. [246]
+14:48:11.322-----------> MColumn.doInsert: [POSaveAD_Column_63cc4eea-1250-4a63-829d-77c47ae58ede]Not inserted - AD_Column [246]
+14:48:11.544===========> MColumn.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists. [246]
+14:48:11.549-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists. [246]
+14:48:35.446===========> DB.executeUpdate: INSERT INTO AD_Column (AD_Column_ID,Version,Name,AD_Table_ID,ColumnName,FieldLength,IsKey,IsParent,IsMandatory,IsTranslated,IsIdentifier,SeqNo,IsEncrypted,AD_Reference_ID,AD_Reference_Value_ID,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,AD_Element_ID,IsUpdateable,IsSelectionColumn,EntityType,IsSyncDatabase,IsAlwaysUpdateable,IsAutocomplete,IsAllowLogging,AD_Column_UU,IsAllowCopy,SeqNoSelection,IsToolbarButton,IsSecure,IsHtml,IsPartitionKey) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Column_708aaf2a-9466-43d1-8207-e4be371a6480] [194]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor99.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2763)
+
+14:48:35.448===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists. [194]
+14:48:35.449-----------> MColumn.doInsert: [POSaveAD_Column_708aaf2a-9466-43d1-8207-e4be371a6480]Not inserted - AD_Column [194]
+14:48:35.455===========> MColumn.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists. [194]
+14:48:35.457-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(335, REF_PAYMENT_ID) already exists. [194]
+15:50:48.509-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [337]
+15:50:49.045-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [494]
+15:50:49.563-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [193]
+15:51:02.196-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [337]
+15:51:02.197-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [337]
+15:51:02.198-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [337]
+15:51:02.198-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [337]
+15:51:02.204-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [337]
+15:51:02.212-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [337]
+15:51:02.213-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [337]
+15:51:02.219-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [337]
+15:51:02.222-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [337]
+15:51:02.224-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [337]
+15:51:02.224-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [337]
+15:51:02.225-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [337]
+15:51:02.227-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [337]
+15:51:02.228-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [337]
+15:51:02.270-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [337]
+16:52:11.566-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [373]
+16:52:13.589-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [373]
+16:52:14.607-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [373]
+17:13:13.300-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [429]
+17:13:13.810-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [553]
+17:13:14.327-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [534]
+17:14:52.359-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [665]
+17:14:52.869-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [553]
+17:14:53.386-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [665]
+17:16:20.720-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [429]
+17:16:20.721-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [429]
+17:16:20.722-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [429]
+17:16:20.722-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [429]
+17:16:20.725-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [429]
+17:16:20.727-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [429]
+17:16:20.728-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [429]
+17:16:20.729-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [429]
+17:16:20.731-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [429]
+17:16:20.733-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [429]
+17:16:20.733-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [429]
+17:16:20.734-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [429]
+17:16:20.736-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [429]
+17:16:20.737-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [429]
+17:16:20.766-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [429]
+18:13:29.785-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [429]
+18:13:30.294-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [429]
+18:13:30.810-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [665]
+18:17:09.702-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [429]
+18:17:10.212-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [553]
+18:17:10.725-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [815]
+18:34:22.687-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [665]
+18:34:23.207-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [665]
+18:34:23.752-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [337]
+19:13:46.220-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [960]
+19:13:46.728-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [429]
+19:13:47.237-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [960]
+20:14:02.661-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1009]
+20:14:03.173-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [553]
+20:14:03.688-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1111]
+21:14:19.131-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [553]
+21:14:19.642-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1141]
+21:14:20.153-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1141]
+22:14:35.501-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1141]
+22:14:36.011-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1438]
+22:14:36.526-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1009]
+23:14:51.916-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1141]
+23:14:52.423-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1141]
+23:14:52.931-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1369]
+
+*** 2025-10-20 00:15:08.293 idempiere Log (CLogFile) ***

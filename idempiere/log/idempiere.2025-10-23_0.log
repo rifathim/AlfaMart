@@ -1,0 +1,113 @@
+*** 2025-10-23 10:59:45.447 idempiere Log (CLogFile) ***
+10:59:45.446 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+10:59:45.448 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+10:59:45.459-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+10:59:51.161-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:59:51.168-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:59:51.169-----------> EMail.isValid: From is invalid=null [26]
+10:59:51.169-----------> EMail.isValid: From is invalid=null [26]
+10:59:51.174-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+10:59:52.510           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+10:59:53.704-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+10:59:54.261-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+10:59:54.541-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+10:59:54.586-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Could not resolve module: org.idempiere.test [312]
+  Unresolved requirement: Import-Package: org.assertj.core.api; version="3.22.0"
+ [24]
+10:59:56.767-----------> Sysnova_Validator.initialize:  [26]
+10:59:56.855-----------> Sysnova_Validator.initialize:  [26]
+11:01:56.960-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [257]
+12:11:29.246-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [198]
+12:11:30.227-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [194]
+12:11:31.222-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [198]
+12:36:08.069-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [320]
+12:36:32.225-----------> Msg.getMsg: NOT found: ProcessError [375]
+12:36:32.225===========> ProcessUtil.startJavaProcess: org.adempiere.report.jasper.ReportStarter [375]
+org.adempiere.exceptions.AdempiereException: Error preparing statement for executing the report query:
+
+select gparent,sum(totalamt) as total
+,(select name from ad_client where ad_client_id =1000000 limit 1) client
+from
+(
+(
+select  (select name from m_product_category where m_product_category_id=gparent_id) as gparent,
+pcat,product,sum(linenetamt) as totalamt
+from
+(
+select  distinct i.c_order_id,bp.value,bp.name,
+pcat.m_product_category_parent_id,
+p.m_product_category_id,pcat.name pcat,
+il.c_orderline_id,p.m_product_id,p.name as product,il.qtyordered, il.linenetamt,
+grandtotal,
+
+(select coalesce(m_product_category_parent_id,m_product_category_id) from m_product_category where m_product_category_id in(WITH RECURSIVE included_product_parentinfo(m_product_category_id, m_product_category_parent_id) AS (
+	SELECT m_product_category_id, m_product_category_parent_id FROM m_product_category WHERE m_product_category_id=pcat.m_product_category_parent_id --in(1000258,1000259,1000260,1000262,1000022)
+	UNION
+	SELECT org.m_product_category_id, org.m_product_category_parent_id
+	FROM included_product_parentinfo orgr, m_product_category org
+	WHERE org.m_product_category_id = orgr.m_product_category_parent_id)
+	SELECT m_product_category_id
+	FROM included_product_parentinfo) limit 1
+	) as gparent_id
+
+from c_order i
+join c_orderline il on(i.c_order_id=il.c_order_id)
+join m_product p on (il.m_product_id=p.m_product_id)
+join m_product_category pcat on(p.m_product_category_id=pcat.m_product_category_id)
+join c_bpartner bp on (i.c_bpartner_id=bp.c_bpartner_id)
+
+where dateinvoiced between ? and ?
+and i.issotrx='N'
+and (bp.value not like '%kfg%' and bp.value not like '%IC%')
+and i.docstatus in('CO','CL')
+and p.m_product_category_id in
+	(select m_product_category_id from m_product_category where m_product_category_id in(WITH RECURSIVE included_product_parentinfo(m_product_category_id, m_product_category_parent_id) AS (
+	SELECT m_product_category_id, m_product_category_parent_id FROM m_product_category WHERE m_product_category_id in(select m_product_category_id
+	from m_product_category where (trim(name)='non-merchandise'))
+	UNION
+	SELECT org.m_product_category_id, org.m_product_category_parent_id
+	FROM included_product_parentinfo orgr, m_product_category org
+	WHERE orgr.m_product_category_id = org.m_product_category_parent_id)
+	SELECT m_product_category_id
+	FROM included_product_parentinfo)
+	)
+order by p.m_product_category_id,pcat.name,p.m_product_id,p.name,gparent_id,m_product_category_parent_id
+) as p group by gparent_id,m_product_category_id,pcat,m_product_id,product
+order by gparent,pcat,product
+)
+--union all
+--(
+--select (select name from m_product_category where m_product_category_id=gparent_id) as gparent,
+--charge,'' as product,sum(linenetamt) as total
+--from
+--(
+--select distinct i.c_invoice_id,il.c_charge_id,(select name from c_charge where c_charge_id=il.c_charge_id) as charge,
+--case when il.c_charge_id in(1000134,1000135,1000229) then (select m_product_category_id from m_product_category where trim(name)='Technical')
+-- when il.c_charge_id in(1000146,1000147,1000148,1000149,1000150,1000151) then (select m_product_category_id from m_product_category where trim(name)='Vehicles') end gparent_id,grandtotal,il.linenetamt
+--from c_invoice i
+--join c_invoiceline il on(i.c_invoice_id=il.c_invoice_id)
+--
+--where i.issotrx='N'
+--and dateinvoiced between ? and ?
+--and i.docstatus in('CO','CL')
+--and (il.c_charge_id in(1000134,1000135,1000229) or il.c_charge_id in(1000146,1000147,1000148,1000149,1000150,1000151))
+--) as p group by gparent_id,charge
+--)
+) as f group by gparent,client
+
+ -> The column index is out of range: 3, number of columns: 2.
+	at org.adempiere.report.jasper.ReportStarter.startProcess0(ReportStarter.java:494)
+	at org.adempiere.report.jasper.ReportStarter.startProcess(ReportStarter.java:206)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:245)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+
+13:36:33.784-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [585]
+13:36:34.294-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [198]
+13:36:34.803-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [585]

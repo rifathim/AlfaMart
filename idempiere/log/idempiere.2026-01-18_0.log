@@ -1,0 +1,382 @@
+*** 2026-01-18 10:04:00.807 idempiere Log (CLogFile) ***
+10:04:00.807 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+10:04:00.808 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+10:04:00.811-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+10:04:03.232-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+10:04:03.253-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+10:04:03.253-----------> EMail.isValid: From is invalid=null [35]
+10:04:03.254-----------> EMail.isValid: From is invalid=null [35]
+10:04:03.256-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+10:04:04.026           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+10:04:04.859-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+10:04:05.182-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.adempiere/172.16.253.22:5562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+10:04:05.373-----------> Node: [172.16.9.212]:5701 [adempiere.adempiere/172.16.253.22:5562] [5.3.7] No join method is enabled! Starting standalone. [35]
+10:04:06.519-----------> Sysnova_Validator.initialize:  [35]
+10:06:06.669-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [436]
+11:29:11.493-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [817]
+11:29:12.493-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [421]
+11:29:13.495-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [816]
+12:28:14.710===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [370]
+12:30:20.948-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [370]
+12:30:21.028-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm Material Receive to Complete</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Material Code</font></td><td BGCOLOR='#33ccff'><font size=3>Order Quantity</font></td><td BGCOLOR='#33ccff'><font size=3>Received Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>1020</font></td><td BGCOLOR='#87AFC7'><font size=3>1000</font></td><td BGCOLOR='#87AFC7'><font size=3>10</font></td></tr></table><table> [370]
+12:30:49.394-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Make sure your printer is ready.</font><br><font size=2 face=verdana></n><font color=blue face=verdana> GRN Number: 1000075</n> [984]
+12:35:07.548-----------> Fact.isSourceBalanced: NO - Diff=687.30 - Fact[MInvoice[1000329-1000160,GrandTotal=3665.60 (#1)],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [844]
+12:48:21.682-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [816]
+12:48:21.722-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm Material Receive to Complete</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Material Code</font></td><td BGCOLOR='#33ccff'><font size=3>Order Quantity</font></td><td BGCOLOR='#33ccff'><font size=3>Received Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>1020</font></td><td BGCOLOR='#87AFC7'><font size=3>1000</font></td><td BGCOLOR='#87AFC7'><font size=3>122</font></td></tr></table><table> [816]
+12:48:26.389-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Make sure your printer is ready.</font><br><font size=2 face=verdana></n><font color=blue face=verdana> GRN Number: 1000076</n> [982]
+12:50:36.023-----------> Fact.isSourceBalanced: NO - Diff=687.30 - Fact[MInvoice[1000329-1000160,GrandTotal=3665.60 (#1)],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [984]
+12:55:14.390-----------> Fact.isSourceBalanced: NO - Diff=8385.06 - Fact[MInvoice[1000330-1000161,GrandTotal=44720.32 (#1)],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [595]
+14:21:20.555-----------> ProxyLeakTask.run: Connection leak detection triggered for org.postgresql.jdbc.PgConnection@45251f1e on thread qtp2045954704-983, stack trace follows [341]
+java.lang.Exception: Apparent connection leak detected
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:99)
+	at org.compiere.db.DB_PostgreSQL.getCachedConnection(DB_PostgreSQL.java:633)
+	at org.compiere.db.CConnection.getConnection(CConnection.java:1146)
+	at org.compiere.util.DB.createConnection(DB.java:451)
+	at org.compiere.util.Trx.getConnection(Trx.java:232)
+	at org.compiere.util.Trx.getConnection(Trx.java:211)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:89)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:334)
+	at org.compiere.acct.Doc.postImmediate(Doc.java:249)
+	at org.compiere.acct.Doc.manualPosting(Doc.java:286)
+	at org.adempiere.webui.apps.AEnv.postImmediate(AEnv.java:387)
+	at org.adempiere.webui.acct.WAcctViewer$2.onCallback(WAcctViewer.java:1366)
+	at org.adempiere.webui.acct.WAcctViewer$2.onCallback(WAcctViewer.java:1)
+	at org.adempiere.webui.window.Dialog$1.onCallback(Dialog.java:342)
+	at org.adempiere.webui.window.Dialog$1.onCallback(Dialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+
+14:21:33.010-----------> Fact.isSourceBalanced: NO - Diff=687.30 - Fact[MInvoice[1000329-1000160,GrandTotal=3665.60 (#1)],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [983]
+14:22:01.548-----------> Fact.isSourceBalanced: NO - Diff=687.30 - Fact[MInvoice[1000329-1000160,GrandTotal=3665.60 (#1)],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [1300]
+14:23:44.659-----------> Fact.isSourceBalanced: NO - Diff=687.30 - Fact[MInvoice[1000329-1000160,GrandTotal=3665.60 (#1)],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [368]
+14:24:53.979-----------> Fact.isSourceBalanced: NO - Diff=687.30 - Fact[MInvoice[1000329-1000160,GrandTotal=3665.60 (#1)],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [368]
+14:30:53.978-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [984]
+14:30:54.025-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm Material Receive to Complete</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Material Code</font></td><td BGCOLOR='#33ccff'><font size=3>Order Quantity</font></td><td BGCOLOR='#33ccff'><font size=3>Received Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>1020</font></td><td BGCOLOR='#87AFC7'><font size=3>1000</font></td><td BGCOLOR='#87AFC7'><font size=3>10</font></td></tr></table><table> [984]
+14:35:55.004-----------> ProxyLeakTask.run: Connection leak detection triggered for org.postgresql.jdbc.PgConnection@2af9dfa5 on thread qtp2045954704-1300, stack trace follows [341]
+java.lang.Exception: Apparent connection leak detected
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:99)
+	at org.compiere.db.DB_PostgreSQL.getCachedConnection(DB_PostgreSQL.java:633)
+	at org.compiere.db.CConnection.getConnection(CConnection.java:1146)
+	at org.compiere.util.DB.createConnection(DB.java:451)
+	at org.compiere.util.Trx.getConnection(Trx.java:232)
+	at org.compiere.util.Trx.getConnection(Trx.java:211)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:89)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.model.PO.loadPO(PO.java:1568)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.compiere.model.X_C_OrderLine.<init>(X_C_OrderLine.java:84)
+	at org.compiere.model.MOrderLine.<init>(MOrderLine.java:151)
+	at org.compiere.model.MOrderLine.<init>(MOrderLine.java:141)
+
+14:59:31.202-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Make sure your printer is ready.</font><br><font size=2 face=verdana></n><font color=blue face=verdana> GRN Number: 1000077</n> [1300]
+14:59:52.104-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [1300]
+14:59:52.157-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm Material Receive to Complete</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Material Code</font></td><td BGCOLOR='#33ccff'><font size=3>Order Quantity</font></td><td BGCOLOR='#33ccff'><font size=3>Received Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>1020</font></td><td BGCOLOR='#87AFC7'><font size=3>1000</font></td><td BGCOLOR='#87AFC7'><font size=3>2</font></td></tr></table><table> [1300]
+15:04:53.049-----------> ProxyLeakTask.run: Connection leak detection triggered for org.postgresql.jdbc.PgConnection@52c3e196 on thread qtp2045954704-983, stack trace follows [341]
+java.lang.Exception: Apparent connection leak detected
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:99)
+	at org.compiere.db.DB_PostgreSQL.getCachedConnection(DB_PostgreSQL.java:633)
+	at org.compiere.db.CConnection.getConnection(CConnection.java:1146)
+	at org.compiere.util.DB.createConnection(DB.java:451)
+	at org.compiere.util.Trx.getConnection(Trx.java:232)
+	at org.compiere.util.Trx.getConnection(Trx.java:211)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:89)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.model.PO.loadPO(PO.java:1568)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.compiere.model.X_C_OrderLine.<init>(X_C_OrderLine.java:84)
+	at org.compiere.model.MOrderLine.<init>(MOrderLine.java:151)
+	at org.compiere.model.MOrderLine.<init>(MOrderLine.java:141)
+
+15:05:31.978-----------> Fact.isSourceBalanced: NO - Diff=687.30 - Fact[MInvoice[1000331-1000162,GrandTotal=3665.60 (#1)],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [760]
+15:07:34.849===========> Doc_MatchInv.post:  [760]
+org.adempiere.exceptions.DBException: Could not lock record for MCost[AD_Client_ID=1000000,AD_Org_ID=1000001,M_Product_ID=1000094,M_CostElement_ID=1000000, CurrentCost=526.9300, C.Amt=74824.06,C.Qty=142.0] caused by ERROR: canceling statement due to user request
+  Where: while locking tuple (55,27) in relation "m_cost"
+	at org.compiere.db.DB_PostgreSQL.forUpdate(DB_PostgreSQL.java:1043)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1448)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createMatchInvoice(MCostDetail.java:721)
+	at org.compiere.acct.Doc_MatchInv.processInvoicePriceVariance(Doc_MatchInv.java:537)
+	at org.compiere.acct.Doc_MatchInv.createFacts(Doc_MatchInv.java:396)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to user request
+  Where: while locking tuple (55,27) in relation "m_cost"; State=57014; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.db.DB_PostgreSQL.forUpdate(DB_PostgreSQL.java:1035)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1448)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createMatchInvoice(MCostDetail.java:721)
+	at org.compiere.acct.Doc_MatchInv.processInvoicePriceVariance(Doc_MatchInv.java:537)
+	at org.compiere.acct.Doc_MatchInv.createFacts(Doc_MatchInv.java:396)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+15:07:34.881===========> DB.executeUpdate: UPDATE M_MatchInv SET Processing='N' WHERE M_MatchInv_ID=1000220 [Post_c2d0923f-2faa-4533-b186-e79d3e577d8c] [760]
+org.postgresql.util.PSQLException: ERROR: current transaction is aborted, commands ignored until end of transaction block; State=25P02; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor93.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:901)
+	at org.compiere.util.DB.executeUpdate(DB.java:887)
+	at org.compiere.acct.Doc.unlock(Doc.java:934)
+	at org.compiere.acct.Doc.postCommit(Doc.java:883)
+	at org.compiere.acct.Doc.post(Doc.java:664)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to user request
+  Where: while locking tuple (55,27) in relation "m_cost"; State=57014; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.db.DB_PostgreSQL.forUpdate(DB_PostgreSQL.java:1035)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1448)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createMatchInvoice(MCostDetail.java:721)
+	at org.compiere.acct.Doc_MatchInv.processInvoicePriceVariance(Doc_MatchInv.java:537)
+	at org.compiere.acct.Doc_MatchInv.createFacts(Doc_MatchInv.java:396)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+15:07:34.910===========> DB.saveError: DBExecuteError - ERROR: current transaction is aborted, commands ignored until end of transaction block [760]
+15:07:34.972-----------> MRefList.getListName: Not found en_US_131_null [760]
+15:18:41.500-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Make sure your printer is ready.</font><br><font size=2 face=verdana></n><font color=blue face=verdana> GRN Number: 1000078</n> [983]
+15:19:06.292-----------> Fact.isSourceBalanced: NO - Diff=137.40 - Fact[MInvoice[1000332-1000163,GrandTotal=733.12 (#1)],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [982]
+15:19:06.607-----------> FactLine.updateReverseLine: Not Found (try later) ,C_AcctSchema_ID=1000000, AD_Table_ID=319,Record_ID=1000226,Line_ID=1000345, Account_ID=1001731 [982]
+15:19:22.307-----------> FactLine.updateReverseLine: Not Found (try later) ,C_AcctSchema_ID=1000000, AD_Table_ID=319,Record_ID=1000226,Line_ID=1000345, Account_ID=1001731 [982]
+15:19:37.010-----------> FactLine.updateReverseLine: Not Found (try later) ,C_AcctSchema_ID=1000000, AD_Table_ID=318,Record_ID=1000332,Line_ID=1000479, Account_ID=1000017 [1300]
+15:19:47.635-----------> Fact.isSourceBalanced: NO - Diff=137.40 - Fact[MInvoice[1000332-1000163,GrandTotal=733.12 (#1)],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [1300]
+15:20:47.092-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [1300]
+15:20:47.137-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm Material Receive to Complete</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Material Code</font></td><td BGCOLOR='#33ccff'><font size=3>Order Quantity</font></td><td BGCOLOR='#33ccff'><font size=3>Received Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>1020</font></td><td BGCOLOR='#87AFC7'><font size=3>1000</font></td><td BGCOLOR='#87AFC7'><font size=3>2</font></td></tr></table><table> [1300]
+15:23:02.471-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Make sure your printer is ready.</font><br><font size=2 face=verdana></n><font color=blue face=verdana> GRN Number: 1000079</n> [982]
+15:23:21.907-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [1300]
+15:23:21.948-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm Material Receive to Complete</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Material Code</font></td><td BGCOLOR='#33ccff'><font size=3>Order Quantity</font></td><td BGCOLOR='#33ccff'><font size=3>Received Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>1020</font></td><td BGCOLOR='#87AFC7'><font size=3>1000</font></td><td BGCOLOR='#87AFC7'><font size=3>2</font></td></tr></table><table> [1300]
+15:24:56.845-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Make sure your printer is ready.</font><br><font size=2 face=verdana></n><font color=blue face=verdana> GRN Number: 1000080</n> [982]
+15:27:06.041-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [511]
+15:27:06.081-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm Material Receive to Complete</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Material Code</font></td><td BGCOLOR='#33ccff'><font size=3>Order Quantity</font></td><td BGCOLOR='#33ccff'><font size=3>Received Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>1020</font></td><td BGCOLOR='#87AFC7'><font size=3>1000</font></td><td BGCOLOR='#87AFC7'><font size=3>2</font></td></tr></table><table> [511]
+15:27:37.980-----------> Fact.isSourceBalanced: NO - Diff=137.40 - Fact[MInvoice[1000333-1000164,GrandTotal=733.12 (#1)],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [806]
+15:29:39.547===========> Doc_MatchInv.post:  [806]
+org.adempiere.exceptions.DBException: Could not lock record for MCost[AD_Client_ID=1000000,AD_Org_ID=1000001,M_Product_ID=1000094,M_CostElement_ID=1000000, CurrentCost=526.9300, C.Amt=77985.64,C.Qty=148.0] caused by ERROR: canceling statement due to user request
+  Where: while locking tuple (55,35) in relation "m_cost"
+	at org.compiere.db.DB_PostgreSQL.forUpdate(DB_PostgreSQL.java:1043)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1448)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createMatchInvoice(MCostDetail.java:721)
+	at org.compiere.acct.Doc_MatchInv.processInvoicePriceVariance(Doc_MatchInv.java:537)
+	at org.compiere.acct.Doc_MatchInv.createFacts(Doc_MatchInv.java:396)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to user request
+  Where: while locking tuple (55,35) in relation "m_cost"; State=57014; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.db.DB_PostgreSQL.forUpdate(DB_PostgreSQL.java:1035)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1448)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createMatchInvoice(MCostDetail.java:721)
+	at org.compiere.acct.Doc_MatchInv.processInvoicePriceVariance(Doc_MatchInv.java:537)
+	at org.compiere.acct.Doc_MatchInv.createFacts(Doc_MatchInv.java:396)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+15:29:39.568===========> DB.executeUpdate: UPDATE M_MatchInv SET Processing='N' WHERE M_MatchInv_ID=1000222 [Post_af42865d-0623-490a-a3a4-b3297f3f9250] [806]
+org.postgresql.util.PSQLException: ERROR: current transaction is aborted, commands ignored until end of transaction block; State=25P02; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor93.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:901)
+	at org.compiere.util.DB.executeUpdate(DB.java:887)
+	at org.compiere.acct.Doc.unlock(Doc.java:934)
+	at org.compiere.acct.Doc.postCommit(Doc.java:883)
+	at org.compiere.acct.Doc.post(Doc.java:664)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+caused by: org.postgresql.util.PSQLException: ERROR: canceling statement due to user request
+  Where: while locking tuple (55,35) in relation "m_cost"; State=57014; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.db.DB_PostgreSQL.forUpdate(DB_PostgreSQL.java:1035)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1448)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createMatchInvoice(MCostDetail.java:721)
+	at org.compiere.acct.Doc_MatchInv.processInvoicePriceVariance(Doc_MatchInv.java:537)
+	at org.compiere.acct.Doc_MatchInv.createFacts(Doc_MatchInv.java:396)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+15:29:39.621===========> DB.saveError: DBExecuteError - ERROR: current transaction is aborted, commands ignored until end of transaction block [806]
+15:32:03.381-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Make sure your printer is ready.</font><br><font size=2 face=verdana></n><font color=blue face=verdana> GRN Number: 1000081</n> [982]
+15:32:03.428===========> Doc_MatchInv.post: Resubmit - Cannot lock M_MatchInv_ID=1000223, Force=false,RePost=false [806]
+15:34:49.812-----------> GridTable.saveWarning: FillMandatory - Product
+ [984]
+15:36:46.923-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [982]
+15:36:46.970-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm Material Receive to Complete</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Material Code</font></td><td BGCOLOR='#33ccff'><font size=3>Order Quantity</font></td><td BGCOLOR='#33ccff'><font size=3>Received Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>1010</font></td><td BGCOLOR='#87AFC7'><font size=3>1000</font></td><td BGCOLOR='#87AFC7'><font size=3>1</font></td></tr></table><table> [982]
+15:38:17.287-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Make sure your printer is ready.</font><br><font size=2 face=verdana></n><font color=blue face=verdana> GRN Number: 1000082</n> [984]
+15:39:35.709-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [982]
+15:39:35.748-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm Material Receive to Complete</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Material Code</font></td><td BGCOLOR='#33ccff'><font size=3>Order Quantity</font></td><td BGCOLOR='#33ccff'><font size=3>Received Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>1010</font></td><td BGCOLOR='#87AFC7'><font size=3>1000</font></td><td BGCOLOR='#87AFC7'><font size=3>1</font></td></tr></table><table> [982]
+15:44:36.838-----------> ProxyLeakTask.run: Connection leak detection triggered for org.postgresql.jdbc.PgConnection@d664abf on thread qtp2045954704-347, stack trace follows [341]
+java.lang.Exception: Apparent connection leak detected
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:99)
+	at org.compiere.db.DB_PostgreSQL.getCachedConnection(DB_PostgreSQL.java:633)
+	at org.compiere.db.CConnection.getConnection(CConnection.java:1146)
+	at org.compiere.util.DB.createConnection(DB.java:451)
+	at org.compiere.util.Trx.getConnection(Trx.java:232)
+	at org.compiere.util.Trx.getConnection(Trx.java:211)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:89)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.model.PO.loadPO(PO.java:1568)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.compiere.model.X_C_OrderLine.<init>(X_C_OrderLine.java:84)
+	at org.compiere.model.MOrderLine.<init>(MOrderLine.java:151)
+	at org.compiere.model.MOrderLine.<init>(MOrderLine.java:141)
+
+15:44:42.212-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Make sure your printer is ready.</font><br><font size=2 face=verdana></n><font color=blue face=verdana> GRN Number: 1000083</n> [347]
+15:44:57.991-----------> Fact.isSourceBalanced: NO - Diff=-25.00 - Fact[MInvoice[1000338-1000169,GrandTotal=143.75 (#1)],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [1300]
+15:44:58.316-----------> FactLine.updateReverseLine: Not Found (try later) ,C_AcctSchema_ID=1000000, AD_Table_ID=319,Record_ID=1000231,Line_ID=1000350, Account_ID=1001731 [1300]
+15:45:24.252-----------> Fact.isSourceBalanced: NO - Diff=-25.00 - Fact[MInvoice[1000338-1000169,GrandTotal=143.75 (#1)],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [347]
+15:49:39.290-----------> Fact.isSourceBalanced: NO - Diff=-25.00 - Fact[MInvoice[1000338-1000169,GrandTotal=143.75 (#1)],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [511]
+16:06:55.349-----------> ValidateReadonlyComponent.service: Detected UI interaction with a read-only element: class org.adempiere.webui.component.ToolBarButton on event onClick from user rifat[1000019] [983]

@@ -1,0 +1,79 @@
+*** 2025-12-17 14:30:51.106 idempiere Log (CLogFile) ***
+14:30:51.105 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [23]
+14:30:51.109 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [23]
+14:30:51.116-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [23]
+14:30:54.770-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [23]
+14:30:54.796-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [23]
+14:30:54.796-----------> EMail.isValid: From is invalid=null [23]
+14:30:54.797-----------> EMail.isValid: From is invalid=null [23]
+14:30:54.802-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [23]
+14:30:56.592           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [23]
+14:30:58.248-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [23]
+14:30:58.986-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [23]
+14:30:59.317-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [23]
+14:31:02.135-----------> Sysnova_Validator.initialize:  [23]
+14:31:02.288-----------> Sysnova_Validator.initialize:  [23]
+14:33:02.515-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [217]
+14:35:21.362===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [159]
+14:40:27.294-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000053-Bill Checking,DocNoSequence_ID=0] [155]
+14:40:27.516-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Save successfully. <br> Make sure your printer is ready.</font><br><font size=2 face=verdana> Bill No : BL800048 is saved.</n> [155]
+14:40:41.158-----------> Msg.getMsg: NOT found: Bill To Be Assigned [210]
+14:40:46.058-----------> Msg.getMsg: NOT found: Bill To Be Assigned [158]
+14:41:35.393===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [158]
+14:41:57.972-----------> Msg.getMsg: NOT found: Bill To Be Assigned [158]
+14:42:43.664-----------> Msg.getMsg: NOT found: Bill To Be Assigned [210]
+14:42:49.731-----------> Msg.getMsg: NOT found: Bill To Be Assigned [210]
+14:42:49.851-----------> Msg.getMsg: NOT found: Assignement Saved Successfully. [210]
+14:43:00.167===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [210]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:444)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+14:48:25.447-----------> Msg.translate: NOT found: TDS Not Selected [154]
+14:48:25.449===========> MOrderLineExt.saveError:  - TDS Not Selected [154]
+14:48:25.450-----------> MOrderLineExt.save: beforeSave failed - MOrderLine[0, Line=10, Ordered=10, Delivered=0, Invoiced=0, Reserved=0, LineNet=10000.00] [154]
+14:48:25.455-----------> GridTable.saveWarning:  - TDS Not Selected [154]
+14:50:27.485-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>   [210]
+14:50:29.477-----------> Msg.getMsg: NOT found: info [342]
+14:51:16.775-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>  <font color=red size=3><b> N.B. This Document will be Completed. There will be no further way to forward. </b> </font> [343]
+14:51:20.432-----------> Msg.getMsg: NOT found: info [155]
+14:53:34.058-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000053-Bill Checking,DocNoSequence_ID=0] [343]
+14:53:34.195-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Save successfully. <br> Make sure your printer is ready.</font><br><font size=2 face=verdana> Bill No : BL800050 is saved.</n> [343]
+14:55:03.373===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [158]
+14:55:09.223-----------> Msg.getMsg: NOT found: Bill To Be Assigned [343]
+14:55:12.917-----------> Msg.getMsg: NOT found: Bill To Be Assigned [155]
+14:55:23.105-----------> Msg.getMsg: NOT found: Bill To Be Assigned [155]
+14:55:23.221-----------> Msg.getMsg: NOT found: Assignement Saved Successfully. [155]
+14:58:51.468-----------> Msg.getMsg: NOT found: info [158]
+14:59:25.089-----------> Msg.getMsg: NOT found: info [158]
+15:00:16.025-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>   [342]
+15:00:17.510-----------> Msg.getMsg: NOT found: info [158]
+15:01:09.844-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>  <font color=red size=3><b> N.B. This Document will be Completed. There will be no further way to forward. </b> </font> [325]
+15:01:12.470-----------> Msg.getMsg: NOT found: info [369]
+15:02:01.061-----------> Msg.getMsg: NOT found: Bill To Be Assigned [369]
+15:02:08.989-----------> Msg.getMsg: NOT found: Bill To Be Assigned [325]
+15:05:25.307-----------> Msg.getMsg: NOT found: Bill To Be Assigned [342]
+15:06:29.363===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [342]
+15:06:40.803-----------> Msg.getMsg: NOT found: Bill To Be Assigned [154]

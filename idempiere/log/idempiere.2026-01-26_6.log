@@ -1,0 +1,13 @@
+*** 2026-01-26 15:36:14.727 idempiere Log (CLogFile) ***
+15:36:14.724 ConfigurationData.load: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiereEnv.properties [1]
+15:36:14.969 AnnotationBasedModelFactory.lambda$0: AnnotationBasedModelFactory loaded 751 classes in 0.455s [40]
+15:36:17.944 Config.test: OK: JavaHome=/usr/lib/jvm/java-17-openjdk-amd64 [1]
+15:36:17.944 Config.test: OK: Version=17.0.17 [1]
+15:36:22.993 KeyStoreMgt.<init>: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [1]
+15:36:22.996 ConfigurationData.testAdempiere: OK: AdempiereHome = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere [1]
+15:36:22.996 KeyStoreMgt.<init>: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [1]
+15:36:22.998 ConfigurationData.testAdempiere: OK: KeyStore = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [1]
+15:36:37.186 ConfigPostgreSQL.test: OK: Database Server = /172.16.253.22 [1]
+15:36:37.199 ConfigPostgreSQL.test: OK: Database Port = 5562 [1]
+
+*** 2026-01-26 15:36:40.181 idempiere Log (CLogFile) ***

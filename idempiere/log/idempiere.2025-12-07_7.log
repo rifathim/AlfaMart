@@ -1,0 +1,413 @@
+*** 2025-12-07 16:13:21.34 idempiere Log (CLogFile) ***
+16:13:21.340 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+16:13:21.341 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+16:13:21.346-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+16:13:24.525-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:13:24.546-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:13:24.546-----------> EMail.isValid: From is invalid=null [26]
+16:13:24.547-----------> EMail.isValid: From is invalid=null [26]
+16:13:24.553-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+16:13:26.213           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+16:13:27.511-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+16:13:28.007-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+16:13:28.271-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+16:13:30.827-----------> Sysnova_Validator.initialize:  [26]
+16:13:30.889-----------> Sysnova_Validator.initialize:  [26]
+16:15:31.023-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [228]
+16:16:35.824-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [166]
+16:16:35.831-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [166]
+16:16:35.836-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [166]
+16:16:35.841-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [166]
+16:16:35.847-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [166]
+16:16:35.865-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [166]
+16:16:35.872-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [166]
+16:16:35.879-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [166]
+16:16:35.884-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [166]
+16:16:35.889-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [166]
+16:16:35.894-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [166]
+16:16:35.899-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [166]
+16:16:35.904-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [166]
+16:16:35.911-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [166]
+16:16:35.917-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [166]
+16:16:35.922-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [166]
+16:16:35.927-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [166]
+16:16:35.932-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [166]
+16:16:35.936-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [166]
+16:16:35.941-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [166]
+16:16:35.946-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [166]
+16:16:35.950-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [166]
+16:16:35.955-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [166]
+16:16:35.961-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [166]
+16:16:35.967-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [166]
+16:16:35.972-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [166]
+16:16:35.977-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [166]
+16:16:35.981-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [166]
+16:16:35.986-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [166]
+16:16:35.991-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [166]
+16:16:36.886-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [166]
+16:17:11.840-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Parent Report [166]
+16:17:11.844-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Group Defaults [166]
+16:17:11.850-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Depreciation Table [166]
+16:17:11.856-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Convention Report [166]
+16:17:11.863-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Depreciation Method [166]
+16:17:11.891===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [166]
+16:17:12.479===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [166]
+16:18:55.953===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [173]
+16:19:12.230===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [169]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:444)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+16:19:15.900===========> MLookupFactory.getLookup_TableDir: Key does not end with '_ID' or '_UU': vat_product_id [169]
+java.lang.Exception: Key does not end with '_ID' or '_UU': vat_product_id
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:776)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:444)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+16:19:15.909===========> MLookupFactory.getLookupInfo: No SQL - vat_product_id [169]
+16:19:16.897-----------> AbstractADWindowContent.onNewCallback: Insert Record disabled for Tab [173]
+16:23:25.195-----------> Msg.getMsg: NOT found: Bill To Be Assigned [250]
+16:23:25.266===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [250]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.<init>(WBillCheckAssignment.java:180)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+
+16:23:29.170-----------> Msg.getMsg: NOT found: Bill To Be Assigned [174]
+16:23:29.259===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [174]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.onEvent(WBillCheckAssignment.java:391)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+
+16:23:32.366-----------> Msg.getMsg: NOT found: Bill To Be Assigned [250]
+16:23:32.443===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [250]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.onEvent(WBillCheckAssignment.java:391)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+
+16:23:33.685-----------> Msg.getMsg: NOT found: Bill To Be Assigned [174]
+16:23:33.722===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [174]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.onEvent(WBillCheckAssignment.java:391)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+
+16:23:54.191-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Exception in org.apache.felix.scr.impl.manager.SingleComponentManager.getService() [24]
+16:24:03.369-----------> Msg.getMsg: NOT found: Bill To Be Assigned [250]
+16:24:49.618===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [174]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:422)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+16:24:50.658===========> MLookupFactory.getLookup_TableDir: Key does not end with '_ID' or '_UU': vat_product_id [174]
+java.lang.Exception: Key does not end with '_ID' or '_UU': vat_product_id
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:776)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:422)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+16:24:50.666===========> MLookupFactory.getLookupInfo: No SQL - vat_product_id [174]
+16:24:51.315-----------> AbstractADWindowContent.onNewCallback: Insert Record disabled for Tab [250]
+16:32:19.978===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [250]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:422)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+16:32:21.009===========> MLookupFactory.getLookup_TableDir: Key does not end with '_ID' or '_UU': vat_product_id [250]
+java.lang.Exception: Key does not end with '_ID' or '_UU': vat_product_id
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:776)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:422)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+16:32:21.020===========> MLookupFactory.getLookupInfo: No SQL - vat_product_id [250]
+16:32:22.362-----------> AbstractADWindowContent.onNewCallback: Insert Record disabled for Tab [174]
+16:35:25.576-----------> AbstractWebApp.sessionDestroyed: Failed to cleanup session [177]
+java.lang.NullPointerException: Cannot invoke "javax.servlet.http.HttpSession.removeAttribute(String)" because the return value of "org.zkoss.zk.ui.Session.getNativeSession()" is null
+	at org.zkoss.zk.ui.http.SessionAgent.remove(SessionAgent.java:43)
+	at org.zkoss.zk.ui.http.SimpleSessionCache.remove(SimpleSessionCache.java:45)
+	at org.zkoss.zk.ui.impl.AbstractWebApp.sessionDestroyed(AbstractWebApp.java:379)
+	at org.zkoss.zk.ui.http.WebManager.sessionDestroyed(WebManager.java:527)
+	at org.zkoss.zk.ui.http.HttpSessionListener23.sessionDestroyed(HttpSessionListener23.java:55)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.lambda$onSessionDestroyed$1(SessionHandler.java:708)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1524)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1511)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.onSessionDestroyed(SessionHandler.java:711)
+	at org.eclipse.jetty.session.AbstractSessionManager.invalidate(AbstractSessionManager.java:816)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.expireAll(DefaultSessionIdManager.java:417)
+	at org.eclipse.jetty.session.AbstractSessionManager.scavenge(AbstractSessionManager.java:1146)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.scavenge(DefaultSessionIdManager.java:452)
+	at org.eclipse.jetty.session.HouseKeeper.scavenge(HouseKeeper.java:237)
+	at org.eclipse.jetty.session.HouseKeeper$Runner.run(HouseKeeper.java:53)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+16:35:25.596-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [174]
+16:35:26.109-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [250]
+16:35:26.626-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [173]
+16:37:57.321===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [174]
+16:38:11.639===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [250]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:422)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+16:38:12.862===========> MLookupFactory.getLookup_TableDir: Key does not end with '_ID' or '_UU': vat_product_id [250]
+java.lang.Exception: Key does not end with '_ID' or '_UU': vat_product_id
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:776)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:422)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+16:38:12.872===========> MLookupFactory.getLookupInfo: No SQL - vat_product_id [250]
+16:38:13.636-----------> AbstractADWindowContent.onNewCallback: Insert Record disabled for Tab [174]

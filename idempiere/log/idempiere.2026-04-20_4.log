@@ -1,0 +1,49 @@
+*** 2026-04-20 03:21:48.568 idempiere Log (CLogFile) ***
+03:21:48.568 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+03:21:48.568 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+03:21:48.570-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+03:21:50.483-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+03:21:50.498-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+03:21:50.498-----------> EMail.isValid: From is invalid=null [35]
+03:21:50.499-----------> EMail.isValid: From is invalid=null [35]
+03:21:50.502-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+03:21:51.183           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+03:21:51.864-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+03:21:52.122-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+03:21:52.290-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+03:21:53.238-----------> Sysnova_Validator.initialize:  [35]
+03:22:30.722-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [541]
+03:22:30.723-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [541]
+03:22:30.723-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [541]
+03:22:30.723-----------> MWFActivity.run: MWFNode[50110-(DocPrepare),Action=DocumentAction=PR] [541]
+org.idempiere.fa.exceptions.AssetAlreadyDepreciatedException: AssetAlreadyDepreciated
+	at org.compiere.model.MAssetTransfer.prepareIt(MAssetTransfer.java:175)
+	at org.compiere.process.DocumentEngine.prepareIt(DocumentEngine.java:491)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:315)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MAssetTransfer.processIt(MAssetTransfer.java:286)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+03:22:30.726-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [541]
+03:22:30.735===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_622ec886-814f-4a86-b04e-c9c91706d450] - AD_WF_Activity.AD_WF_Activity_ID=1003087 [541]
+03:22:30.735===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_622ec886-814f-4a86-b04e-c9c91706d450] - AD_WF_Activity.AD_WF_Activity_ID=1003087 [541]
+03:22:30.772===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_622ec886-814f-4a86-b04e-c9c91706d450] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003209 [541]
+03:22:30.772===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_622ec886-814f-4a86-b04e-c9c91706d450] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003209 [541]
+03:23:53.397-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [534]
+04:23:15.209-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [520]
+04:23:16.214-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [885]
+04:23:17.217-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [529]

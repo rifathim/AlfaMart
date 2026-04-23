@@ -1,0 +1,139 @@
+*** 2025-12-09 10:00:43.173 idempiere Log (CLogFile) ***
+10:00:43.172 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+10:00:43.174 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+10:00:43.179-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+10:00:46.779-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:00:46.810-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:00:46.810-----------> EMail.isValid: From is invalid=null [26]
+10:00:46.810-----------> EMail.isValid: From is invalid=null [26]
+10:00:46.816-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+10:00:48.364           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+10:00:49.756-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+10:00:50.239-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+10:00:50.599-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+10:00:52.970-----------> Sysnova_Validator.initialize:  [26]
+10:00:53.021-----------> Sysnova_Validator.initialize:  [26]
+10:02:53.185-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [241]
+10:06:19.085-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [185]
+10:06:19.091-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [185]
+10:06:19.096-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [185]
+10:06:19.102-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [185]
+10:06:19.108-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [185]
+10:06:19.128-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [185]
+10:06:19.139-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [185]
+10:06:19.148-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [185]
+10:06:19.157-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [185]
+10:06:19.166-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [185]
+10:06:19.171-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [185]
+10:06:19.176-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [185]
+10:06:19.181-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [185]
+10:06:19.195-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [185]
+10:06:19.215-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [185]
+10:06:19.227-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [185]
+10:06:19.234-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [185]
+10:06:19.240-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [185]
+10:06:19.252-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [185]
+10:06:19.266-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [185]
+10:06:19.281-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [185]
+10:06:19.286-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [185]
+10:06:19.293-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [185]
+10:06:19.298-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [185]
+10:06:19.305-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [185]
+10:06:19.310-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [185]
+10:06:19.314-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [185]
+10:06:19.319-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [185]
+10:06:19.327-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [185]
+10:06:19.332-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [185]
+10:06:20.186-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [185]
+10:15:32.940-----------> MRole.saveWarning: AccessTableNoView - Required=3(Tenant & Organization Data) != UserLevel=S   [185]
+10:15:32.941===========> GridWindowVO.createTabs: No Tabs - AD_Window_ID=1000026 - SELECT * FROM AD_Tab_v WHERE AD_Window_ID=? ORDER BY SeqNo [185]
+10:15:32.972===========> UiEngineImpl.handleError:  [185]
+org.adempiere.webui.exception.ApplicationException: With your current role and settings, you cannot view this information 
+
+You don't have the privileges (your Role does not allow to access the information) - or - set profile (e.g. if you want to see accounting records, Show Accounting must be set)(No Window Model Info)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:391)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+caused by: org.adempiere.webui.exception.ApplicationException: With your current role and settings, you cannot view this information 
+
+You don't have the privileges (your Role does not allow to access the information) - or - set profile (e.g. if you want to see accounting records, Show Accounting must be set)(No Window Model Info)
+	at org.adempiere.webui.adwindow.ADWindow.<init>(ADWindow.java:103)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:165)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+caused by: org.adempiere.webui.exception.ApplicationException: With your current role and settings, you cannot view this information 
+
+You don't have the privileges (your Role does not allow to access the information) - or - set profile (e.g. if you want to see accounting records, Show Accounting must be set)(No Window Model Info)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initComponents(AbstractADWindowContent.java:328)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.<init>(AbstractADWindowContent.java:271)
+	at org.adempiere.webui.adwindow.ADWindowContent.<init>(ADWindowContent.java:71)
+	at org.adempiere.webui.adwindow.ADWindow.init(ADWindow.java:112)
+	at org.adempiere.webui.adwindow.ADWindow.<init>(ADWindow.java:100)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:165)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+10:16:55.831-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [181]
+10:16:55.840-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [181]
+10:16:55.848-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [181]
+10:16:55.853-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [181]
+10:16:55.858-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [181]
+10:16:55.878-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [181]
+10:16:55.878-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [181]
+10:16:55.879-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [181]
+10:16:55.883-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [181]
+10:16:55.883-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [181]
+10:16:55.883-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [181]
+10:16:55.884-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [181]
+10:16:55.884-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [181]
+10:16:55.884-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [181]
+10:16:55.884-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [181]
+10:16:55.884-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [181]
+10:16:55.885-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [181]
+10:16:55.889-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [181]
+10:16:55.893-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [181]
+10:16:55.899-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [181]
+10:16:55.904-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [181]
+10:16:55.908-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [181]
+10:16:55.919-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [181]
+10:16:55.919-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [181]
+10:16:55.920-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [181]
+10:16:55.924-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [181]
+10:16:55.929-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [181]
+10:16:55.933-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [181]
+10:16:55.934-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [181]
+10:16:55.938-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [181]
+10:16:56.069-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [181]
+10:29:25.068===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [371]
+11:28:07.307===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [272]
+11:33:51.993-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Exception in org.apache.felix.scr.impl.manager.SingleComponentManager.getService() [24]

@@ -1,0 +1,6 @@
+*** 2026-03-24 11:57:19.108 idempiere Log (CLogFile) ***
+11:57:19.107 Setup.<init>: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [1]
+11:57:19.111 AnnotationBasedModelFactory.lambda$0: AnnotationBasedModelFactory loaded 751 classes in 0.509s [43]
+11:57:19.151 ConfigurationData.load: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiereEnv.properties [1]
+
+*** 2026-03-24 11:57:29.42 idempiere Log (CLogFile) ***

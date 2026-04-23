@@ -1,0 +1,45 @@
+*** 2025-09-23 16:20:54.804 idempiere Log (CLogFile) ***
+16:20:54.803 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+16:20:54.805 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+16:20:54.809-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+16:20:55.303-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+16:20:55.818-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+16:20:56.109-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+16:21:01.163-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:21:01.172-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:21:01.173-----------> EMail.isValid: From is invalid=null [26]
+16:21:01.173-----------> EMail.isValid: From is invalid=null [26]
+16:21:01.177-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+16:21:02.472           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+16:21:05.782-----------> Sysnova_Validator.initialize:  [26]
+16:21:05.804-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Could not resolve module: org.sysnova.apiprocess [350]
+  Unresolved requirement: Require-Bundle: org.eclipse.osgi.services; bundle-version="3.7.100"
+ [24]
+16:23:05.856-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [244]
+16:34:20.222-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [298]
+16:36:39.559-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [218]
+16:36:39.630-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Parent Report [218]
+16:36:39.632-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Group Defaults [218]
+16:36:39.633-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Depreciation Table [218]
+16:36:39.635-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Convention Report [218]
+16:36:39.636-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Depreciation Method [218]
+16:37:14.023-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [218]
+16:38:04.137-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [298]
+16:38:04.138-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [298]
+16:39:07.817-----------> DefaultProcessFactory.newProcessInstance: org.sysnova.process.CreateBPartnerAPI [359]
+java.lang.ClassNotFoundException: org.sysnova.process.CreateBPartnerAPI cannot be found by org.adempiere.base_12.0.0.qualifier
+	at org.eclipse.osgi.internal.loader.BundleLoader.generateException(BundleLoader.java:541)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass0(BundleLoader.java:536)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass(BundleLoader.java:416)
+	at org.eclipse.osgi.internal.loader.ModuleClassLoader.loadClass(ModuleClassLoader.java:168)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	at org.adempiere.base.DefaultProcessFactory.newProcessInstance(DefaultProcessFactory.java:65)
+	at org.adempiere.base.Core.getProcess(Core.java:197)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:162)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+

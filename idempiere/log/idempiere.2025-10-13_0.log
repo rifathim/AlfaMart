@@ -1,0 +1,37 @@
+*** 2025-10-13 09:48:01.168 idempiere Log (CLogFile) ***
+09:48:01.166-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>  <font color=red size=3><b> N.B. This Document will be Completed. There will be no further way to forward. </b> </font> [2561]
+09:48:04.626-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>  <font color=red size=3><b> N.B. This Document will be Completed. There will be no further way to forward. </b> </font> [2561]
+09:48:06.172-----------> Msg.getMsg: NOT found: info [457]
+09:48:46.406-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [457]
+09:48:55.498-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [2561]
+10:46:05.541-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [457]
+10:50:38.228-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [2561]
+10:53:43.671===========> UiEngineImpl.handleError:  [2725]
+java.lang.NullPointerException: date must not be null
+	at java.base/java.util.Objects.requireNonNull(Objects.java:235)
+	at java.base/java.util.Calendar.setTime(Calendar.java:1792)
+	at org.compiere.util.Util.removeTime(Util.java:697)
+	at org.sysnova.webui.apps.form.WRequisitionForm.valueChange(WRequisitionForm.java:1173)
+	at org.adempiere.webui.editor.WEditor.fireValueChange(WEditor.java:489)
+	at org.adempiere.webui.editor.WDateEditor.setValue(WDateEditor.java:181)
+	at org.sysnova.webui.apps.form.WRequisitionForm.valueChange(WRequisitionForm.java:1177)
+	at org.adempiere.webui.editor.WEditor.fireValueChange(WEditor.java:489)
+	at org.adempiere.webui.editor.WDateEditor.onEvent(WDateEditor.java:152)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+
+11:48:52.680-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [2785]
+11:48:53.202-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [2725]
+11:48:53.715-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [2649]
+11:58:25.451-----------> MClient.createEMail: From EMail incomplete: MUser[10,Name=System,EMailUserID=null] (System) [301]
+11:58:25.516-----------> MClient.createEMail: From EMail incomplete: MUser[10,Name=System,EMailUserID=null] (System) [301]

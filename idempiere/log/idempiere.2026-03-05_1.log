@@ -1,0 +1,93 @@
+*** 2026-03-05 10:37:47.476 idempiere Log (CLogFile) ***
+10:37:47.476 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+10:37:47.477 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+10:37:47.479-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+10:37:49.356-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+10:37:49.379-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+10:37:49.379-----------> EMail.isValid: From is invalid=null [35]
+10:37:49.379-----------> EMail.isValid: From is invalid=null [35]
+10:37:49.381-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+10:37:50.153           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+10:37:50.974-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+10:37:51.275-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+10:37:51.476-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+10:37:52.590-----------> Sysnova_Validator.initialize:  [35]
+10:37:57.637===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [453]
+10:38:10.690-----------> Msg.translate: NOT found: reconDate [452]
+10:38:13.875-----------> Msg.translate: NOT found: reconDate [436]
+10:38:13.924-----------> Msg.translate: NOT found: Datepay [436]
+10:38:13.981-----------> MPaymentExt.get_Value: Column not found - C_Payment.Ref_C_Payment_ID [436]
+10:38:14.050-----------> Msg.translate: NOT found: tAmt [436]
+10:38:14.058-----------> Msg.translate: NOT found: cAmt [436]
+10:38:24.725===========> UiEngineImpl.handleError:  [452]
+java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because the return value of "org.adempiere.webui.editor.WTableDirEditor.getValue()" is null
+	at org.sysnova.webui.apps.form.WCreateBankStatementForm.isCheck(WCreateBankStatementForm.java:1585)
+	at org.sysnova.webui.apps.form.WCreateBankStatementForm.onEvent(WCreateBankStatementForm.java:1047)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+
+10:39:06.082===========> UiEngineImpl.handleError:  [436]
+java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because the return value of "org.adempiere.webui.editor.WTableDirEditor.getValue()" is null
+	at org.sysnova.webui.apps.form.WCreateBankStatementForm.isCheck(WCreateBankStatementForm.java:1585)
+	at org.sysnova.webui.apps.form.WCreateBankStatementForm.onEvent(WCreateBankStatementForm.java:1047)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+
+10:39:52.724-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [523]
+10:42:50.032-----------> Msg.translate: NOT found: reconDate [451]
+10:42:50.081-----------> Msg.translate: NOT found: Datepay [451]
+10:42:50.108-----------> MPaymentExt.get_Value: Column not found - C_Payment.Ref_C_Payment_ID [451]
+10:42:50.127-----------> Msg.translate: NOT found: tAmt [451]
+10:42:50.128-----------> Msg.translate: NOT found: cAmt [451]
+11:43:11.684-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [892]
+11:43:12.723-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [885]
+11:43:13.738-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [451]
+12:38:21.286===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [1049]
+12:38:39.875===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [436]
+12:38:54.491-----------> Msg.translate: NOT found: reconDate [1044]
+12:38:59.572-----------> Msg.translate: NOT found: reconDate [1044]
+12:39:03.316-----------> Msg.translate: NOT found: reconDate [516]
+12:39:06.804-----------> Msg.translate: NOT found: reconDate [1044]
+12:39:11.147-----------> Msg.translate: NOT found: reconDate [516]
+12:39:14.428-----------> Msg.translate: NOT found: reconDate [1044]
+12:39:23.331-----------> Msg.translate: NOT found: reconDate [516]
+12:39:26.379-----------> Msg.translate: NOT found: reconDate [1044]
+12:39:29.652-----------> Msg.translate: NOT found: reconDate [516]
+12:39:35.452-----------> Msg.translate: NOT found: reconDate [516]
+12:39:39.101-----------> Msg.translate: NOT found: reconDate [1044]
+12:41:29.313-----------> Msg.translate: NOT found: reconDate [506]
+12:45:35.973-----------> Msg.translate: NOT found: reconDate [1045]

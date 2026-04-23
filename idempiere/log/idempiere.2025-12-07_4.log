@@ -1,0 +1,21 @@
+*** 2025-12-07 15:58:37.033 idempiere Log (CLogFile) ***
+15:58:37.032 Setup.<init>: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [1]
+15:58:37.113 ConfigurationData.load: /u01/Idempiere/AlfaMart/idempiere/idempiereEnv.properties [1]
+15:58:37.426 AnnotationBasedModelFactory.lambda$0: AnnotationBasedModelFactory loaded 751 classes in 1.507s [33]
+15:59:06.262 Config.test: OK: JavaHome=/usr/lib/jvm/java-17-openjdk-amd64 [123]
+15:59:06.262 Config.test: OK: Version=17.0.10 [123]
+15:59:06.264 ConfigurationData.testAdempiere: OK: AdempiereHome = /u01/Idempiere/AlfaMart/idempiere [123]
+15:59:06.280 KeyStoreMgt.<init>: /u01/Idempiere/AlfaMart/idempiere/jettyhome/etc/keystore [123]
+15:59:06.293 ConfigurationData.testAdempiere: OK: KeyStore = /u01/Idempiere/AlfaMart/idempiere/jettyhome/etc/keystore [123]
+15:59:06.295 Config.test: OK: AppsServer = /0.0.0.0 [123]
+15:59:06.322 Config.test: OK: Web Port = 8081 [123]
+15:59:06.464 Config.test: OK: SSL Port = 8444 [123]
+15:59:06.465 ConfigPostgreSQL.test: OK: Database Server = /172.16.253.22 [123]
+15:59:06.471 ConfigPostgreSQL.test: OK: Database Port = 5559 [123]
+15:59:06.554===========> ConfigPostgreSQL.testJDBC: org.postgresql.util.PSQLException: FATAL: no such database: template1 [123]
+15:59:06.555-----------> ConfigPostgreSQL.test: Error connecting: jdbc:postgresql://172.16.253.22:5559/template1 - postgres/******** [123]
+15:59:06.555 ConfigPostgreSQL.test: OK: System Connection = jdbc:postgresql://172.16.253.22:5559/template1 [123]
+15:59:06.618 ConfigPostgreSQL.test: OK: Database User = adempiere [123]
+15:59:06.619 ConfigurationData.testMail: OK: EMail not configured [123]
+
+*** 2025-12-07 16:10:02.304 idempiere Log (CLogFile) ***

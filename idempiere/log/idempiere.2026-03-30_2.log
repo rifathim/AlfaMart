@@ -1,0 +1,168 @@
+*** 2026-03-30 12:11:25.761 idempiere Log (CLogFile) ***
+12:11:25.761 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+12:11:25.761 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+12:11:25.764-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+12:11:27.947-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+12:11:27.971-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+12:11:27.971-----------> EMail.isValid: From is invalid=null [35]
+12:11:27.971-----------> EMail.isValid: From is invalid=null [35]
+12:11:27.973-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+12:11:28.589           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+12:11:29.327-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+12:11:29.594-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+12:11:29.727-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+12:11:30.639-----------> Sysnova_Validator.initialize:  [35]
+12:12:19.171===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [421]
+12:13:30.751-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [434]
+12:14:58.048-----------> Msg.getMsg: NOT found: Missing Transfer Person [424]
+12:15:38.106===========> GridFieldVO.loadLookupInfo: No LookupInfo for T_Nationality_ID [421]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:444)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+12:15:38.137===========> GridFieldVO.loadLookupInfo: No LookupInfo for T_BusinessUnit_ID [421]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:444)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+13:34:32.462-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [421]
+13:34:33.476-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [902]
+13:34:35.491-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [786]
+14:11:28.080===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [426]
+14:13:13.073-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [424]
+14:13:13.075-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [424]
+14:13:13.078-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [424]
+14:13:13.081-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [424]
+14:13:13.092-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [424]
+14:13:13.092-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [424]
+14:13:13.092-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [424]
+14:13:13.095-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [424]
+14:13:13.095-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [424]
+14:13:13.096-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [424]
+14:13:13.096-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [424]
+14:13:13.096-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [424]
+14:13:13.096-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [424]
+14:13:13.096-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [424]
+14:13:13.096-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [424]
+14:13:13.096-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [424]
+14:13:13.099-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [424]
+14:13:13.102-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [424]
+14:13:13.105-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [424]
+14:13:13.108-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [424]
+14:13:13.111-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [424]
+14:13:13.114-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [424]
+14:13:13.114-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [424]
+14:13:13.114-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [424]
+14:13:13.117-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [424]
+14:13:13.119-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [424]
+14:13:13.122-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Product Receive Form [424]
+14:13:13.125-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form AssetAssi22 [424]
+14:13:13.127-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assigment And Transfer [424]
+14:13:13.130-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bank Statement Form [424]
+14:13:13.130-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Register [424]
+14:13:13.134-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bank Statement Form (ALL Bank) [424]
+14:13:13.134-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Cost Transaction Ledger (Cost Details) [424]
+14:13:13.136-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Inventory Adjustment Form [424]
+14:13:13.139-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Approve/ Reject Purchase Return Form [424]
+14:13:13.139-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [424]
+14:13:13.142-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Purchase Return Form [424]
+14:13:13.142-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report [424]
+14:13:13.145-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [424]
+14:13:13.148-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Inventory Movement Form [424]
+14:13:13.148-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report For Bill Checker [424]
+14:13:13.148-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Approval Status_Bill Approval Status [424]
+14:13:13.151-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Multiple Bill Payment [424]
+14:13:13.154-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Treasury Payment [424]
+14:13:13.157-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [424]
+14:13:13.157-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [424]
+14:13:13.413-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [424]
+14:16:52.046===========> DB.executeUpdate: INSERT INTO AD_Column (AD_Column_ID,Version,Name,Description,Help,AD_Table_ID,ColumnName,FieldLength,IsKey,IsParent,IsMandatory,IsTranslated,IsIdentifier,SeqNo,IsEncrypted,AD_Reference_ID,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,AD_Element_ID,IsUpdateable,IsSelectionColumn,EntityType,IsSyncDatabase,IsAlwaysUpdateable,IsAutocomplete,IsAllowLogging,AD_Column_UU,IsAllowCopy,SeqNoSelection,IsToolbarButton,IsSecure,IsHtml,IsPartitionKey) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Column_76f9dbe6-9291-4f45-b157-9493d4b45cc0] [360]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(533, CITY) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor165.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3572)
+	at org.compiere.model.PO.saveNew(PO.java:3546)
+	at org.compiere.model.PO.save(PO.java:2523)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2763)
+
+14:16:52.055===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(533, CITY) already exists. [360]
+14:16:52.055-----------> MColumn.doInsert: [POSaveAD_Column_76f9dbe6-9291-4f45-b157-9493d4b45cc0]Not inserted - AD_Column [360]
+14:16:52.130===========> MColumn.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(533, CITY) already exists. [360]
+14:16:52.135-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(533, CITY) already exists. [360]
+14:24:49.250-----------> GridTable.saveWarning: FillMandatory - Data Type
+ [424]
+14:26:42.303===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [899]

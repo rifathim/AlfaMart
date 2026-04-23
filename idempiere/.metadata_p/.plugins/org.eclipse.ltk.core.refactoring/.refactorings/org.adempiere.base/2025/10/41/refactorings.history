@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;MWFActivity.java&apos; to &apos;org.adempiere.base/src/org.compiere.wf&apos;&#x0A;- Original project: &apos;org.adempiere.base&apos;&#x0A;- Destination element: &apos;org.adempiere.base/src/org.compiere.wf&apos;&#x0A;- Original element: &apos;org.compiere.wf.MWFActivity.java&apos;" description="Copy compilation unit" destination="/src=/optional=/true=/=/maven.pomderived=/true=/&lt;org.compiere.wf" element1="/src=/optional=/true=/=/maven.pomderived=/true=/&lt;org.compiere.wf{MWFActivity.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1759833232869" units="1" version="1.0"/>
+</session>

@@ -1,0 +1,26 @@
+*** 2026-01-19 15:06:25.828 idempiere Log (CLogFile) ***
+15:06:25.828 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+15:06:25.828 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+15:06:25.831-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+15:06:28.088-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+15:06:28.109-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+15:06:28.110-----------> EMail.isValid: From is invalid=null [35]
+15:06:28.110-----------> EMail.isValid: From is invalid=null [35]
+15:06:28.113-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+15:06:28.732           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+15:06:29.579-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+15:06:29.877-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.adempiere/172.16.253.22:5562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+15:06:30.056-----------> Node: [172.16.9.212]:5701 [adempiere.adempiere/172.16.253.22:5562] [5.3.7] No join method is enabled! Starting standalone. [35]
+15:06:31.253-----------> Sysnova_Validator.initialize:  [35]
+15:06:42.373===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [496]
+15:08:31.610-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [506]
+15:32:24.999-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [492]
+15:32:25.041-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm Material Receive to Complete</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Material Code</font></td><td BGCOLOR='#33ccff'><font size=3>Order Quantity</font></td><td BGCOLOR='#33ccff'><font size=3>Received Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>1010</font></td><td BGCOLOR='#87AFC7'><font size=3>1000</font></td><td BGCOLOR='#87AFC7'><font size=3>2</font></td></tr></table><table> [492]
+15:32:31.197-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Make sure your printer is ready.</font><br><font size=2 face=verdana></n><font color=blue face=verdana> GRN Number: 1000084</n> [500]
+15:51:19.771-----------> Msg.getMsg: NOT found:  RMADoc No : : 990011 
+ [430]
+17:10:39.122-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1088]
+17:10:39.629-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [430]
+17:10:40.162-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1083]
+
+*** 2026-01-20 11:31:20.216 idempiere Log (CLogFile) ***

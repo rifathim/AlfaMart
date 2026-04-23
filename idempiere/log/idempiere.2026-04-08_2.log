@@ -1,0 +1,85 @@
+*** 2026-04-08 09:29:31.68 idempiere Log (CLogFile) ***
+09:29:31.679 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+09:29:31.680 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+09:29:31.683-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+09:29:33.479-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+09:29:33.507-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+09:29:33.508-----------> EMail.isValid: From is invalid=null [35]
+09:29:33.508-----------> EMail.isValid: From is invalid=null [35]
+09:29:33.511-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+09:29:34.076           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+09:29:34.864-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+09:29:35.166-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+09:29:35.331-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+09:29:36.314-----------> Sysnova_Validator.initialize:  [35]
+09:29:52.367-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [401]
+09:31:36.580-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [488]
+09:32:55.138===========> Doc_AssetTransfer.post:  [475]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MCurrency.getStdPrecision()" because "c" is null
+	at org.compiere.model.MCurrency.getStdPrecision(MCurrency.java:245)
+	at org.compiere.acct.FactLine.setAmtSource(FactLine.java:253)
+	at org.compiere.acct.Fact.balanceSegment(Fact.java:485)
+	at org.compiere.acct.Fact.balanceSegments(Fact.java:411)
+	at org.compiere.acct.Doc.postLogic(Doc.java:826)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:339)
+	at org.compiere.acct.Doc.postImmediate(Doc.java:249)
+	at org.compiere.acct.Doc.manualPosting(Doc.java:286)
+	at org.adempiere.webui.apps.AEnv.postImmediate(AEnv.java:387)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$48.onCallback(AbstractADWindowContent.java:3879)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$48.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.window.Dialog$1.onCallback(Dialog.java:342)
+	at org.adempiere.webui.window.Dialog$1.onCallback(Dialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+
+10:56:18.601-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [480]
+10:56:19.640-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [905]
+10:56:21.666-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [940]
+11:10:40.624-----------> GridTable.saveWarning: FillMandatory - Data Type
+ [409]
+11:11:56.963-----------> GridTable.saveWarning: FillMandatory - Data Type
+ [480]
+11:12:22.677===========> DB.executeUpdate: UPDATE AD_ImpFormat_Row SET AD_Column_ID=?,Updated=?,UpdatedBy=? WHERE AD_ImpFormat_Row_ID=1000063 [POSaveAD_ImpFormat_Row_7f071287-8193-4773-8cc2-51b3ba19dfa6] [480]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_impformat_row_ad_column"
+  Detail: Key (ad_impformat_id, ad_column_id)=(1000003, 1009001) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor164.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doUpdate(PO.java:3324)
+	at org.compiere.model.PO.saveUpdate(PO.java:2981)
+	at org.compiere.model.PO.save(PO.java:2543)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2763)
+
+11:12:22.689===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_impformat_row_ad_column"
+  Detail: Key (ad_impformat_id, ad_column_id)=(1000003, 1009001) already exists. [480]
+11:12:22.689-----------> MImpFormatRow.doUpdate: [POSaveAD_ImpFormat_Row_7f071287-8193-4773-8cc2-51b3ba19dfa6]Not updated - AD_ImpFormat_Row [480]
+11:12:22.752===========> MImpFormatRow.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_impformat_row_ad_column"
+  Detail: Key (ad_impformat_id, ad_column_id)=(1000003, 1009001) already exists. [480]
+11:12:22.789-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_impformat_row_ad_column"
+  Detail: Key (ad_impformat_id, ad_column_id)=(1000003, 1009001) already exists. [480]

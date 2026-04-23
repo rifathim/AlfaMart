@@ -1,0 +1,116 @@
+*** 2025-10-13 16:38:59.628 idempiere Log (CLogFile) ***
+16:38:59.628 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+16:38:59.630 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+16:38:59.637-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+16:39:06.054-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:39:06.061-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:39:06.061-----------> EMail.isValid: From is invalid=null [26]
+16:39:06.062-----------> EMail.isValid: From is invalid=null [26]
+16:39:06.066-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+16:39:07.915           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+16:39:09.765-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+16:39:10.459-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+16:39:10.837-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+16:39:10.902-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Could not resolve module: org.idempiere.test [312]
+  Unresolved requirement: Import-Package: org.assertj.core.api; version="3.22.0"
+ [24]
+16:39:13.758-----------> Sysnova_Validator.initialize:  [26]
+16:39:13.874-----------> Sysnova_Validator.initialize:  [26]
+16:41:14.041-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [255]
+16:42:53.349===========> DspExtendlet.service: Failed to load the resource: /js/chosenbox/css/chosenbox.css.dsp [195]
+16:42:53.358===========> AbstractExtendlet.service: Unable to load ~./js/chosenbox/css/chosenbox.css.dsp [195]
+java.io.FileNotFoundException: Failed to load the resource: /js/chosenbox/css/chosenbox.css.dsp
+	at org.zkoss.web.util.resource.DspExtendlet.service(DspExtendlet.java:88)
+	at org.zkoss.web.util.resource.ClassWebResource.web0(ClassWebResource.java:599)
+	at org.zkoss.web.util.resource.ClassWebResource.web(ClassWebResource.java:586)
+	at org.zkoss.web.util.resource.ClassWebResource.service(ClassWebResource.java:295)
+	at org.zkoss.web.util.resource.ClassWebResource$CWC.include(ClassWebResource.java:834)
+	at org.zkoss.zk.ui.http.WcsExtendlet.service(WcsExtendlet.java:134)
+	at org.zkoss.web.util.resource.ClassWebResource.web0(ClassWebResource.java:599)
+	at org.zkoss.web.util.resource.ClassWebResource.web(ClassWebResource.java:586)
+	at org.zkoss.web.util.resource.ClassWebResource.service(ClassWebResource.java:295)
+	at org.zkoss.zk.au.http.DHtmlResourceServlet.doGet0(DHtmlResourceServlet.java:125)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:343)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:503)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+
+16:43:04.002-----------> HttpChannel.handleException: /webui/index.zul [192]
+org.zkoss.zk.ui.UiException: Page not found: ~./theme/kbs/preference.zul
+	at org.zkoss.zk.ui.http.ExecutionImpl.getPageDefinition(ExecutionImpl.java:396)
+	at org.zkoss.zul.Include.afterCompose(Include.java:509)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreateChild0(UiEngineImpl.java:942)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreateChild(UiEngineImpl.java:891)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreate0(UiEngineImpl.java:778)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreateChild(UiEngineImpl.java:838)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreate0(UiEngineImpl.java:796)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreate(UiEngineImpl.java:742)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execNewPage0(UiEngineImpl.java:465)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execNewPage(UiEngineImpl.java:373)
+	at org.zkoss.zk.ui.http.DHtmlLayoutServlet.process(DHtmlLayoutServlet.java:253)
+	at org.zkoss.zk.ui.http.DHtmlLayoutServlet.doGet(DHtmlLayoutServlet.java:170)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:503)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+
+16:43:06.125-----------> HttpChannel.handleException: /webui/index.zul [199]
+org.zkoss.zk.ui.UiException: Page not found: ~./theme/kbs/preference.zul
+	at org.zkoss.zk.ui.http.ExecutionImpl.getPageDefinition(ExecutionImpl.java:396)
+	at org.zkoss.zul.Include.afterCompose(Include.java:509)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreateChild0(UiEngineImpl.java:942)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreateChild(UiEngineImpl.java:891)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreate0(UiEngineImpl.java:778)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreateChild(UiEngineImpl.java:838)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreate0(UiEngineImpl.java:796)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreate(UiEngineImpl.java:742)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execNewPage0(UiEngineImpl.java:465)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execNewPage(UiEngineImpl.java:373)
+	at org.zkoss.zk.ui.http.DHtmlLayoutServlet.process(DHtmlLayoutServlet.java:253)
+	at org.zkoss.zk.ui.http.DHtmlLayoutServlet.doGet(DHtmlLayoutServlet.java:170)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:503)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+
+16:43:07.861-----------> HttpChannel.handleException: /webui/index.zul [196]
+org.zkoss.zk.ui.UiException: Page not found: ~./theme/kbs/preference.zul
+	at org.zkoss.zk.ui.http.ExecutionImpl.getPageDefinition(ExecutionImpl.java:396)
+	at org.zkoss.zul.Include.afterCompose(Include.java:509)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreateChild0(UiEngineImpl.java:942)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreateChild(UiEngineImpl.java:891)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreate0(UiEngineImpl.java:778)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreateChild(UiEngineImpl.java:838)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreate0(UiEngineImpl.java:796)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execCreate(UiEngineImpl.java:742)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execNewPage0(UiEngineImpl.java:465)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execNewPage(UiEngineImpl.java:373)
+	at org.zkoss.zk.ui.http.DHtmlLayoutServlet.process(DHtmlLayoutServlet.java:253)
+	at org.zkoss.zk.ui.http.DHtmlLayoutServlet.doGet(DHtmlLayoutServlet.java:170)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:503)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+

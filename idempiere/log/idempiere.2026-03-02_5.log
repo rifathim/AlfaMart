@@ -1,0 +1,50 @@
+*** 2026-03-02 10:32:15.707 idempiere Log (CLogFile) ***
+10:32:15.707 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+10:32:15.708 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+10:32:15.710-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+10:32:17.659-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+10:32:17.678-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+10:32:17.678-----------> EMail.isValid: From is invalid=null [35]
+10:32:17.679-----------> EMail.isValid: From is invalid=null [35]
+10:32:17.681-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+10:32:18.395           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+10:32:19.106-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+10:32:19.382-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfatest/172.16.253.22:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+10:32:19.540-----------> Node: [172.16.9.212]:5701 [adempiere.alfatest/172.16.253.22:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+10:32:20.511-----------> Sysnova_Validator.initialize:  [35]
+10:34:20.628-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [469]
+10:36:42.989-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000101-Purchase Order Local,DocNoSequence_ID=0] [458]
+10:36:46.301-----------> MOrderLineExt.save: beforeSave - MOrderLine[0, Line=0, Ordered=20, Delivered=0.0, Invoiced=0.0, Reserved=0.0, LineNet=360] [458]
+org.adempiere.exceptions.ProductNotOnPriceListException: Product is not on Price List -> Product: 1000003 - Test Non-merchandise Product, Price List: Alfamart Bangladesh Purchase Price List, Date: 03/02/2026
+	at org.compiere.model.MOrderLine.beforeSave(MOrderLine.java:847)
+	at org.sysnova.general.model.MOrderLineExt.beforeSave(MOrderLineExt.java:143)
+	at org.compiere.model.PO.save(PO.java:2438)
+	at org.sysnova.webui.apps.form.WRfqToPOInfo.PO_Save(WRfqToPOInfo.java:1790)
+	at org.sysnova.webui.apps.form.WRfqToPOInfo.onEvent(WRfqToPOInfo.java:1066)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+
+11:26:19.193-----------> Msg.getMsg: NOT found: Receive Date [458]
+11:26:19.321-----------> Msg.getMsg: NOT found: Waiting Products [458]
+11:26:34.317===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment for Checking, Bill Checking Form, Bill Receive By Treasury] [454]
+11:28:58.909-----------> GridTable.saveWarning: FillMandatory - Price List
+ [458]
+11:29:03.587-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000101-Purchase Order Local,DocNoSequence_ID=0] [737]
+11:30:05.193-----------> Msg.getMsg: NOT found: Don't Login with * Organization [402]
+11:30:14.396===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment for Checking, Bill Checking Form, Bill Receive By Treasury] [737]
+11:32:12.273-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [402]
+11:32:12.314-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm Material Receive to Complete</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Material Code</font></td><td BGCOLOR='#33ccff'><font size=3>Order Quantity</font></td><td BGCOLOR='#33ccff'><font size=3>Received Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>102</font></td><td BGCOLOR='#87AFC7'><font size=3>100</font></td><td BGCOLOR='#87AFC7'><font size=3>100</font></td></tr></table><table> [402]

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="org.compiere.model.MInvoiceLine"/>
+    <fullyQualifiedTypeName name="org.sysnova.model.MInvoiceExt"/>
+    <fullyQualifiedTypeName name="org.compiere.model.MInvoice"/>
+    <fullyQualifiedTypeName name="org.sysnova.fixedasset.webui.editor.WPAttributeEditor1"/>
+</qualifiedTypeNameHistroy>

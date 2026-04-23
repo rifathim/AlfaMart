@@ -1,0 +1,21 @@
+*** 2026-03-03 09:59:52.833 idempiere Log (CLogFile) ***
+09:59:52.830 ConfigurationData.load: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiereEnv.properties [1]
+09:59:53.064 AnnotationBasedModelFactory.lambda$0: AnnotationBasedModelFactory loaded 751 classes in 0.435s [40]
+09:59:56.471 Config.test: OK: JavaHome=/usr/lib/jvm/java-17-openjdk-amd64 [1]
+09:59:56.472 Config.test: OK: Version=17.0.17 [1]
+10:00:00.378 KeyStoreMgt.<init>: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [1]
+10:00:00.381 ConfigurationData.testAdempiere: OK: AdempiereHome = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere [1]
+10:00:00.381 KeyStoreMgt.<init>: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [1]
+10:00:00.384 ConfigurationData.testAdempiere: OK: KeyStore = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [1]
+10:00:16.896 ConfigPostgreSQL.test: OK: Database Server = /172.16.9.50 [1]
+10:00:16.910 ConfigPostgreSQL.test: OK: Database Port = 7562 [1]
+10:00:17.093===========> ConfigPostgreSQL.testJDBC: org.postgresql.util.PSQLException: FATAL: password authentication failed for user "postgres" [1]
+10:00:17.093-----------> ConfigPostgreSQL.test: Error connecting: jdbc:postgresql://172.16.9.50:7562/template1 - postgres/******** [1]
+10:00:17.094 ConfigPostgreSQL.test: OK: System Connection = jdbc:postgresql://172.16.9.50:7562/template1 [1]
+10:00:17.171 ConfigPostgreSQL.test: OK: Database User = adempiere [1]
+10:00:17.559 ConfigurationData.testMail: OK: EMail not configured [1]
+10:00:18.047 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [1]
+10:00:18.079 ConfigurationData.save: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiereEnv.properties [1]
+10:00:18.084-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [1]
+
+*** 2026-03-03 10:00:18.342 idempiere Log (CLogFile) ***

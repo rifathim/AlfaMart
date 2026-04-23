@@ -1,0 +1,70 @@
+*** 2025-12-23 11:28:23.324 idempiere Log (CLogFile) ***
+11:28:23.323 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+11:28:23.324 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+11:28:23.333-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+11:28:26.887-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+11:28:26.908-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+11:28:26.909-----------> EMail.isValid: From is invalid=null [26]
+11:28:26.909-----------> EMail.isValid: From is invalid=null [26]
+11:28:26.915-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+11:28:28.598           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+11:28:29.886-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+11:28:30.367-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+11:28:30.640-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+11:28:33.196-----------> Sysnova_Validator.initialize:  [26]
+11:28:33.279-----------> Sysnova_Validator.initialize:  [26]
+11:29:14.667===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [182]
+11:30:18.224===========> UiEngineImpl.handleError:  [182]
+java.lang.RuntimeException: java.lang.ClassCastException: class org.sysnova.fixedasset.model.CalloutA_Asset_TransferNew cannot be cast to class org.adempiere.base.IColumnCallout (org.sysnova.fixedasset.model.CalloutA_Asset_TransferNew is in unnamed module of loader org.eclipse.osgi.internal.loader.EquinoxClassLoader @4e4d0383; org.adempiere.base.IColumnCallout is in unnamed module of loader org.eclipse.osgi.internal.loader.EquinoxClassLoader @32ad2252)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.onEditDetail(CompositeADTabbox.java:342)
+	at org.adempiere.webui.adwindow.CompositeADTabbox$1$1.onCallback(CompositeADTabbox.java:135)
+	at org.adempiere.webui.adwindow.CompositeADTabbox$1$1.onCallback(CompositeADTabbox.java:1)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.saveAndNavigate(AbstractADWindowContent.java:1691)
+	at org.adempiere.webui.adwindow.CompositeADTabbox$1.onEvent(CompositeADTabbox.java:131)
+	at org.adempiere.webui.adwindow.DetailPane.onEdit(DetailPane.java:1025)
+	at org.adempiere.webui.adwindow.DetailPane$4.onEvent(DetailPane.java:370)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+caused by: java.lang.ClassCastException: class org.sysnova.fixedasset.model.CalloutA_Asset_TransferNew cannot be cast to class org.adempiere.base.IColumnCallout (org.sysnova.fixedasset.model.CalloutA_Asset_TransferNew is in unnamed module of loader org.eclipse.osgi.internal.loader.EquinoxClassLoader @4e4d0383; org.adempiere.base.IColumnCallout is in unnamed module of loader org.eclipse.osgi.internal.loader.EquinoxClassLoader @32ad2252)
+	at org.sysnova.fixedasset.factory.CalloutFactory.getColumnCallouts(CalloutFactory.java:18)
+	at org.adempiere.base.ColumnCalloutManager.findCallout(ColumnCalloutManager.java:109)
+	at org.adempiere.base.Core.findCallout(Core.java:160)
+	at org.compiere.model.GridTab.processCallout(GridTab.java:3116)
+	at org.compiere.model.GridTab.dataNew(GridTab.java:1171)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$21.onCallback(AbstractADWindowContent.java:2456)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$21.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.saveAndNavigate(AbstractADWindowContent.java:1691)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onNewCallback(AbstractADWindowContent.java:2451)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$20.onCallback(AbstractADWindowContent.java:2427)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$20.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onNew(AbstractADWindowContent.java:2433)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.setActiveTab0(AbstractADWindowContent.java:1785)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$17.onCallback(AbstractADWindowContent.java:1640)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$17.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.saveAndNavigate(AbstractADWindowContent.java:1691)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.setActiveTab(AbstractADWindowContent.java:1653)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onEvent(AbstractADWindowContent.java:1509)
+	at org.adempiere.webui.adwindow.ADWindowContent.onEvent(ADWindowContent.java:167)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.onEditDetail(CompositeADTabbox.java:340)
+	at org.adempiere.webui.adwindow.CompositeADTabbox$1$1.onCallback(CompositeADTabbox.java:135)
+	at org.adempiere.webui.adwindow.CompositeADTabbox$1$1.onCallback(CompositeADTabbox.java:1)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.saveAndNavigate(AbstractADWindowContent.java:1691)
+	at org.adempiere.webui.adwindow.CompositeADTabbox$1.onEvent(CompositeADTabbox.java:131)
+	at org.adempiere.webui.adwindow.DetailPane.onEdit(DetailPane.java:1025)
+	at org.adempiere.webui.adwindow.DetailPane$4.onEvent(DetailPane.java:370)
+
+11:30:33.450-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [238]

@@ -1,0 +1,194 @@
+*** 2025-12-21 18:13:24.202 idempiere Log (CLogFile) ***
+18:13:24.201 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+18:13:24.203 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+18:13:24.214-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+18:13:28.241-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+18:13:28.267-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+18:13:28.268-----------> EMail.isValid: From is invalid=null [26]
+18:13:28.268-----------> EMail.isValid: From is invalid=null [26]
+18:13:28.275-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+18:13:30.462           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+18:13:32.991-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+18:13:34.328-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+18:13:34.974-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+18:13:38.152-----------> Sysnova_Validator.initialize:  [26]
+18:13:38.285-----------> Sysnova_Validator.initialize:  [26]
+18:13:59.485===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [180]
+18:14:27.840-----------> MWFActivity.run: MWFNode[190-(DocComplete),Action=DocumentAction=CO] [256]
+java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at org.sysnova.model.MInOutExt.completeIt(MInOutExt.java:179)
+	at org.compiere.process.DocumentEngine.completeIt(DocumentEngine.java:560)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:329)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MInOut.processIt(MInOut.java:1394)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+18:14:27.865===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_0611ecdc-dc55-49cf-ace3-a8bc09388d71] - AD_WF_Activity.AD_WF_Activity_ID=1001595 [256]
+18:14:27.867===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_0611ecdc-dc55-49cf-ace3-a8bc09388d71] - AD_WF_Activity.AD_WF_Activity_ID=1001595 [256]
+18:14:27.924===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_0611ecdc-dc55-49cf-ace3-a8bc09388d71] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1001634 [256]
+18:14:27.924===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_0611ecdc-dc55-49cf-ace3-a8bc09388d71] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1001634 [256]
+18:15:38.538-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [242]
+18:19:27.339-----------> MWFActivity.run: MWFNode[190-(DocComplete),Action=DocumentAction=CO] [299]
+java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at org.sysnova.model.MInOutExt.completeIt(MInOutExt.java:179)
+	at org.compiere.process.DocumentEngine.completeIt(DocumentEngine.java:560)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:329)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MInOut.processIt(MInOut.java:1394)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+18:19:27.361===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_2eb0b812-63e3-4597-87ae-232737342527] - AD_WF_Activity.AD_WF_Activity_ID=1001599 [299]
+18:19:27.362===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_2eb0b812-63e3-4597-87ae-232737342527] - AD_WF_Activity.AD_WF_Activity_ID=1001599 [299]
+18:19:27.424===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_2eb0b812-63e3-4597-87ae-232737342527] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1001638 [299]
+18:19:27.424===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_2eb0b812-63e3-4597-87ae-232737342527] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1001638 [299]
+18:20:24.775-----------> MWFActivity.run: MWFNode[190-(DocComplete),Action=DocumentAction=CO] [238]
+java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at org.sysnova.model.MInOutExt.completeIt(MInOutExt.java:179)
+	at org.compiere.process.DocumentEngine.completeIt(DocumentEngine.java:560)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:329)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MInOut.processIt(MInOut.java:1394)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+18:20:24.789===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_aa60669c-f418-487b-b044-f470bfeb9ddd] - AD_WF_Activity.AD_WF_Activity_ID=1001603 [238]
+18:20:24.789===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_aa60669c-f418-487b-b044-f470bfeb9ddd] - AD_WF_Activity.AD_WF_Activity_ID=1001603 [238]
+18:20:24.852===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_aa60669c-f418-487b-b044-f470bfeb9ddd] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1001642 [238]
+18:20:24.852===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_aa60669c-f418-487b-b044-f470bfeb9ddd] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1001642 [238]
+18:25:51.063-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>   [179]
+18:25:53.177-----------> Msg.getMsg: NOT found: info [191]
+18:26:27.595-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>  <font color=red size=3><b> N.B. This Document will be Completed. There will be no further way to forward. </b> </font> [197]
+18:26:30.473-----------> Msg.getMsg: NOT found: info [191]
+18:26:47.981===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [339]
+18:28:03.256-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [179]
+18:28:11.362-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [179]
+18:28:11.408-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm Material Receive to Complete</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Material Code</font></td><td BGCOLOR='#33ccff'><font size=3>Order Quantity</font></td><td BGCOLOR='#33ccff'><font size=3>Received Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>102</font></td><td BGCOLOR='#87AFC7'><font size=3>25</font></td><td BGCOLOR='#87AFC7'><font size=3>25</font></td></tr></table><table> [179]
+18:28:16.832-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Make sure your printer is ready.</font><br><font size=2 face=verdana></n><font color=blue face=verdana> GRN Number: 1000048</n> [191]
+18:28:55.397-----------> MWFActivity.run: MWFNode[190-(DocComplete),Action=DocumentAction=CO] [279]
+java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at org.sysnova.model.MInOutExt.completeIt(MInOutExt.java:179)
+	at org.compiere.process.DocumentEngine.completeIt(DocumentEngine.java:560)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:329)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MInOut.processIt(MInOut.java:1394)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+18:28:55.415===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_04510e88-1e61-4a6a-b482-89fd12ae3aff] - AD_WF_Activity.AD_WF_Activity_ID=1001611 [279]
+18:28:55.415===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_04510e88-1e61-4a6a-b482-89fd12ae3aff] - AD_WF_Activity.AD_WF_Activity_ID=1001611 [279]
+18:28:55.475===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_04510e88-1e61-4a6a-b482-89fd12ae3aff] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1001651 [279]
+18:28:55.476===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_04510e88-1e61-4a6a-b482-89fd12ae3aff] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1001651 [279]
+18:35:34.116-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000053-Bill Checking,DocNoSequence_ID=0] [179]
+18:35:34.341-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Save successfully. <br> Make sure your printer is ready.</font><br><font size=2 face=verdana> Bill No : BL800064 is saved.</n> [179]
+18:36:06.289-----------> Msg.getMsg: NOT found: Bill To Be Assigned [175]
+18:36:35.088===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [179]
+18:36:49.055-----------> Msg.getMsg: NOT found: Bill To Be Assigned [179]
+18:36:53.008-----------> Msg.getMsg: NOT found: Bill To Be Assigned [339]
+18:37:01.447-----------> Msg.getMsg: NOT found: Bill To Be Assigned [179]
+18:37:01.566-----------> Msg.getMsg: NOT found: Assignement Saved Successfully. [179]
+18:37:16.109===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [175]
+18:45:31.450-----------> Msg.getMsg: NOT found: info [356]
+18:46:01.575===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [191]
+18:46:28.954-----------> Msg.getMsg: NOT found:  Please Select Forward To. [175]
+18:46:33.500-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>   [191]
+18:46:35.078-----------> Msg.getMsg: NOT found: info [175]
+18:47:05.016-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>  <font color=red size=3><b> N.B. This Document will be Completed. There will be no further way to forward. </b> </font> [179]
+18:47:09.477-----------> Msg.getMsg: NOT found: info [339]
+18:47:32.399===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [175]
+18:47:54.828-----------> Msg.getMsg: NOT found: Bill To Be Assigned [179]
+18:48:21.219-----------> Msg.getMsg: NOT found: Bill To Be Assigned [191]
+18:48:25.601-----------> Msg.getMsg: NOT found: Bill To Be Assigned [179]
+18:48:55.531===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [356]
+18:49:13.503-----------> Msg.getMsg: NOT found: Bill To Be Assigned [175]
+18:49:15.756-----------> Msg.getMsg: NOT found: Bill To Be Assigned [191]
+18:50:09.644===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [191]
+18:50:18.313-----------> Msg.getMsg: NOT found: Bill To Be Assigned [179]
+18:50:57.538-----------> Msg.getMsg: NOT found: Bill To Be Assigned [191]
+18:50:57.847-----------> Msg.getMsg: NOT found: Bill Received Successfully. [191]
+18:51:14.909===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [422]
+18:51:38.255-----------> Msg.getMsg: NOT found: Bill To Be Assigned [175]
+18:53:52.700===========> MPaymentBillExt.set_Value: Column not found - C_Payment.datedeposit [339]
+18:53:52.713===========> MPaymentBillExt.saveError: ColumnNotFound - C_Payment.datedeposit [339]
+18:53:53.677-----------> Msg.getMsg: NOT found: </br> SMS can not be sent. [339]
+18:53:53.679-----------> Msg.getMsg: NOT found: Bill To Be Assigned [339]
+18:53:53.800-----------> Msg.getMsg: NOT found: Payment Received Successfully. [339]
+18:53:53.801-----------> Msg.getMsg: NOT found: Bill To Be Assigned [339]
+18:54:29.866===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [175]
+19:29:55.170-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [422]
+19:29:56.148-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [179]
+19:29:57.153-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [356]
+19:56:45.668-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [339]
+19:56:47.737-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [179]
+19:56:52.060-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [175]
+
+*** 2025-12-22 08:55:05.57 idempiere Log (CLogFile) ***

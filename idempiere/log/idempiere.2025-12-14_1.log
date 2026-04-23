@@ -1,0 +1,42 @@
+*** 2025-12-14 09:59:52.389 idempiere Log (CLogFile) ***
+09:59:52.388 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+09:59:52.390 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+09:59:52.395-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+09:59:55.854-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:59:55.884-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:59:55.885-----------> EMail.isValid: From is invalid=null [26]
+09:59:55.885-----------> EMail.isValid: From is invalid=null [26]
+09:59:55.893-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+09:59:57.687           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+09:59:59.248-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+09:59:59.889-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+10:00:00.243-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+10:00:02.856-----------> Sysnova_Validator.initialize:  [26]
+10:00:02.917-----------> Sysnova_Validator.initialize:  [26]
+10:00:31.249===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [193]
+10:00:33.832===========> MOrg.loadPO: NO Data found for AD_Org_UU='6458df9f-1b2d-4754-af97-bad165d619fb' [241]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.loadByUU(PO.java:1500)
+	at org.compiere.model.MTable.getPOByUU(MTable.java:742)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:369)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+	at fi.jawsy.jawwa.zk.atmosphere.AtmosphereServerPush$EventListenerWrapper.onEvent(AtmosphereServerPush.java:219)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleInfo.invoke(DesktopImpl.java:1828)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleListener.onEvent(DesktopImpl.java:1843)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+
+10:01:57.669-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: org.apache.felix.scr.impl.manager.SingleComponentManager.getService() returned a service object of type org.sysnova.fixedasset.factory.CalloutFactory that is not an instance of the service class org.adempiere.base.ICalloutFactory [24]
+10:02:03.067-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [248]

@@ -1,0 +1,139 @@
+*** 2025-12-21 17:48:01.716 idempiere Log (CLogFile) ***
+17:48:01.716 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+17:48:01.718 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+17:48:01.724-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+17:48:05.074-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+17:48:05.096-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+17:48:05.096-----------> EMail.isValid: From is invalid=null [26]
+17:48:05.097-----------> EMail.isValid: From is invalid=null [26]
+17:48:05.102-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+17:48:06.806           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+17:48:08.494-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+17:48:09.151-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+17:48:09.493-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+17:48:12.708-----------> Sysnova_Validator.initialize:  [26]
+17:48:12.779-----------> Sysnova_Validator.initialize:  [26]
+17:49:30.804===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [193]
+17:50:12.996-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [248]
+17:53:02.371-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>   [343]
+17:53:04.374-----------> Msg.getMsg: NOT found: info [187]
+17:57:07.418-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>  <font color=red size=3><b> N.B. This Document will be Completed. There will be no further way to forward. </b> </font> [188]
+17:57:09.675-----------> Msg.getMsg: NOT found: info [340]
+17:57:31.281===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [188]
+18:05:37.718-----------> GridTable.saveWarning: FillMandatory - Movement Type
+ [188]
+18:06:11.198===========> Trx.commit: SvrProcess_db8bb6a5-2b1b-48fc-aadc-550903dc36c3 [247]
+org.postgresql.util.PSQLException: ERROR: insert or update on table "m_inoutline" violates foreign key constraint "mlocator_minoutline"
+  Detail: Key (m_locator_id)=(0) is not present in table "m_locator".; State=23503; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:329)
+	at org.postgresql.jdbc.PgConnection.executeTransactionCommand(PgConnection.java:981)
+	at org.postgresql.jdbc.PgConnection.commit(PgConnection.java:1003)
+	at com.zaxxer.hikari.pool.ProxyConnection.commit(ProxyConnection.java:378)
+	at com.zaxxer.hikari.pool.HikariProxyConnection.commit(HikariProxyConnection.java)
+	at org.compiere.util.Trx.commit(Trx.java:416)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:175)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+18:06:11.215===========> CreateFromInOut.startProcess: Commit failed. [247]
+org.postgresql.util.PSQLException: ERROR: insert or update on table "m_inoutline" violates foreign key constraint "mlocator_minoutline"
+  Detail: Key (m_locator_id)=(0) is not present in table "m_locator".; State=23503; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:329)
+	at org.postgresql.jdbc.PgConnection.executeTransactionCommand(PgConnection.java:981)
+	at org.postgresql.jdbc.PgConnection.commit(PgConnection.java:1003)
+	at com.zaxxer.hikari.pool.ProxyConnection.commit(ProxyConnection.java:378)
+	at com.zaxxer.hikari.pool.HikariProxyConnection.commit(HikariProxyConnection.java)
+	at org.compiere.util.Trx.commit(Trx.java:416)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:175)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+18:06:19.202===========> Trx.commit: SvrProcess_b7e272c5-6627-4f00-9783-cffece6d8c7e [331]
+org.postgresql.util.PSQLException: ERROR: insert or update on table "m_inoutline" violates foreign key constraint "mlocator_minoutline"
+  Detail: Key (m_locator_id)=(0) is not present in table "m_locator".; State=23503; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:329)
+	at org.postgresql.jdbc.PgConnection.executeTransactionCommand(PgConnection.java:981)
+	at org.postgresql.jdbc.PgConnection.commit(PgConnection.java:1003)
+	at com.zaxxer.hikari.pool.ProxyConnection.commit(ProxyConnection.java:378)
+	at com.zaxxer.hikari.pool.HikariProxyConnection.commit(HikariProxyConnection.java)
+	at org.compiere.util.Trx.commit(Trx.java:416)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:175)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+18:06:19.215===========> CreateFromInOut.startProcess: Commit failed. [331]
+org.postgresql.util.PSQLException: ERROR: insert or update on table "m_inoutline" violates foreign key constraint "mlocator_minoutline"
+  Detail: Key (m_locator_id)=(0) is not present in table "m_locator".; State=23503; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:329)
+	at org.postgresql.jdbc.PgConnection.executeTransactionCommand(PgConnection.java:981)
+	at org.postgresql.jdbc.PgConnection.commit(PgConnection.java:1003)
+	at com.zaxxer.hikari.pool.ProxyConnection.commit(ProxyConnection.java:378)
+	at com.zaxxer.hikari.pool.HikariProxyConnection.commit(HikariProxyConnection.java)
+	at org.compiere.util.Trx.commit(Trx.java:416)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:175)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+18:09:06.882-----------> MWFActivity.run: MWFNode[190-(DocComplete),Action=DocumentAction=CO] [316]
+java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at org.sysnova.model.MInOutExt.completeIt(MInOutExt.java:179)
+	at org.compiere.process.DocumentEngine.completeIt(DocumentEngine.java:560)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:329)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MInOut.processIt(MInOut.java:1394)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:436)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:291)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:436)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:291)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:598)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+18:09:06.928===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_77346bb6-efdf-49c2-b787-25c418944fcc] - AD_WF_Activity.AD_WF_Activity_ID=1001591 [316]
+18:09:06.932===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_77346bb6-efdf-49c2-b787-25c418944fcc] - AD_WF_Activity.AD_WF_Activity_ID=1001591 [316]
+18:09:06.993===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_77346bb6-efdf-49c2-b787-25c418944fcc] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1001630 [316]
+18:09:06.994===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_77346bb6-efdf-49c2-b787-25c418944fcc] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1001630 [316]

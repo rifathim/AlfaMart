@@ -1,0 +1,147 @@
+*** 2025-12-15 12:38:58.594 idempiere Log (CLogFile) ***
+12:38:58.592 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+12:38:58.594 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+12:38:58.600-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+12:39:02.243-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:39:02.274-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:39:02.275-----------> EMail.isValid: From is invalid=null [26]
+12:39:02.275-----------> EMail.isValid: From is invalid=null [26]
+12:39:02.300-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+12:39:04.095           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+12:39:05.987-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+12:39:06.702-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+12:39:07.094-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+12:39:10.093-----------> Sysnova_Validator.initialize:  [26]
+12:39:10.196-----------> Sysnova_Validator.initialize:  [26]
+12:39:39.973===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [172]
+12:41:10.459-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [231]
+12:44:36.193===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [173]
+12:44:38.922===========> MOrg.loadPO: NO Data found for AD_Org_UU='6458df9f-1b2d-4754-af97-bad165d619fb' [176]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.loadByUU(PO.java:1500)
+	at org.compiere.model.MTable.getPOByUU(MTable.java:742)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:369)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+	at fi.jawsy.jawwa.zk.atmosphere.AtmosphereServerPush$EventListenerWrapper.onEvent(AtmosphereServerPush.java:219)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleInfo.invoke(DesktopImpl.java:1828)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleListener.onEvent(DesktopImpl.java:1843)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+
+12:47:59.968-----------> GridTable.saveWarning: FillMandatory - Supplier Status
+ [176]
+12:48:01.857-----------> GridTable.saveWarning: FillMandatory - Supplier Status
+ [172]
+12:50:10.152-----------> Msg.translate: NOT found: VAT Rate Not Selected [177]
+12:50:10.153===========> MOrderLineExt.saveError:  - VAT Rate Not Selected [177]
+12:50:10.153-----------> MOrderLineExt.save: beforeSave failed - MOrderLine[0, Line=10, Ordered=200, Delivered=0, Invoiced=0, Reserved=0, LineNet=1800000.00] [177]
+12:50:10.158-----------> GridTable.saveWarning:  - VAT Rate Not Selected [177]
+12:51:35.535-----------> Msg.getMsg: NOT found:  Please Select Forward To. [225]
+12:51:49.040-----------> Msg.getMsg: NOT found:  Please Select Forward To. [177]
+12:52:02.178-----------> Msg.getMsg: NOT found:  Please Select Forward To. [177]
+12:52:21.581-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>   [225]
+12:52:23.780-----------> Msg.getMsg: NOT found: info [177]
+12:53:30.972-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>  <font color=red size=3><b> N.B. This Document will be Completed. There will be no further way to forward. </b> </font> [172]
+12:53:40.460-----------> Msg.getMsg: NOT found: info [348]
+12:55:10.385-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000053-Bill Checking,DocNoSequence_ID=0] [177]
+12:55:10.672-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Save successfully. <br> Make sure your printer is ready.</font><br><font size=2 face=verdana> Bill No : BL800047 is saved.</n> [177]
+12:55:29.248-----------> Msg.getMsg: NOT found: Bill To Be Assigned [348]
+12:55:29.347===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [348]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.<init>(WBillCheckAssignment.java:180)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+
+12:55:40.481-----------> Msg.getMsg: NOT found: Bill To Be Assigned [172]
+12:55:40.562===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [172]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.onEvent(WBillCheckAssignment.java:391)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+
+12:57:06.235-----------> GridTable.saveWarning: FillMandatory - Movement Type
+ [172]
+12:58:56.262-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [172]
+12:58:56.272-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [172]
+12:58:56.277-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [172]
+12:58:56.283-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [172]
+12:58:56.292-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [172]
+12:58:56.308-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [172]
+12:58:56.309-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [172]
+12:58:56.309-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [172]
+12:58:56.322-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [172]
+12:58:56.323-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [172]
+12:58:56.323-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [172]
+12:58:56.323-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [172]
+12:58:56.323-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [172]
+12:58:56.324-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [172]
+12:58:56.324-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [172]
+12:58:56.324-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [172]
+12:58:56.324-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [172]
+12:58:56.329-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [172]
+12:58:56.334-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [172]
+12:58:56.340-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [172]
+12:58:56.346-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [172]
+12:58:56.351-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [172]
+12:58:56.355-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [172]
+12:58:56.355-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [172]
+12:58:56.356-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [172]
+12:58:56.363-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [172]
+12:58:56.368-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [172]
+12:58:56.368-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [172]
+12:58:56.372-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [172]
+12:58:56.377-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [172]
+12:58:56.377-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [172]
+12:58:56.875-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [172]
+13:05:12.952-----------> GridTable.createSelectSql: Failed to parse where clause. whereClause=(AD_Column.AD_Reference_Value_ID=@AD_Reference_ID@) AND  2=3 [225]
+13:05:13.608-----------> GridTable.createSelectSql: Failed to parse where clause. whereClause=(AD_Column.AD_Reference_Value_ID=@AD_Reference_ID@) AND  2=3 [177]

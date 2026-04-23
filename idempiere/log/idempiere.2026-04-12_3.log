@@ -1,0 +1,47 @@
+*** 2026-04-12 16:34:09.475 idempiere Log (CLogFile) ***
+16:34:09.474 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+16:34:09.475 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+16:34:09.478-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+16:34:12.511-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+16:34:12.548-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+16:34:12.548-----------> EMail.isValid: From is invalid=null [35]
+16:34:12.548-----------> EMail.isValid: From is invalid=null [35]
+16:34:12.551-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+16:34:13.338           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+16:34:14.145-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+16:34:14.431-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+16:34:14.573-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+16:34:15.587-----------> Sysnova_Validator.initialize:  [35]
+16:35:04.138===========> DB.getKeyNamePairs:  Select C_SalesRegion_ID,name from  C_SalesRegion   WHERE isActive='Y' and AD_Client_ID=1000001  and levelno = 4   order by name [440]
+org.postgresql.util.PSQLException: ERROR: column "levelno" does not exist
+  Position: 102; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.util.DB.getKeyNamePairsEx(DB.java:1825)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1784)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1758)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1735)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.getregion(WApproveRejectPOReturn.java:2481)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.createSelectionPanel(WApproveRejectPOReturn.java:482)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.<init>(WApproveRejectPOReturn.java:349)
+
+16:35:13.626-----------> Msg.getMsg: NOT found: Publisher Warrenty [437]
+16:35:36.168-----------> Msg.getMsg: NOT found: Publisher Warrenty [437]
+16:36:15.877-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [450]
+17:36:40.332-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [382]
+17:36:40.838-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [443]
+17:36:41.344-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [360]
+
+*** 2026-04-13 09:52:46.492 idempiere Log (CLogFile) ***

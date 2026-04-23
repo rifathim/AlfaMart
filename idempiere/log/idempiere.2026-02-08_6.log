@@ -1,0 +1,131 @@
+*** 2026-02-08 14:24:32.774 idempiere Log (CLogFile) ***
+14:24:32.773 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+14:24:32.774 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+14:24:32.777-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+14:24:37.207-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+14:24:37.256-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+14:24:37.257-----------> EMail.isValid: From is invalid=null [35]
+14:24:37.257-----------> EMail.isValid: From is invalid=null [35]
+14:24:37.259-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+14:24:37.958           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+14:24:38.795-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+14:24:39.080-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfatest/172.16.253.22:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+14:24:39.248-----------> Node: [172.16.9.212]:5701 [adempiere.alfatest/172.16.253.22:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+14:24:40.202-----------> Sysnova_Validator.initialize:  [35]
+14:26:40.418-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [537]
+14:27:21.801===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [454]
+14:28:09.110-----------> ValidateReadonlyComponent.service: Detected UI interaction with a read-only element: class org.adempiere.webui.component.ToolBarButton on event onClick from user alfaAdmin[1000042] [469]
+14:29:31.153===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [453]
+14:31:01.357===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [522]
+14:37:47.361===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [453]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:444)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+14:38:31.378-----------> ValidateReadonlyComponent.service: Detected UI interaction with a read-only element: class org.adempiere.webui.component.ToolBarButton on event onClick from user Zahidul[1000047] [454]
+14:41:18.094-----------> Msg.getMsg: NOT found: Bill To Be Assigned [526]
+14:47:13.512-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Save successfully. <br> Make sure your printer is ready.</font><br><font size=2 face=verdana> Bill No : BL-2625 is saved.</n> [469]
+14:47:44.815===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [526]
+14:49:38.484-----------> Msg.getMsg: NOT found: Bill To Be Assigned [526]
+14:49:46.193-----------> Msg.getMsg: NOT found: Bill To Be Assigned [528]
+14:49:46.462-----------> Msg.getMsg: NOT found: Assignement Saved Successfully. [528]
+14:50:42.938===========> UiEngineImpl.handleError:  [454]
+java.lang.IndexOutOfBoundsException: Index 2 out of bounds for length 2
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:3461)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+
+15:13:35.809-----------> Msg.getMsg: NOT found: Invoice Org is not matched with Bill/PO Org or it's child org.</br> Invoice No : INV-111111</br> Invoice Org : Alfamart Trading Bangladesh Limited [469]
+15:13:50.075-----------> Msg.getMsg: NOT found: Invoice Org is not matched with Bill/PO Org or it's child org.</br> Invoice No : INV-111111</br> Invoice Org : Alfamart Trading Bangladesh Limited [469]
+15:14:19.463===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [524]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:422)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+15:15:16.212-----------> Msg.getMsg: NOT found: Invoice Org is not matched with Bill/PO Org or it's child org.</br> Invoice No : INV-111111</br> Invoice Org : Alfamart Trading Bangladesh Limited [454]
+15:25:21.141-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [469]
+15:25:22.161-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [454]
+15:25:23.196-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [524]
+16:22:10.660-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Save successfully. <br> Make sure your printer is ready.</font><br><font size=2 face=verdana> Bill No : BL-1019 is saved.</n> [528]
+16:22:36.393-----------> Msg.getMsg: NOT found: Bill To Be Assigned [448]
+16:22:45.890-----------> Msg.getMsg: NOT found: Bill To Be Assigned [448]
+16:22:46.164-----------> Msg.getMsg: NOT found: Assignement Saved Successfully. [448]
+16:27:35.544-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [471]
+16:27:36.561-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [522]
+16:27:37.567-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [524]
+17:29:16.358-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1282]
+17:29:17.377-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [528]
+17:29:18.382-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1094]
+19:16:24.907-----------> FactLine.setAmtSource: Source DR Precision 274.2000000120 -> 274.20 [640]
+19:16:24.921-----------> FactLine.setAmtSource: Source CR Precision 2103.0000000120 -> 2103.00 [640]
+19:16:54.512-----------> FactLine.setAmtSource: Source DR Precision 361.4999999988 -> 361.50 [640]
+19:16:54.523-----------> FactLine.setAmtSource: Source CR Precision 2771.6999999988 -> 2771.70 [640]
+19:16:55.064-----------> FactLine.setAmtSource: Source DR Precision 423.6000000012 -> 423.60 [640]
+19:16:55.074-----------> FactLine.setAmtSource: Source CR Precision 3247.0800000012 -> 3247.08 [640]
+19:17:20.885-----------> FactLine.setAmtSource: Source DR Precision 3593.6999999992 -> 3593.70 [640]
+19:17:20.895-----------> FactLine.setAmtSource: Source CR Precision 27552.1799999992 -> 27552.18 [640]
+19:40:01.389-----------> FactLine.setAmtSource: Source DR Precision 2648.3999999976 -> 2648.40 [584]
+19:40:01.399-----------> FactLine.setAmtSource: Source CR Precision 20304.2399999976 -> 20304.24 [584]

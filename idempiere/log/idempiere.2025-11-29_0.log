@@ -1,0 +1,89 @@
+*** 2025-11-29 11:44:44.856 idempiere Log (CLogFile) ***
+11:44:44.855 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+11:44:44.857 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+11:44:44.864-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+11:44:47.647-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+11:44:47.655-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+11:44:47.656-----------> EMail.isValid: From is invalid=null [26]
+11:44:47.656-----------> EMail.isValid: From is invalid=null [26]
+11:44:47.661-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+11:44:49.536           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+11:44:51.343-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+11:44:52.060-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+11:44:52.436-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+11:44:55.230-----------> Sysnova_Validator.initialize:  [26]
+11:44:55.314-----------> Sysnova_Validator.initialize:  [26]
+11:46:55.421-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [241]
+11:56:19.337-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [236]
+11:56:19.340-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [236]
+11:56:19.342-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [236]
+11:56:19.347-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [236]
+11:56:19.349-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [236]
+11:56:19.351-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [236]
+11:56:19.352-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [236]
+11:56:19.354-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [236]
+11:56:19.356-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [236]
+11:56:19.358-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [236]
+11:56:19.360-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [236]
+11:56:19.361-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [236]
+11:56:19.363-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [236]
+11:56:19.365-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [236]
+11:56:19.367-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [236]
+11:56:19.369-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [236]
+11:56:19.370-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [236]
+11:56:19.372-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [236]
+11:56:19.374-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [236]
+11:56:19.375-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [236]
+11:56:19.377-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [236]
+11:56:19.379-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [236]
+11:56:19.381-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [236]
+11:56:19.563-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [236]
+12:03:33.258-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Exception in org.apache.felix.scr.impl.manager.SingleComponentManager.getService() [24]
+12:04:48.629-----------> AbstractWebApp.sessionDestroyed: Failed to cleanup session [189]
+java.lang.NullPointerException: Cannot invoke "javax.servlet.http.HttpSession.removeAttribute(String)" because the return value of "org.zkoss.zk.ui.Session.getNativeSession()" is null
+	at org.zkoss.zk.ui.http.SessionAgent.remove(SessionAgent.java:43)
+	at org.zkoss.zk.ui.http.SimpleSessionCache.remove(SimpleSessionCache.java:45)
+	at org.zkoss.zk.ui.impl.AbstractWebApp.sessionDestroyed(AbstractWebApp.java:379)
+	at org.zkoss.zk.ui.http.WebManager.sessionDestroyed(WebManager.java:527)
+	at org.zkoss.zk.ui.http.HttpSessionListener23.sessionDestroyed(HttpSessionListener23.java:55)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.lambda$onSessionDestroyed$1(SessionHandler.java:708)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1524)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1511)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.onSessionDestroyed(SessionHandler.java:711)
+	at org.eclipse.jetty.session.AbstractSessionManager.invalidate(AbstractSessionManager.java:816)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.expireAll(DefaultSessionIdManager.java:417)
+	at org.eclipse.jetty.session.AbstractSessionManager.scavenge(AbstractSessionManager.java:1146)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.scavenge(DefaultSessionIdManager.java:452)
+	at org.eclipse.jetty.session.HouseKeeper.scavenge(HouseKeeper.java:237)
+	at org.eclipse.jetty.session.HouseKeeper$Runner.run(HouseKeeper.java:53)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+12:04:53.628-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [185]
+12:04:53.629-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [185]
+12:04:53.629-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [185]
+12:04:53.634-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [185]
+12:04:53.636-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [185]
+12:04:53.636-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [185]
+12:04:53.636-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [185]
+12:04:53.637-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [185]
+12:04:53.637-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [185]
+12:04:53.637-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [185]
+12:04:53.637-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [185]
+12:04:53.637-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [185]
+12:04:53.641-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [185]
+12:04:53.642-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [185]
+12:04:53.645-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [185]
+12:04:53.648-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [185]
+12:04:53.649-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [185]
+12:04:53.653-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [185]
+12:04:53.653-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [185]
+12:04:53.653-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [185]
+12:04:53.655-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [185]
+12:04:53.657-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [185]
+12:04:53.659-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [185]
+12:04:53.700-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [185]

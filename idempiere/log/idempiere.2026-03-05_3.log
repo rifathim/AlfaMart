@@ -1,0 +1,21 @@
+*** 2026-03-05 14:56:21.53 idempiere Log (CLogFile) ***
+14:56:21.530 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+14:56:21.531 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+14:56:21.533-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+14:56:25.501-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+14:56:25.526-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+14:56:25.526-----------> EMail.isValid: From is invalid=null [35]
+14:56:25.526-----------> EMail.isValid: From is invalid=null [35]
+14:56:25.528-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+14:56:26.182           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+14:56:26.969-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+14:56:27.270-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfatest/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+14:56:27.464-----------> Node: [172.16.9.212]:5701 [adempiere.alfatest/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+14:56:28.516-----------> Sysnova_Validator.initialize:  [35]
+14:56:58.082===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment for Checking, Bill Checking Form, Bill Receive By Treasury] [471]
+14:58:28.679-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [541]
+16:00:17.869-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [472]
+16:00:18.872-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [451]
+16:00:19.877-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [469]
+
+*** 2026-03-07 12:14:46.532 idempiere Log (CLogFile) ***

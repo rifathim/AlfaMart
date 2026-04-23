@@ -1,0 +1,19 @@
+*** 2025-10-12 10:38:24.784 idempiere Log (CLogFile) ***
+10:38:24.782 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [22]
+10:38:24.784 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [22]
+10:38:24.791-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [22]
+10:38:32.014-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [22]
+10:38:32.119-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [22]
+10:38:32.120-----------> EMail.isValid: From is invalid=null [22]
+10:38:32.120-----------> EMail.isValid: From is invalid=null [22]
+10:38:32.124-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [22]
+10:38:33.625           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [22]
+10:38:35.398-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [22]
+10:38:36.380-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [22]
+10:38:36.788-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [22]
+10:38:36.865-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Could not resolve module: org.idempiere.test [312]
+  Unresolved requirement: Import-Package: org.assertj.core.api; version="3.22.0"
+ [20]
+10:38:39.074-----------> Sysnova_Validator.initialize:  [22]
+
+*** 2025-10-12 10:40:14.327 idempiere Log (CLogFile) ***

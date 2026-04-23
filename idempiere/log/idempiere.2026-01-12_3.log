@@ -1,0 +1,112 @@
+*** 2026-01-12 11:54:09.117 idempiere Log (CLogFile) ***
+11:54:09.116 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+11:54:09.117 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+11:54:09.120-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+11:54:11.435-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+11:54:11.462-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+11:54:11.462-----------> EMail.isValid: From is invalid=null [35]
+11:54:11.462-----------> EMail.isValid: From is invalid=null [35]
+11:54:11.465-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+11:54:12.209           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+11:54:13.045-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+11:54:13.288-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.adempiere/172.16.253.22:5562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+11:54:13.459-----------> Node: [172.16.9.212]:5701 [adempiere.adempiere/172.16.253.22:5562] [5.3.7] No join method is enabled! Starting standalone. [35]
+11:54:14.505-----------> Sysnova_Validator.initialize:  [35]
+11:54:49.623===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [471]
+11:56:14.837-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [484]
+11:56:34.071-----------> MWFActivity.run: MWFNode[185-(DocPrepare),Action=DocumentAction=PR] [40]
+java.lang.Exception: @ErrorPaymentSchedule@
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1212)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+11:56:34.091===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_56b337f2-c67f-442b-b081-023d14a2fb16] - AD_WF_Activity.AD_WF_Activity_ID=1002021 [40]
+11:56:34.093===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_56b337f2-c67f-442b-b081-023d14a2fb16] - AD_WF_Activity.AD_WF_Activity_ID=1002021 [40]
+11:56:34.156===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_56b337f2-c67f-442b-b081-023d14a2fb16] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1002084 [40]
+11:56:34.157===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_56b337f2-c67f-442b-b081-023d14a2fb16] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1002084 [40]
+11:57:28.339-----------> MWFActivity.run: MWFNode[185-(DocPrepare),Action=DocumentAction=PR] [507]
+java.lang.Exception: @ErrorPaymentSchedule@
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1212)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+11:57:28.379===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_fbebdea8-2923-463c-840f-d542e1febbe8] - AD_WF_Activity.AD_WF_Activity_ID=1002024 [507]
+11:57:28.379===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_fbebdea8-2923-463c-840f-d542e1febbe8] - AD_WF_Activity.AD_WF_Activity_ID=1002024 [507]
+11:57:28.485===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_fbebdea8-2923-463c-840f-d542e1febbe8] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1002087 [507]
+11:57:28.486===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_fbebdea8-2923-463c-840f-d542e1febbe8] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1002087 [507]
+11:58:04.095-----------> MWFActivity.run: MWFNode[185-(DocPrepare),Action=DocumentAction=PR] [533]
+java.lang.Exception: @ErrorPaymentSchedule@
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1212)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+11:58:04.108===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_e0a02ab5-6bf8-4aad-a3d0-d3a0b84925c2] - AD_WF_Activity.AD_WF_Activity_ID=1002027 [533]
+11:58:04.108===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_e0a02ab5-6bf8-4aad-a3d0-d3a0b84925c2] - AD_WF_Activity.AD_WF_Activity_ID=1002027 [533]
+11:58:04.193===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_e0a02ab5-6bf8-4aad-a3d0-d3a0b84925c2] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1002090 [533]
+11:58:04.193===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_e0a02ab5-6bf8-4aad-a3d0-d3a0b84925c2] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1002090 [533]
+12:01:16.659===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [471]
+12:02:37.364-----------> MClient.createEMail: From EMail incomplete: MUser[10,Name=System,EMailUserID=null] (System) [553]
+12:02:37.495-----------> MClient.createEMail: From EMail incomplete: MUser[10,Name=System,EMailUserID=null] (System) [553]
+12:16:12.421-----------> AbstractWebApp.sessionDestroyed: Failed to cleanup session [405]
+java.lang.NullPointerException: Cannot invoke "javax.servlet.http.HttpSession.removeAttribute(String)" because the return value of "org.zkoss.zk.ui.Session.getNativeSession()" is null
+	at org.zkoss.zk.ui.http.SessionAgent.remove(SessionAgent.java:43)
+	at org.zkoss.zk.ui.http.SimpleSessionCache.remove(SimpleSessionCache.java:45)
+	at org.zkoss.zk.ui.impl.AbstractWebApp.sessionDestroyed(AbstractWebApp.java:379)
+	at org.zkoss.zk.ui.http.WebManager.sessionDestroyed(WebManager.java:527)
+	at org.zkoss.zk.ui.http.HttpSessionListener23.sessionDestroyed(HttpSessionListener23.java:55)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.lambda$onSessionDestroyed$1(SessionHandler.java:708)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1524)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1511)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.onSessionDestroyed(SessionHandler.java:711)
+	at org.eclipse.jetty.session.AbstractSessionManager.invalidate(AbstractSessionManager.java:816)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.expireAll(DefaultSessionIdManager.java:417)
+	at org.eclipse.jetty.session.AbstractSessionManager.scavenge(AbstractSessionManager.java:1146)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.scavenge(DefaultSessionIdManager.java:452)
+	at org.eclipse.jetty.session.HouseKeeper.scavenge(HouseKeeper.java:237)
+	at org.eclipse.jetty.session.HouseKeeper$Runner.run(HouseKeeper.java:53)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+12:16:13.418-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [419]
+12:16:14.418-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [760]
+12:16:15.418-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [469]

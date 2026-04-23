@@ -1,0 +1,45 @@
+*** 2026-01-13 09:47:14.605 idempiere Log (CLogFile) ***
+09:47:14.596-----------> Msg.translate: NOT found: TDS Not Selected [1800]
+09:47:14.605===========> MOrderLineExt.saveError:  - TDS Not Selected [1800]
+09:47:14.605-----------> MOrderLineExt.save: beforeSave failed - MOrderLine[0, Line=10, Ordered=100, Delivered=0, Invoiced=0, Reserved=0, LineNet=1900] [1800]
+09:47:14.610-----------> GridTable.saveWarning:  - TDS Not Selected [1800]
+09:59:08.119-----------> Msg.translate: NOT found: TDS Not Selected [2424]
+09:59:08.119===========> MOrderLineExt.saveError:  - TDS Not Selected [2424]
+09:59:08.119-----------> MOrderLineExt.save: beforeSave failed - MOrderLine[0, Line=10, Ordered=100, Delivered=0, Invoiced=0, Reserved=0, LineNet=1000] [2424]
+09:59:08.123-----------> GridTable.saveWarning:  - TDS Not Selected [2424]
+10:03:56.603-----------> Msg.translate: NOT found: TDS Not Selected [3064]
+10:03:56.603===========> MOrderLineExt.saveError:  - TDS Not Selected [3064]
+10:03:56.604-----------> MOrderLineExt.save: beforeSave failed - MOrderLine[0, Line=10, Ordered=100, Delivered=0, Invoiced=0, Reserved=0, LineNet=1000] [3064]
+10:03:56.608-----------> GridTable.saveWarning:  - TDS Not Selected [3064]
+10:24:51.958===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [3064]
+10:31:00.109-----------> ProxyLeakTask.run: Connection leak detection triggered for org.postgresql.jdbc.PgConnection@60aa7d91 on thread pool-1-thread-66, stack trace follows [442]
+java.lang.Exception: Apparent connection leak detected
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:99)
+	at org.compiere.db.DB_PostgreSQL.getCachedConnection(DB_PostgreSQL.java:633)
+	at org.compiere.db.CConnection.getConnection(CConnection.java:1146)
+	at org.compiere.util.DB.createConnection(DB.java:451)
+	at org.compiere.util.Trx.getConnection(Trx.java:232)
+	at org.compiere.util.Trx.getConnection(Trx.java:211)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:89)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.model.PO.loadPO(PO.java:1568)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.compiere.model.X_C_Order.<init>(X_C_Order.java:112)
+	at org.compiere.model.MOrder.<init>(MOrder.java:432)
+	at org.compiere.model.MOrder.<init>(MOrder.java:422)
+	at org.compiere.wf.MWFProcess.<init>(MWFProcess.java:124)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:772)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+

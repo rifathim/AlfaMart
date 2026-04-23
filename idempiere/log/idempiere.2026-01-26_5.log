@@ -1,0 +1,20 @@
+*** 2026-01-26 15:34:19.843 idempiere Log (CLogFile) ***
+15:34:19.841 ConfigurationData.load: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiereEnv.properties [1]
+15:34:20.071 AnnotationBasedModelFactory.lambda$0: AnnotationBasedModelFactory loaded 751 classes in 0.444s [40]
+15:34:25.257 Config.test: OK: JavaHome=/usr/lib/jvm/java-17-openjdk-amd64 [1]
+15:34:25.258 Config.test: OK: Version=17.0.17 [1]
+15:34:29.908 KeyStoreMgt.<init>: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [1]
+15:34:29.910 ConfigurationData.testAdempiere: OK: AdempiereHome = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere [1]
+15:34:29.910 KeyStoreMgt.<init>: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [1]
+15:34:29.912 ConfigurationData.testAdempiere: OK: KeyStore = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [1]
+15:34:51.850 ConfigPostgreSQL.test: OK: Database Server = /172.16.253.22 [1]
+15:34:51.862 ConfigPostgreSQL.test: OK: Database Port = 5559 [1]
+15:34:51.924 ConfigPostgreSQL.test: OK: System Connection = jdbc:postgresql://172.16.253.22:5559/template1 [1]
+15:34:51.934===========> ConfigPostgreSQL.testJDBC: org.postgresql.util.PSQLException: FATAL: no such database: adempiere [1]
+15:35:26.355 ConfigPostgreSQL.test: OK: Database Server = /172.16.253.22 [1]
+15:35:26.365 ConfigPostgreSQL.test: OK: Database Port = 5559 [1]
+15:35:26.420 ConfigPostgreSQL.test: OK: System Connection = jdbc:postgresql://172.16.253.22:5559/template1 [1]
+15:35:26.429===========> ConfigPostgreSQL.testJDBC: org.postgresql.util.PSQLException: FATAL: no such database: adempiere [1]
+15:35:57.834 ConfigPostgreSQL.test: OK: Database Server = /172.16.253.22 [1]
+
+*** 2026-01-26 15:35:57.835 idempiere Log (CLogFile) ***

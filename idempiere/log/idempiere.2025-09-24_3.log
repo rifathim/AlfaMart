@@ -1,0 +1,22 @@
+*** 2025-09-24 15:00:57.584 idempiere Log (CLogFile) ***
+15:00:57.583 Setup.<init>: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [1]
+15:00:57.683 ConfigurationData.load: /u01/Idempiere/AlfaMart/idempiere/idempiereEnv.properties [1]
+15:00:57.957 AnnotationBasedModelFactory.lambda$0: AnnotationBasedModelFactory loaded 751 classes in 1.392s [30]
+15:01:01.019 Config.test: OK: JavaHome=/usr/lib/jvm/java-17-openjdk-amd64 [107]
+15:01:01.022 Config.test: OK: Version=17.0.10 [107]
+15:01:01.027 ConfigurationData.testAdempiere: OK: AdempiereHome = /u01/Idempiere/AlfaMart/idempiere [107]
+15:01:01.043 KeyStoreMgt.<init>: /u01/Idempiere/AlfaMart/idempiere/jettyhome/etc/keystore [107]
+15:01:01.055 ConfigurationData.testAdempiere: OK: KeyStore = /u01/Idempiere/AlfaMart/idempiere/jettyhome/etc/keystore [107]
+15:01:01.057 Config.test: OK: AppsServer = /0.0.0.0 [107]
+15:01:01.081 Config.test: OK: Web Port = 8081 [107]
+15:01:01.203 Config.test: OK: SSL Port = 8443 [107]
+15:01:01.206 ConfigPostgreSQL.test: OK: Database Server = /172.16.253.19 [107]
+15:01:01.210 ConfigPostgreSQL.test: OK: Database Port = 5434 [107]
+15:01:01.359 ConfigPostgreSQL.test: OK: System Connection = jdbc:postgresql://172.16.253.19:5434/template1 [107]
+15:01:01.387 ConfigPostgreSQL.test: OK: Database User = adempiere [107]
+15:01:01.387 ConfigurationData.testMail: OK: EMail not configured [107]
+15:01:01.392 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [104]
+15:01:01.437 ConfigurationData.save: /u01/Idempiere/AlfaMart/idempiere/idempiereEnv.properties [104]
+15:01:01.445-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [104]
+
+*** 2025-09-24 15:01:08.667 idempiere Log (CLogFile) ***

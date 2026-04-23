@@ -1,0 +1,111 @@
+*** 2025-10-08 09:22:42.625 idempiere Log (CLogFile) ***
+09:22:42.624 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+09:22:42.626 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+09:22:42.635-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+09:22:49.841-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:22:49.850-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:22:49.850-----------> EMail.isValid: From is invalid=null [26]
+09:22:49.850-----------> EMail.isValid: From is invalid=null [26]
+09:22:49.855-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+09:22:51.353           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+09:22:52.834-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+09:22:53.491-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+09:22:53.895-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+09:22:56.591-----------> Sysnova_Validator.initialize:  [26]
+09:24:56.794-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [235]
+10:04:53.952-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [226]
+10:04:53.955-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [226]
+10:04:53.997-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [226]
+10:04:53.998-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [226]
+10:04:54.035-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [226]
+10:04:54.036-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [226]
+10:04:54.071-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [226]
+10:04:54.072-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [226]
+10:04:54.114-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [226]
+10:04:54.117-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [226]
+10:04:54.207-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [226]
+10:04:54.208-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [226]
+10:05:52.914-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [364]
+10:05:52.915-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:05:52.950-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [364]
+10:05:52.950-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:05:53.001-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [364]
+10:05:53.001-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:05:53.044-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [364]
+10:05:53.046-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:05:53.081-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [364]
+10:05:53.082-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:05:53.135-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [364]
+10:05:53.136-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:06:16.158-----------> MRequisitionLineExt.get_Value: Column not found - M_RequisitionLine.C_Activity_ID [364]
+10:06:16.158-----------> MRequisitionLineExt.get_Value: Column not found - M_RequisitionLine.User1_ID [364]
+10:06:16.159-----------> MRequisitionLineExt.get_Value: Column not found - M_RequisitionLine.DateRequired [364]
+10:06:26.859-----------> Msg.getMsg: NOT found: Want To Assign [413]
+10:06:27.788===========> MRequisitionExt.set_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:06:27.794===========> MRequisitionExt.saveError: ColumnNotFound - M_Requisition.DeliveryDate [364]
+10:06:27.795===========> MRequisitionExt.set_Value: Column not found - M_Requisition.AssignDate [364]
+10:06:27.798===========> MRequisitionExt.saveError: ColumnNotFound - M_Requisition.AssignDate [364]
+10:06:27.956-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [364]
+10:06:27.957-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:06:28.055-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [364]
+10:06:28.056-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:06:28.153-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [364]
+10:06:28.153-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:06:28.188-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [364]
+10:06:28.188-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:06:28.258-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [364]
+10:06:28.259-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:07:10.648-----------> MRequisitionLineExt.get_Value: Column not found - M_RequisitionLine.C_Activity_ID [344]
+10:07:10.648-----------> MRequisitionLineExt.get_Value: Column not found - M_RequisitionLine.User1_ID [344]
+10:07:10.649-----------> MRequisitionLineExt.get_Value: Column not found - M_RequisitionLine.DateRequired [344]
+10:07:16.183-----------> MRequisitionLineExt.get_Value: Column not found - M_RequisitionLine.C_Activity_ID [364]
+10:07:16.184-----------> MRequisitionLineExt.get_Value: Column not found - M_RequisitionLine.User1_ID [364]
+10:07:16.184-----------> MRequisitionLineExt.get_Value: Column not found - M_RequisitionLine.DateRequired [364]
+10:07:21.182===========> UiEngineImpl.handleError:  [364]
+java.lang.NullPointerException: Cannot invoke "java.sql.Timestamp.before(java.sql.Timestamp)" because "datedlvr" is null
+	at org.sysnova.webui.apps.form.WRequisitionAssignment.isCheck(WRequisitionAssignment.java:1587)
+	at org.sysnova.webui.apps.form.WRequisitionAssignment.onEvent(WRequisitionAssignment.java:920)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+
+10:07:31.999-----------> Msg.getMsg: NOT found: Want To Assign [344]
+10:07:32.997===========> MRequisitionExt.set_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:07:33.004===========> MRequisitionExt.saveError: ColumnNotFound - M_Requisition.DeliveryDate [364]
+10:07:33.004===========> MRequisitionExt.set_Value: Column not found - M_Requisition.AssignDate [364]
+10:07:33.008===========> MRequisitionExt.saveError: ColumnNotFound - M_Requisition.AssignDate [364]
+10:07:33.046===========> MRequisitionExt.set_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:07:33.051===========> MRequisitionExt.saveError: ColumnNotFound - M_Requisition.DeliveryDate [364]
+10:07:33.051===========> MRequisitionExt.set_Value: Column not found - M_Requisition.AssignDate [364]
+10:07:33.054===========> MRequisitionExt.saveError: ColumnNotFound - M_Requisition.AssignDate [364]
+10:07:33.137-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [364]
+10:07:33.137-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:07:33.180-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [364]
+10:07:33.180-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:07:33.226-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [364]
+10:07:33.228-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [364]
+10:07:57.670-----------> MRequisitionLineExt.get_Value: Column not found - M_RequisitionLine.C_Activity_ID [344]
+10:07:57.671-----------> MRequisitionLineExt.get_Value: Column not found - M_RequisitionLine.User1_ID [344]
+10:07:57.672-----------> MRequisitionLineExt.get_Value: Column not found - M_RequisitionLine.DateRequired [344]
+10:13:44.146===========> WCreateRFQFromPR.cmd_Selection: not found - <Checkbox wT5Zw07> [416]
+10:15:17.114-----------> Msg.getMsg: NOT found: <b><font size=1>Confirm RFQ</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Product</font></td><td BGCOLOR='#33ccff'><font size=3>RFQ Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>102_ABC Kecap Manis 600ml</font></td><td BGCOLOR='#87AFC7'><font size=3>5000</font></td></tr></table><table> [416]
+10:16:17.273===========> MRfQLineExt.set_Value: Column not found - C_RfQLine.TransportCost [364]
+10:16:17.283===========> MRfQLineExt.saveError: ColumnNotFound - C_RfQLine.TransportCost [364]
+10:16:17.287===========> MRfQLineExt.set_Value: Column not found - C_RfQLine.OthersCost [364]
+10:16:17.297===========> MRfQLineExt.saveError: ColumnNotFound - C_RfQLine.OthersCost [364]

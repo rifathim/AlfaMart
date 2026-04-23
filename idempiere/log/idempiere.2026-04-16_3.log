@@ -1,0 +1,323 @@
+*** 2026-04-16 15:22:19.62 idempiere Log (CLogFile) ***
+15:22:19.619 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+15:22:19.620 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+15:22:19.623-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+15:22:21.608-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+15:22:21.624-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+15:22:21.625-----------> EMail.isValid: From is invalid=null [35]
+15:22:21.625-----------> EMail.isValid: From is invalid=null [35]
+15:22:21.627-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+15:22:22.156           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+15:22:22.858-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+15:22:23.147-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+15:22:23.314-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+15:22:24.236-----------> Sysnova_Validator.initialize:  [35]
+15:24:24.338-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [550]
+15:25:44.325-----------> MWFActivity.run: MWFNode[50100-(DocComplete),Action=DocumentAction=CO] [562]
+org.adempiere.exceptions.DBException: The query returns more than one record
+	at org.compiere.model.Query.firstOnly(Query.java:435)
+	at org.compiere.model.MDepreciationWorkfile.get(MDepreciationWorkfile.java:364)
+	at org.compiere.model.MDepreciationWorkfile.get(MDepreciationWorkfile.java:379)
+	at org.compiere.model.MAssetAddition.completeIt(MAssetAddition.java:725)
+	at org.compiere.process.DocumentEngine.completeIt(DocumentEngine.java:560)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:329)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MAssetAddition.processIt(MAssetAddition.java:552)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+15:25:44.340===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_05d8e09d-eeb7-4b30-a690-6f76ee4a7178] - AD_WF_Activity.AD_WF_Activity_ID=1002895 [562]
+15:25:44.341===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_05d8e09d-eeb7-4b30-a690-6f76ee4a7178] - AD_WF_Activity.AD_WF_Activity_ID=1002895 [562]
+15:25:44.381===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_05d8e09d-eeb7-4b30-a690-6f76ee4a7178] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1002996 [562]
+15:25:44.381===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_05d8e09d-eeb7-4b30-a690-6f76ee4a7178] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1002996 [562]
+15:33:26.234-----------> MWFActivity.run: MWFNode[50100-(DocComplete),Action=DocumentAction=CO] [570]
+org.adempiere.exceptions.DBException: The query returns more than one record
+	at org.compiere.model.Query.firstOnly(Query.java:435)
+	at org.compiere.model.MDepreciationWorkfile.get(MDepreciationWorkfile.java:364)
+	at org.compiere.model.MDepreciationWorkfile.get(MDepreciationWorkfile.java:379)
+	at org.compiere.model.MAssetAddition.completeIt(MAssetAddition.java:725)
+	at org.compiere.process.DocumentEngine.completeIt(DocumentEngine.java:560)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:329)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MAssetAddition.processIt(MAssetAddition.java:552)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+15:33:26.242===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_0aa028b7-c46b-41eb-976c-00aa15d75636] - AD_WF_Activity.AD_WF_Activity_ID=1002900 [570]
+15:33:26.243===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_0aa028b7-c46b-41eb-976c-00aa15d75636] - AD_WF_Activity.AD_WF_Activity_ID=1002900 [570]
+15:33:26.284===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_0aa028b7-c46b-41eb-976c-00aa15d75636] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003001 [570]
+15:33:26.284===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_0aa028b7-c46b-41eb-976c-00aa15d75636] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003001 [570]
+15:34:28.925-----------> GridTable.saveWarning: FillMandatory - Supplier Status, Price List
+ [537]
+15:34:28.948===========> UiEngineImpl.handleError:  [537]
+org.adempiere.exceptions.AdempiereException: SaveError
+	at org.adempiere.webui.util.GridTabDataBinder.valueChange(GridTabDataBinder.java:155)
+	at org.adempiere.webui.editor.WEditor.fireValueChange(WEditor.java:489)
+	at org.adempiere.webui.editor.WSearchEditor.actionCombo(WSearchEditor.java:619)
+	at org.adempiere.webui.editor.WSearchEditor$2.onEvent(WSearchEditor.java:786)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.event.Events.sendEvent(Events.java:436)
+	at org.adempiere.webui.component.Window.onPageDetached(Window.java:95)
+	at org.adempiere.webui.panel.InfoPanel.onPageDetached(InfoPanel.java:3319)
+	at org.zkoss.zk.ui.AbstractComponent.setPage0(AbstractComponent.java:524)
+	at org.zkoss.zk.ui.AbstractComponent.setPageBefore(AbstractComponent.java:438)
+	at org.zkoss.zk.ui.AbstractComponent.setPage(AbstractComponent.java:401)
+	at org.zkoss.zk.ui.AbstractComponent.detach(AbstractComponent.java:1966)
+	at org.adempiere.webui.panel.InfoPanel.lambda$1(InfoPanel.java:3149)
+	at fi.jawsy.jawwa.zk.atmosphere.AtmosphereServerPush$EventListenerWrapper.onEvent(AtmosphereServerPush.java:219)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleInfo.invoke(DesktopImpl.java:1828)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleListener.onEvent(DesktopImpl.java:1843)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+
+15:36:17.729-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [536]
+15:36:17.761-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm Material Receive to Complete</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Material Code</font></td><td BGCOLOR='#33ccff'><font size=3>Order Quantity</font></td><td BGCOLOR='#33ccff'><font size=3>Received Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>1000011</font></td><td BGCOLOR='#87AFC7'><font size=3>11.000000</font></td><td BGCOLOR='#87AFC7'><font size=3>11</font></td></tr></table><table> [536]
+15:36:22.119-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [537]
+15:36:22.139-----------> MAsset.set_Value: Value - Value too long - truncated to length=40 [537]
+15:36:22.586-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [537]
+15:36:22.819-----------> MAsset.set_Value: Value - Value too long - truncated to length=40 [537]
+15:36:23.231-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [537]
+15:36:23.250-----------> MAsset.set_Value: Value - Value too long - truncated to length=40 [537]
+15:36:23.606-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [537]
+15:36:23.623-----------> MAsset.set_Value: Value - Value too long - truncated to length=40 [537]
+15:36:23.888-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [537]
+15:36:23.903-----------> MAsset.set_Value: Value - Value too long - truncated to length=40 [537]
+15:36:24.278-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [537]
+15:36:24.298-----------> MAsset.set_Value: Value - Value too long - truncated to length=40 [537]
+15:36:24.636-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [537]
+15:36:24.650-----------> MAsset.set_Value: Value - Value too long - truncated to length=40 [537]
+15:36:24.976-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [537]
+15:36:24.992-----------> MAsset.set_Value: Value - Value too long - truncated to length=40 [537]
+15:36:25.332-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [537]
+15:36:25.347-----------> MAsset.set_Value: Value - Value too long - truncated to length=40 [537]
+15:36:25.611-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [537]
+15:36:25.627-----------> MAsset.set_Value: Value - Value too long - truncated to length=40 [537]
+15:36:25.937-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [537]
+15:36:25.953-----------> MAsset.set_Value: Value - Value too long - truncated to length=40 [537]
+15:36:26.743-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Make sure your printer is ready.</font><br><font size=2 face=verdana></n><font color=blue face=verdana> GRN Number: 1000028</n> [537]
+15:36:46.039-----------> FactLine.updateReverseLine: Not Found (try later) ,C_AcctSchema_ID=1000001, AD_Table_ID=319,Record_ID=1000672,Line_ID=1002750, Account_ID=1001746 [536]
+15:36:46.083-----------> MRefList.getListName: Not found en_US_131_null [536]
+15:54:17.614===========> MDepreciationEntryNew.completeIt: There are unprocessed records to date [767]
+org.idempiere.fa.exceptions.AssetException: There are unprocessed records to date
+	at org.compiere.model.MDepreciationExp.checkExistsNotProcessedEntries(MDepreciationExp.java:324)
+	at org.compiere.model.MDepreciationExp.process(MDepreciationExp.java:222)
+	at org.compiere.model.MDepreciationEntry$1.run(MDepreciationEntry.java:327)
+	at org.compiere.util.Trx.run(Trx.java:700)
+	at org.compiere.model.MDepreciationEntry.completeIt(MDepreciationEntry.java:316)
+	at org.compiere.process.DocumentEngine.completeIt(DocumentEngine.java:560)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:329)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MDepreciationEntry.processIt(MDepreciationEntry.java:229)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+15:54:18.684-----------> MWFActivity.run: MWFNode[50118-(DocComplete),Action=DocumentAction=CO] [767]
+org.idempiere.fa.exceptions.AssetArrayException: The following errors were encountered: 
+There are unprocessed records to date
+	at org.compiere.model.MDepreciationEntry.completeIt(MDepreciationEntry.java:339)
+	at org.compiere.process.DocumentEngine.completeIt(DocumentEngine.java:560)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:329)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MDepreciationEntry.processIt(MDepreciationEntry.java:229)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+15:54:18.694===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_dfe6b1a7-6c41-4546-a4c0-9fef2fc00f6a] - AD_WF_Activity.AD_WF_Activity_ID=1002919 [767]
+15:54:18.694===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_dfe6b1a7-6c41-4546-a4c0-9fef2fc00f6a] - AD_WF_Activity.AD_WF_Activity_ID=1002919 [767]
+15:54:18.766===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_dfe6b1a7-6c41-4546-a4c0-9fef2fc00f6a] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003020 [767]
+15:54:18.766===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_dfe6b1a7-6c41-4546-a4c0-9fef2fc00f6a] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003020 [767]
+15:57:44.818-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [564]
+15:57:44.819-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [564]
+15:57:44.819-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [564]
+15:57:44.819-----------> MWFActivity.run: MWFNode[50106-(DocPrepare),Action=DocumentAction=PR] [564]
+org.idempiere.fa.exceptions.AssetAlreadyDepreciatedException: AssetAlreadyDepreciated
+	at org.compiere.model.MAssetDisposed.prepareIt(MAssetDisposed.java:202)
+	at org.compiere.process.DocumentEngine.prepareIt(DocumentEngine.java:491)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:315)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MAssetDisposed.processIt(MAssetDisposed.java:159)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+15:57:44.822-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [564]
+15:57:44.828===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_1ff86f9f-96d3-498c-a538-6e5f7e29f25f] - AD_WF_Activity.AD_WF_Activity_ID=1002928 [564]
+15:57:44.828===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_1ff86f9f-96d3-498c-a538-6e5f7e29f25f] - AD_WF_Activity.AD_WF_Activity_ID=1002928 [564]
+15:57:44.871===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_1ff86f9f-96d3-498c-a538-6e5f7e29f25f] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003029 [564]
+15:57:44.871===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_1ff86f9f-96d3-498c-a538-6e5f7e29f25f] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003029 [564]
+15:58:01.009-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [614]
+15:58:01.009-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [614]
+15:58:01.009-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [614]
+15:58:01.009-----------> MWFActivity.run: MWFNode[50106-(DocPrepare),Action=DocumentAction=PR] [614]
+org.idempiere.fa.exceptions.AssetAlreadyDepreciatedException: AssetAlreadyDepreciated
+	at org.compiere.model.MAssetDisposed.prepareIt(MAssetDisposed.java:202)
+	at org.compiere.process.DocumentEngine.prepareIt(DocumentEngine.java:491)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:315)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MAssetDisposed.processIt(MAssetDisposed.java:159)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+15:58:01.014-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [614]
+15:58:01.019===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_b66aee48-7a78-4855-8135-d15aec5f3165] - AD_WF_Activity.AD_WF_Activity_ID=1002931 [614]
+15:58:01.019===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_b66aee48-7a78-4855-8135-d15aec5f3165] - AD_WF_Activity.AD_WF_Activity_ID=1002931 [614]
+15:58:01.105===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_b66aee48-7a78-4855-8135-d15aec5f3165] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003032 [614]
+15:58:01.106===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_b66aee48-7a78-4855-8135-d15aec5f3165] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003032 [614]
+15:58:10.270-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [563]
+15:58:10.271-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [563]
+15:58:10.271-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [563]
+15:58:10.271-----------> MWFActivity.run: MWFNode[50106-(DocPrepare),Action=DocumentAction=PR] [563]
+org.idempiere.fa.exceptions.AssetAlreadyDepreciatedException: AssetAlreadyDepreciated
+	at org.compiere.model.MAssetDisposed.prepareIt(MAssetDisposed.java:202)
+	at org.compiere.process.DocumentEngine.prepareIt(DocumentEngine.java:491)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:315)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MAssetDisposed.processIt(MAssetDisposed.java:159)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+15:58:10.273-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [563]
+15:58:10.285===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_d33d92cd-da93-41e1-a5b0-7d7693363594] - AD_WF_Activity.AD_WF_Activity_ID=1002934 [563]
+15:58:10.285===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_d33d92cd-da93-41e1-a5b0-7d7693363594] - AD_WF_Activity.AD_WF_Activity_ID=1002934 [563]
+15:58:10.327===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_d33d92cd-da93-41e1-a5b0-7d7693363594] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003035 [563]
+15:58:10.327===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_d33d92cd-da93-41e1-a5b0-7d7693363594] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003035 [563]
+16:00:13.459-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [679]
+16:00:13.460-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [679]
+16:00:13.460-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [679]
+16:00:13.460-----------> MWFActivity.run: MWFNode[50106-(DocPrepare),Action=DocumentAction=PR] [679]
+org.idempiere.fa.exceptions.AssetAlreadyDepreciatedException: AssetAlreadyDepreciated
+	at org.compiere.model.MAssetDisposed.prepareIt(MAssetDisposed.java:202)
+	at org.compiere.process.DocumentEngine.prepareIt(DocumentEngine.java:491)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:315)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MAssetDisposed.processIt(MAssetDisposed.java:159)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:00:13.464-----------> Msg.translate: NOT found: AssetAlreadyDepreciated [679]
+16:00:13.472===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_0ed349bc-528e-4ccd-8437-7603e2e331ec] - AD_WF_Activity.AD_WF_Activity_ID=1002937 [679]
+16:00:13.472===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_0ed349bc-528e-4ccd-8437-7603e2e331ec] - AD_WF_Activity.AD_WF_Activity_ID=1002937 [679]
+16:00:13.524===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_0ed349bc-528e-4ccd-8437-7603e2e331ec] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003038 [679]
+16:00:13.524===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_0ed349bc-528e-4ccd-8437-7603e2e331ec] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003038 [679]

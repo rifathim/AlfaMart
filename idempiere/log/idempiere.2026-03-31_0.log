@@ -1,0 +1,6 @@
+*** 2026-03-31 10:19:36.143 idempiere Log (CLogFile) ***
+10:19:36.143-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [3567]
+10:19:37.144-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [527]
+10:19:38.145-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [3404]
+10:47:01.771-----------> MClient.createEMail: From EMail incomplete: MUser[10,Name=System,EMailUserID=null] (System) [857]
+10:47:01.844-----------> MClient.createEMail: From EMail incomplete: MUser[10,Name=System,EMailUserID=null] (System) [857]

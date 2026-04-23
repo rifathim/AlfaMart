@@ -1,0 +1,21 @@
+*** 2026-02-01 16:31:07.284 idempiere Log (CLogFile) ***
+16:31:07.281 ConfigurationData.load: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiereEnv.properties [1]
+16:31:07.498 AnnotationBasedModelFactory.lambda$0: AnnotationBasedModelFactory loaded 751 classes in 0.464s [43]
+16:31:16.763 Config.test: OK: JavaHome=/usr/lib/jvm/java-17-openjdk-amd64 [1]
+16:31:16.764 Config.test: OK: Version=17.0.17 [1]
+16:31:19.535 KeyStoreMgt.<init>: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [1]
+16:31:19.538 ConfigurationData.testAdempiere: OK: AdempiereHome = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere [1]
+16:31:19.538 KeyStoreMgt.<init>: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [1]
+16:31:19.540 ConfigurationData.testAdempiere: OK: KeyStore = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [1]
+16:32:03.924 ConfigPostgreSQL.test: OK: Database Server = /172.16.253.22 [1]
+16:32:03.933 ConfigPostgreSQL.test: OK: Database Port = 7562 [1]
+16:32:04.160===========> ConfigPostgreSQL.testJDBC: org.postgresql.util.PSQLException: FATAL: password authentication failed for user "postgres" [1]
+16:32:04.160-----------> ConfigPostgreSQL.test: Error connecting: jdbc:postgresql://172.16.253.22:7562/template1 - postgres/******** [1]
+16:32:04.161 ConfigPostgreSQL.test: OK: System Connection = jdbc:postgresql://172.16.253.22:7562/template1 [1]
+16:32:04.273 ConfigPostgreSQL.test: OK: Database User = adempiere [1]
+16:32:06.412 ConfigurationData.testMail: OK: EMail not configured [1]
+16:32:08.245 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [1]
+16:32:08.271 ConfigurationData.save: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiereEnv.properties [1]
+16:32:08.276-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [1]
+
+*** 2026-02-01 16:32:08.538 idempiere Log (CLogFile) ***

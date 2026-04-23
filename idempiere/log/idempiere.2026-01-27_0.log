@@ -1,0 +1,89 @@
+*** 2026-01-27 09:50:36.102 idempiere Log (CLogFile) ***
+09:50:36.101 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+09:50:36.102 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+09:50:36.104-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+09:50:38.390-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+09:50:38.412-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+09:50:38.413-----------> EMail.isValid: From is invalid=null [35]
+09:50:38.413-----------> EMail.isValid: From is invalid=null [35]
+09:50:38.415-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+09:50:39.159           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+09:50:39.944-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+09:50:40.242-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+09:50:40.414-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [35]
+09:50:41.403-----------> Sysnova_Validator.initialize:  [35]
+09:52:38.741-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [513]
+09:52:38.746-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [513]
+09:52:38.751-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [513]
+09:52:38.755-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [513]
+09:52:38.773-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [513]
+09:52:38.778-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [513]
+09:52:38.783-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [513]
+09:52:38.787-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [513]
+09:52:38.792-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [513]
+09:52:38.797-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [513]
+09:52:38.801-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [513]
+09:52:38.805-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [513]
+09:52:38.811-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [513]
+09:52:38.815-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [513]
+09:52:38.819-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [513]
+09:52:38.823-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [513]
+09:52:38.827-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [513]
+09:52:38.830-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [513]
+09:52:38.834-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [513]
+09:52:38.838-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [513]
+09:52:38.842-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [513]
+09:52:38.846-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [513]
+09:52:38.851-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [513]
+09:52:38.855-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [513]
+09:52:38.860-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [513]
+09:52:38.864-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [513]
+09:52:38.868-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [513]
+09:52:38.872-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Treasury Payment [513]
+09:52:38.876-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Multiple Bill Payment [513]
+09:52:38.881-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Approval Status_Bill Approval Status [513]
+09:52:38.885-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report For Bill Checker [513]
+09:52:38.888-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Inventory Movement Form [513]
+09:52:38.893-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [513]
+09:52:38.896-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report [513]
+09:52:38.900-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Purchase Return Form [513]
+09:52:38.904-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Approve/ Reject Purchase Return Form [513]
+09:52:38.908-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [513]
+09:52:38.913-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Product Receive Form [513]
+09:52:38.918-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [513]
+09:52:39.540-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [513]
+09:52:41.532-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [523]
+09:54:35.738===========> MSetup.createAccounting: Account not defined: IntercompanyMove_Acct [522]
+09:54:35.761===========> InitialClientSetup.process: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them). [522]
+org.adempiere.exceptions.AdempiereException: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them).
+	at org.adempiere.process.InitialClientSetup.doIt(InitialClientSetup.java:290)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+09:56:32.588===========> MSetup.createAccounting: Account not defined: PurchaseReturn_Acct [589]
+09:56:32.612===========> InitialClientSetup.process: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them). [589]
+org.adempiere.exceptions.AdempiereException: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them).
+	at org.adempiere.process.InitialClientSetup.doIt(InitialClientSetup.java:290)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+

@@ -1,0 +1,1564 @@
+*** 2026-01-27 09:57:19.23 idempiere Log (CLogFile) ***
+09:57:19.230 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+09:57:19.230 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+09:57:19.233-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+09:57:21.370-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+09:57:21.408-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+09:57:21.408-----------> EMail.isValid: From is invalid=null [35]
+09:57:21.409-----------> EMail.isValid: From is invalid=null [35]
+09:57:21.411-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+09:57:21.964           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+09:57:22.652-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+09:57:22.893-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+09:57:23.046-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [35]
+09:57:23.942-----------> Sysnova_Validator.initialize:  [35]
+09:57:38.312-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [522]
+09:57:38.316-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [522]
+09:57:38.320-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [522]
+09:57:38.324-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [522]
+09:57:38.340-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [522]
+09:57:38.345-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [522]
+09:57:38.351-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [522]
+09:57:38.356-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [522]
+09:57:38.361-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [522]
+09:57:38.368-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [522]
+09:57:38.372-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [522]
+09:57:38.376-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [522]
+09:57:38.381-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [522]
+09:57:38.389-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [522]
+09:57:38.393-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [522]
+09:57:38.397-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [522]
+09:57:38.400-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [522]
+09:57:38.406-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [522]
+09:57:38.410-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [522]
+09:57:38.415-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [522]
+09:57:38.419-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [522]
+09:57:38.423-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [522]
+09:57:38.426-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [522]
+09:57:38.431-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [522]
+09:57:38.435-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [522]
+09:57:38.440-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [522]
+09:57:38.444-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [522]
+09:57:38.447-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Treasury Payment [522]
+09:57:38.451-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Multiple Bill Payment [522]
+09:57:38.455-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Approval Status_Bill Approval Status [522]
+09:57:38.459-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report For Bill Checker [522]
+09:57:38.468-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Inventory Movement Form [522]
+09:57:38.471-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [522]
+09:57:38.475-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report [522]
+09:57:38.479-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Purchase Return Form [522]
+09:57:38.485-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Approve/ Reject Purchase Return Form [522]
+09:57:38.489-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [522]
+09:57:38.492-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Product Receive Form [522]
+09:57:38.497-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [522]
+09:57:38.990-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [522]
+09:59:24.068-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [535]
+09:59:30.440===========> MSetup.createAccounting: Account not defined: PurchaseReturn_Acct [560]
+09:59:30.473===========> InitialClientSetup.process: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them). [560]
+org.adempiere.exceptions.AdempiereException: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them).
+	at org.adempiere.process.InitialClientSetup.doIt(InitialClientSetup.java:290)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+10:01:29.266===========> MSetup.createAccounting: Account not defined: SalesReturn_Acct [518]
+10:01:29.286===========> InitialClientSetup.process: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them). [518]
+org.adempiere.exceptions.AdempiereException: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them).
+	at org.adempiere.process.InitialClientSetup.doIt(InitialClientSetup.java:290)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+10:03:38.701===========> MSetup.createAccounting: Account not defined: Sales_Acct [707]
+10:03:38.727===========> InitialClientSetup.process: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them). [707]
+org.adempiere.exceptions.AdempiereException: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them).
+	at org.adempiere.process.InitialClientSetup.doIt(InitialClientSetup.java:290)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+10:04:38.687===========> MSetup.createAccounting: Account not defined: StockIn_Acct [655]
+10:04:38.715===========> InitialClientSetup.process: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them). [655]
+org.adempiere.exceptions.AdempiereException: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them).
+	at org.adempiere.process.InitialClientSetup.doIt(InitialClientSetup.java:290)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+10:06:01.456===========> MSetup.createAccounting: Account not defined: T_VatCurrent_Acct [645]
+10:06:01.479===========> InitialClientSetup.process: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them). [645]
+org.adempiere.exceptions.AdempiereException: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them).
+	at org.adempiere.process.InitialClientSetup.doIt(InitialClientSetup.java:290)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+10:07:20.825===========> DB.executeUpdate: INSERT INTO M_Product (M_Product_ID,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,Name,IsSummary,C_UOM_ID,IsStocked,IsPurchased,IsSold,Value,M_Product_Category_ID,C_TaxCategory_ID,IsBOM,IsInvoicePrintDetails,IsPickListPrintDetails,IsVerified,Processing,ProductType,IsWebStoreFeatured,IsSelfService,IsExcludeAutoDelivery,LowLevel,M_Product_UU) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [InitialClientSetup_353b2950-76d7-4818-8096-8892dcb2f2fc] [736]
+org.postgresql.util.PSQLException: ERROR: null value in column "customstariffnumber" of relation "m_product" violates not-null constraint
+  Detail: Failing row contains (1000093, 1000013, 0, Y, 2026-01-27 10:07:20.734, 10, 2026-01-27 10:07:20.734, 10, Standard, Standard, null, null, null, null, null, 100, null, N, Y, Y, Y, N, N, N, N, null, 1000052, null, 0, 0, null, null, null, null, 1000002, null, N, null, N, null, I, null, null, null, null, null, null, 0, null, null, null, null, N, Y, null, N, N, null, null, null, 0, 1, null, null, 0fa63f9b-e24a-41d2-886e-0908c44250ce, null, N, N, N, N, null, N, N).; State=23502; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor97.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.MSetup.createEntities(MSetup.java:1269)
+	at org.adempiere.process.InitialClientSetup.doIt(InitialClientSetup.java:294)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:07:20.834===========> DB.saveError: DBExecuteError - ERROR: null value in column "customstariffnumber" of relation "m_product" violates not-null constraint
+  Detail: Failing row contains (1000093, 1000013, 0, Y, 2026-01-27 10:07:20.734, 10, 2026-01-27 10:07:20.734, 10, Standard, Standard, null, null, null, null, null, 100, null, N, Y, Y, Y, N, N, N, N, null, 1000052, null, 0, 0, null, null, null, null, 1000002, null, N, null, N, null, I, null, null, null, null, null, null, 0, null, null, null, null, N, Y, null, N, N, null, null, null, 0, 1, null, null, 0fa63f9b-e24a-41d2-886e-0908c44250ce, null, N, N, N, N, null, N, N). [736]
+10:07:20.834-----------> MProduct.doInsert: [InitialClientSetup_353b2950-76d7-4818-8096-8892dcb2f2fc]Not inserted - M_Product [736]
+10:07:20.835===========> MProduct.saveError: DBExecuteError - DBExecuteError:ERROR: null value in column "customstariffnumber" of relation "m_product" violates not-null constraint
+  Detail: Failing row contains (1000093, 1000013, 0, Y, 2026-01-27 10:07:20.734, 10, 2026-01-27 10:07:20.734, 10, Standard, Standard, null, null, null, null, null, 100, null, N, Y, Y, Y, N, N, N, N, null, 1000052, null, 0, 0, null, null, null, null, 1000002, null, N, null, N, null, I, null, null, null, null, null, null, 0, null, null, null, null, N, Y, null, N, N, null, null, null, 0, 1, null, null, 0fa63f9b-e24a-41d2-886e-0908c44250ce, null, N, N, N, N, null, N, N). [736]
+10:07:20.844===========> MSetup.createEntities: Product NOT inserted [736]
+10:07:22.989===========> Trx.commit: InitialClientSetup_353b2950-76d7-4818-8096-8892dcb2f2fc [736]
+org.postgresql.util.PSQLException: ERROR: insert or update on table "c_acctschema_element" violates foreign key constraint "mproduct_caschemaelement"
+  Detail: Key (m_product_id)=(1000093) is not present in table "m_product".; State=23503; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:329)
+	at org.postgresql.jdbc.PgConnection.executeTransactionCommand(PgConnection.java:981)
+	at org.postgresql.jdbc.PgConnection.commit(PgConnection.java:1003)
+	at com.zaxxer.hikari.pool.ProxyConnection.commit(ProxyConnection.java:378)
+	at com.zaxxer.hikari.pool.HikariProxyConnection.commit(HikariProxyConnection.java)
+	at org.compiere.util.Trx.commit(Trx.java:416)
+	at org.compiere.util.Trx.commit(Trx.java:461)
+	at org.compiere.model.MSetup.createEntities(MSetup.java:1488)
+	at org.adempiere.process.InitialClientSetup.doIt(InitialClientSetup.java:294)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:07:23.032===========> Trx.saveError: Record not deleted - there are dependent records in the table Acct.Schema Element for the column Product - ERROR: insert or update on table "c_acctschema_element" violates foreign key constraint "mproduct_caschemaelement"
+  Detail: Key (m_product_id)=(1000093) is not present in table "m_product". [736]
+10:07:23.329===========> InitialClientSetup.process: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them). [736]
+org.adempiere.exceptions.AdempiereException: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them).
+	at org.adempiere.process.InitialClientSetup.doIt(InitialClientSetup.java:296)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+10:09:52.538===========> DB.executeUpdate: INSERT INTO M_Product (M_Product_ID,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,Name,IsSummary,C_UOM_ID,IsStocked,IsPurchased,IsSold,Value,M_Product_Category_ID,C_TaxCategory_ID,IsBOM,IsInvoicePrintDetails,IsPickListPrintDetails,IsVerified,Processing,ProductType,IsWebStoreFeatured,IsSelfService,IsExcludeAutoDelivery,LowLevel,M_Product_UU) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [InitialClientSetup_5e53d28e-9092-4f57-8cb5-9558103ce473] [549]
+org.postgresql.util.PSQLException: ERROR: null value in column "customstariffnumber" of relation "m_product" violates not-null constraint
+  Detail: Failing row contains (1000094, 1000014, 0, Y, 2026-01-27 10:09:50.002, 10, 2026-01-27 10:09:50.002, 10, Standard, Standard, null, null, null, null, null, 100, null, N, Y, Y, Y, N, N, N, N, null, 1000053, null, 0, 0, null, null, null, null, 1000003, null, N, null, N, null, I, null, null, null, null, null, null, 0, null, null, null, null, N, Y, null, N, N, null, null, null, 0, 1, null, null, ac983d37-88ca-4ebb-b7ca-d7a7485c08a1, null, N, N, N, N, null, N, N).; State=23502; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor97.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.MSetup.createEntities(MSetup.java:1269)
+	at org.adempiere.process.InitialClientSetup.doIt(InitialClientSetup.java:294)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:09:52.564===========> DB.saveError: DBExecuteError - ERROR: null value in column "customstariffnumber" of relation "m_product" violates not-null constraint
+  Detail: Failing row contains (1000094, 1000014, 0, Y, 2026-01-27 10:09:50.002, 10, 2026-01-27 10:09:50.002, 10, Standard, Standard, null, null, null, null, null, 100, null, N, Y, Y, Y, N, N, N, N, null, 1000053, null, 0, 0, null, null, null, null, 1000003, null, N, null, N, null, I, null, null, null, null, null, null, 0, null, null, null, null, N, Y, null, N, N, null, null, null, 0, 1, null, null, ac983d37-88ca-4ebb-b7ca-d7a7485c08a1, null, N, N, N, N, null, N, N). [549]
+10:09:52.567-----------> MProduct.doInsert: [InitialClientSetup_5e53d28e-9092-4f57-8cb5-9558103ce473]Not inserted - M_Product [549]
+10:09:52.570===========> MProduct.saveError: DBExecuteError - DBExecuteError:ERROR: null value in column "customstariffnumber" of relation "m_product" violates not-null constraint
+  Detail: Failing row contains (1000094, 1000014, 0, Y, 2026-01-27 10:09:50.002, 10, 2026-01-27 10:09:50.002, 10, Standard, Standard, null, null, null, null, null, 100, null, N, Y, Y, Y, N, N, N, N, null, 1000053, null, 0, 0, null, null, null, null, 1000003, null, N, null, N, null, I, null, null, null, null, null, null, 0, null, null, null, null, N, Y, null, N, N, null, null, null, 0, 1, null, null, ac983d37-88ca-4ebb-b7ca-d7a7485c08a1, null, N, N, N, N, null, N, N). [549]
+10:10:17.574===========> MSetup.createEntities: Product NOT inserted [549]
+10:10:20.766===========> Trx.commit: InitialClientSetup_5e53d28e-9092-4f57-8cb5-9558103ce473 [549]
+org.postgresql.util.PSQLException: ERROR: insert or update on table "c_acctschema_element" violates foreign key constraint "mproduct_caschemaelement"
+  Detail: Key (m_product_id)=(1000094) is not present in table "m_product".; State=23503; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:329)
+	at org.postgresql.jdbc.PgConnection.executeTransactionCommand(PgConnection.java:981)
+	at org.postgresql.jdbc.PgConnection.commit(PgConnection.java:1003)
+	at com.zaxxer.hikari.pool.ProxyConnection.commit(ProxyConnection.java:378)
+	at com.zaxxer.hikari.pool.HikariProxyConnection.commit(HikariProxyConnection.java)
+	at org.compiere.util.Trx.commit(Trx.java:416)
+	at org.compiere.util.Trx.commit(Trx.java:461)
+	at org.compiere.model.MSetup.createEntities(MSetup.java:1488)
+	at org.adempiere.process.InitialClientSetup.doIt(InitialClientSetup.java:294)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:10:20.841===========> Trx.saveError: Record not deleted - there are dependent records in the table Acct.Schema Element for the column Product - ERROR: insert or update on table "c_acctschema_element" violates foreign key constraint "mproduct_caschemaelement"
+  Detail: Key (m_product_id)=(1000094) is not present in table "m_product". [549]
+10:10:21.251===========> InitialClientSetup.process: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them). [549]
+org.adempiere.exceptions.AdempiereException: Error while creating the Accounting Setup. 
+Check the error log and the format of the Accounting*.csv file - No duplicate Accounts and all default accounts must be included (even if you will not use them).
+	at org.adempiere.process.InitialClientSetup.doIt(InitialClientSetup.java:296)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+10:14:30.762===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [843]
+10:20:50.130===========> Env.getLoginLanguages:  [526]
+org.postgresql.util.PSQLException: ERROR: relation "ad_language" does not exist
+  Position: 25; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.util.Env.getLoginLanguages(Env.java:1305)
+	at org.adempiere.webui.panel.LoginPanel.initComponents(LoginPanel.java:506)
+	at org.adempiere.webui.panel.LoginPanel.<init>(LoginPanel.java:150)
+	at org.adempiere.webui.window.LoginWindow.createLoginPanel(LoginWindow.java:196)
+	at org.adempiere.webui.window.LoginWindow.initComponents(LoginWindow.java:125)
+	at org.adempiere.webui.window.LoginWindow.init(LoginWindow.java:107)
+	at org.adempiere.webui.WLogin.doCreatePart(WLogin.java:76)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.AdempiereWebUI.onEvent(AdempiereWebUI.java:684)
+
+10:20:50.171===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [870]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.create(MIssue.java:61)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.219===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [870]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.init(MIssue.java:236)
+	at org.compiere.model.MIssue.setInitialDefaults(MIssue.java:142)
+	at org.compiere.model.MIssue.<init>(MIssue.java:131)
+	at org.compiere.model.MIssue.<init>(MIssue.java:167)
+	at org.compiere.model.MIssue.create(MIssue.java:65)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.326===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [871]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.create(MIssue.java:61)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.359===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [870]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.372===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [872]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.create(MIssue.java:61)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.418===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [870]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.433===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [874]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.create(MIssue.java:61)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.480===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [873]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.create(MIssue.java:61)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.484===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [870]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.520===========> MIssue.saveNew: No NextID (-1) [870]
+10:20:50.544===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [871]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.init(MIssue.java:236)
+	at org.compiere.model.MIssue.setInitialDefaults(MIssue.java:142)
+	at org.compiere.model.MIssue.<init>(MIssue.java:131)
+	at org.compiere.model.MIssue.<init>(MIssue.java:167)
+	at org.compiere.model.MIssue.create(MIssue.java:65)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.603===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [878]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.create(MIssue.java:61)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.617===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [873]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.init(MIssue.java:236)
+	at org.compiere.model.MIssue.setInitialDefaults(MIssue.java:142)
+	at org.compiere.model.MIssue.<init>(MIssue.java:131)
+	at org.compiere.model.MIssue.<init>(MIssue.java:167)
+	at org.compiere.model.MIssue.create(MIssue.java:65)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.641===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [871]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.653===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [873]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.668===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [876]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.create(MIssue.java:61)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.705===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [873]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.710===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [871]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.710===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [877]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.create(MIssue.java:61)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.757===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [874]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.init(MIssue.java:236)
+	at org.compiere.model.MIssue.setInitialDefaults(MIssue.java:142)
+	at org.compiere.model.MIssue.<init>(MIssue.java:131)
+	at org.compiere.model.MIssue.<init>(MIssue.java:167)
+	at org.compiere.model.MIssue.create(MIssue.java:65)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.761===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [873]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.768===========> MIssue.saveNew: No NextID (-1) [873]
+10:20:50.768===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [871]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.791===========> MIssue.saveNew: No NextID (-1) [871]
+10:20:50.795===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [875]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.create(MIssue.java:61)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.813===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [874]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.817===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [872]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.init(MIssue.java:236)
+	at org.compiere.model.MIssue.setInitialDefaults(MIssue.java:142)
+	at org.compiere.model.MIssue.<init>(MIssue.java:131)
+	at org.compiere.model.MIssue.<init>(MIssue.java:167)
+	at org.compiere.model.MIssue.create(MIssue.java:65)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.857===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [874]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.874===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [875]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.init(MIssue.java:236)
+	at org.compiere.model.MIssue.setInitialDefaults(MIssue.java:142)
+	at org.compiere.model.MIssue.<init>(MIssue.java:131)
+	at org.compiere.model.MIssue.<init>(MIssue.java:167)
+	at org.compiere.model.MIssue.create(MIssue.java:65)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.887===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [872]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.896===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [874]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.902===========> MIssue.saveNew: No NextID (-1) [874]
+10:20:50.925===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [877]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.init(MIssue.java:236)
+	at org.compiere.model.MIssue.setInitialDefaults(MIssue.java:142)
+	at org.compiere.model.MIssue.<init>(MIssue.java:131)
+	at org.compiere.model.MIssue.<init>(MIssue.java:167)
+	at org.compiere.model.MIssue.create(MIssue.java:65)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.929===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [875]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.959===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [875]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.963===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [872]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.963===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [877]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.980===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [876]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.init(MIssue.java:236)
+	at org.compiere.model.MIssue.setInitialDefaults(MIssue.java:142)
+	at org.compiere.model.MIssue.<init>(MIssue.java:131)
+	at org.compiere.model.MIssue.<init>(MIssue.java:167)
+	at org.compiere.model.MIssue.create(MIssue.java:65)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:50.987===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [875]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.991===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [877]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:50.993===========> MIssue.saveNew: No NextID (-1) [875]
+10:20:51.016===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [872]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:51.016===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [877]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:51.020===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [876]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:51.024===========> MIssue.saveNew: No NextID (-1) [877]
+10:20:51.038===========> MIssue.saveNew: No NextID (-1) [872]
+10:20:51.038===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [878]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.init(MIssue.java:236)
+	at org.compiere.model.MIssue.setInitialDefaults(MIssue.java:142)
+	at org.compiere.model.MIssue.<init>(MIssue.java:131)
+	at org.compiere.model.MIssue.<init>(MIssue.java:167)
+	at org.compiere.model.MIssue.create(MIssue.java:65)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:51.076===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [876]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:51.093===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [879]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.create(MIssue.java:61)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:51.095===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [878]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:51.106===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [876]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:51.113===========> MIssue.saveNew: No NextID (-1) [876]
+10:20:51.138===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [878]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:51.144===========> MSystem.loadPO: AD_System_ID=0, SQL=SELECT Created,AD_Client_ID,Updated,IsActive,AD_Org_ID,Name,UpdatedBy,UserName,Info,AD_System_ID,CreatedBy,Version,SupportUnits,ReleaseNo,Password,ReplicationType,IDRangeStart,IDRangeEnd,EncryptionKey,LDAPDomain,LDAPHost,CustomPrefix,IsJustMigrated,DBAddress,DBInstance,NoProcessors,Summary,IsAutoErrorReport,Record_ID,SupportExpDate,Processing,SupportEMail,IsAllowStatistics,StatisticsInfo,ProfileInfo,OldName,Description,SystemStatus,IsFailOnMissingModelValidator,LastBuildInfo,IsFailOnBuildDiffer,AD_System_UU,LastMigrationScriptApplied FROM AD_System WHERE AD_System_ID=? [879]
+org.postgresql.util.PSQLException: ERROR: relation "ad_system" does not exist
+  Position: 546; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor15.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.MSystem.<init>(MSystem.java:108)
+	at org.compiere.model.MSystem.<init>(MSystem.java:153)
+	at org.compiere.model.MSystem.<init>(MSystem.java:142)
+	at org.compiere.model.MSystem.get(MSystem.java:69)
+	at org.compiere.model.MIssue.init(MIssue.java:236)
+	at org.compiere.model.MIssue.setInitialDefaults(MIssue.java:142)
+	at org.compiere.model.MIssue.<init>(MIssue.java:131)
+	at org.compiere.model.MIssue.<init>(MIssue.java:167)
+	at org.compiere.model.MIssue.create(MIssue.java:65)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+
+10:20:51.223===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [878]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:51.230===========> MIssue.saveNew: No NextID (-1) [878]
+10:20:51.276===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [879]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:51.345===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [879]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:51.414===========> MSequence.getNextID: AD_Issue - ERROR: relation "ad_sequence" does not exist
+  Position: 70 [879]
+org.postgresql.util.PSQLException: ERROR: relation "ad_sequence" does not exist
+  Position: 70; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.compiere.model.MSequence.getNextID(MSequence.java:203)
+	at org.compiere.util.DB.getNextID(DB.java:2027)
+	at org.compiere.model.PO.saveNew(PO.java:3477)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.saveEx(PO.java:2642)
+	at org.compiere.model.MIssue.create(MIssue.java:67)
+	at org.compiere.util.CLogErrorBuffer.lambda$0(CLogErrorBuffer.java:236)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:20:51.419===========> MIssue.saveNew: No NextID (-1) [879]

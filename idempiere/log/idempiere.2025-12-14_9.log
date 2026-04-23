@@ -1,0 +1,139 @@
+*** 2025-12-14 15:43:28.274 idempiere Log (CLogFile) ***
+15:43:28.273 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+15:43:28.274 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+15:43:28.281-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+15:43:31.970-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+15:43:31.999-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+15:43:31.999-----------> EMail.isValid: From is invalid=null [26]
+15:43:32.000-----------> EMail.isValid: From is invalid=null [26]
+15:43:32.005-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+15:43:34.378           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+15:43:36.211-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+15:43:36.807-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+15:43:37.196-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+15:43:39.962-----------> Sysnova_Validator.initialize:  [26]
+15:43:40.045-----------> Sysnova_Validator.initialize:  [26]
+15:45:40.258-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [248]
+15:45:40.541-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [186]
+15:45:40.548-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [186]
+15:45:40.555-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [186]
+15:45:40.563-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [186]
+15:45:40.575-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [186]
+15:45:40.609-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [186]
+15:45:40.617-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [186]
+15:45:40.624-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [186]
+15:45:40.634-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [186]
+15:45:40.650-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [186]
+15:45:40.655-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [186]
+15:45:40.661-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [186]
+15:45:40.666-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [186]
+15:45:40.678-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [186]
+15:45:40.683-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [186]
+15:45:40.689-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [186]
+15:45:40.694-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [186]
+15:45:40.699-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [186]
+15:45:40.705-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [186]
+15:45:40.710-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [186]
+15:45:40.715-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [186]
+15:45:40.720-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [186]
+15:45:40.725-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [186]
+15:45:40.731-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [186]
+15:45:40.737-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [186]
+15:45:40.742-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [186]
+15:45:40.747-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [186]
+15:45:40.753-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [186]
+15:45:40.757-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [186]
+15:45:40.761-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [186]
+15:45:40.766-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [186]
+15:45:41.573-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [186]
+15:54:37.480===========> DB.executeUpdate: INSERT INTO t_alter_column values('T_TDS','invoicefinancingamt','NUMERIC',null,'N') [SvrProcess_b5c5d567-2392-463b-a2fb-ef0657616748] [300]
+org.postgresql.util.PSQLException: ERROR: invalid input syntax for type numeric: "N"
+  Where: SQL statement "alter table t_tds alter column invoicefinancingamt set default 'N'"
+PL/pgSQL function altercolumn(name,name,name,character varying,character varying) line 125 at EXECUTE; State=22P02; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor170.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:944)
+	at org.compiere.util.DB.executeUpdate(DB.java:929)
+	at org.compiere.process.ColumnSync.doIt(ColumnSync.java:191)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+15:54:37.497===========> DB.saveError: DBExecuteError - ERROR: invalid input syntax for type numeric: "N"
+  Where: SQL statement "alter table t_tds alter column invoicefinancingamt set default 'N'"
+PL/pgSQL function altercolumn(name,name,name,character varying,character varying) line 125 at EXECUTE [300]
+15:54:37.498===========> ColumnSync.process: ERROR: invalid input syntax for type numeric: "N"
+  Where: SQL statement "alter table t_tds alter column invoicefinancingamt set default 'N'"
+PL/pgSQL function altercolumn(name,name,name,character varying,character varying) line 125 at EXECUTE - INSERT INTO t_alter_column values('T_TDS','invoicefinancingamt','NUMERIC',null,'N') [300]
+UserError: ERROR: invalid input syntax for type numeric: "N"
+  Where: SQL statement "alter table t_tds alter column invoicefinancingamt set default 'N'"
+PL/pgSQL function altercolumn(name,name,name,character varying,character varying) line 125 at EXECUTE - INSERT INTO t_alter_column values('T_TDS','invoicefinancingamt','NUMERIC',null,'N')
+	at org.compiere.process.ColumnSync.doIt(ColumnSync.java:212)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+16:02:50.775===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [189]
+16:05:36.543-----------> Msg.getMsg: NOT found: info [186]
+16:07:04.799-----------> Msg.getMsg: NOT found: info [186]
+16:08:44.507===========> MOrg.loadPO: NO Data found for AD_Org_UU='6458df9f-1b2d-4754-af97-bad165d619fb' [274]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.loadByUU(PO.java:1500)
+	at org.compiere.model.MTable.getPOByUU(MTable.java:742)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:369)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+	at fi.jawsy.jawwa.zk.atmosphere.AtmosphereServerPush$EventListenerWrapper.onEvent(AtmosphereServerPush.java:219)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleInfo.invoke(DesktopImpl.java:1828)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleListener.onEvent(DesktopImpl.java:1843)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+
+16:09:05.611===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [382]
+16:22:58.273-----------> MWorkflow.getNodesInOrder: Added Node w/o transition: MWFNode[1000075-(DocAuto),Action=DocumentAction=--] [274]
+16:22:58.273-----------> MWorkflow.getNodesInOrder: Added Node w/o transition: MWFNode[1000077-(DocPrepare),Action=DocumentAction=PR] [274]
+16:22:58.274-----------> MWorkflow.getNodesInOrder: Added Node w/o transition: MWFNode[1000078-Manager1 Approval,Action=UserChoice:AD_Column_ID=1007716] [274]
+16:22:58.275-----------> MWorkflow.getNodesInOrder: Added Node w/o transition: MWFNode[1000076-(DocComplete),Action=DocumentAction=CO] [274]
+17:09:22.900-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [274]
+17:09:23.407-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [192]
+17:09:23.915-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [192]
+17:24:56.082-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [382]
+17:24:56.595-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [192]
+17:24:57.104-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [524]

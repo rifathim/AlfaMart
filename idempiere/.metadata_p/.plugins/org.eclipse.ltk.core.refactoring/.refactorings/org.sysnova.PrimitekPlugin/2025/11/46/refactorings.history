@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;WQCGoodsRcvMR.java&apos; to &apos;org.sysnova.PrimitekPlugin/src/org.sysnova.webui.apps.form&apos;&#x0A;- Original project: &apos;org.sysnova.PrimitekPlugin&apos;&#x0A;- Destination element: &apos;org.sysnova.PrimitekPlugin/src/org.sysnova.webui.apps.form&apos;&#x0A;- Original element: &apos;org.sysnova.webui.apps.form.WQCGoodsRcvMR.java&apos;" description="Copy compilation unit" destination="/src&lt;org.sysnova.webui.apps.form" element1="/src&lt;org.sysnova.webui.apps.form{WQCGoodsRcvMR.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1763021743133" units="1" version="1.0"/>
+</session>

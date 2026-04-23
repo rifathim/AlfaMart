@@ -1,0 +1,86 @@
+*** 2025-12-12 17:17:56.696 idempiere Log (CLogFile) ***
+17:15:32.911-----------> ClusterHeartbeatManager: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] Resetting heartbeat timestamps because of huge system clock jump! Clock-Jump: 30147 ms, Heartbeat-Timeout: 60000 ms [3412]
+17:18:37.147-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 16276 ms [216]
+17:18:57.790-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 120796 ms [216]
+17:19:19.673-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 21327 ms [216]
+17:20:02.367-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] BroadcastOperationControlTask delayed 166884 ms [216]
+17:20:57.964-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 86792 ms [216]
+17:21:17.782-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 18806 ms [216]
+17:21:30.261-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 11447 ms [216]
+17:21:37.173-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] BroadcastOperationControlTask delayed 110664 ms [216]
+17:21:55.891-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 18962 ms [216]
+17:22:04.880-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] BroadcastOperationControlTask delayed 13825 ms [216]
+17:22:21.596-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 15834 ms [216]
+17:22:29.743-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] BroadcastOperationControlTask delayed 10015 ms [216]
+17:22:43.309-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 10009 ms [216]
+17:22:09.364-----------> HikariPool.run: HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=59s521ms456µs445ns). [163]
+17:25:10.790-----------> HikariPool.run: HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m31s454ms646µs436ns). [163]
+17:26:18.252-----------> ClusterHeartbeatManager: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] Resetting heartbeat timestamps because of huge system clock jump! Clock-Jump: 255896 ms, Heartbeat-Timeout: 60000 ms [3426]
+17:26:57.065-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 68528 ms [216]
+17:27:06.581-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 11952 ms [216]
+17:27:19.198-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 11699 ms [216]
+17:27:29.876-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] BroadcastOperationControlTask delayed 88815 ms [216]
+17:26:45.755-----------> HikariPool.run: HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m38s93ms646µs42ns). [163]
+17:28:09.300-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 20826 ms [216]
+17:29:02.161-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 52615 ms [216]
+17:29:02.161-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] BroadcastOperationControlTask delayed 60441 ms [216]
+17:29:02.141-----------> HikariPool.run: HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m17s954ms323µs75ns). [163]
+17:29:02.142-----------> ClusterHeartbeatManager: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] Resetting heartbeat timestamps because of huge system clock jump! Clock-Jump: 509696 ms, Heartbeat-Timeout: 60000 ms [3416]
+17:29:02.251===========> PreparedStatementProxy.init: SELECT DISTINCT ProcessedOn FROM M_Movement WHERE AD_Client_ID=? AND ProcessedOn<? AND Processed='Y' AND Posted IN ('N','d') AND IsActive='Y' [285]
+java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:166)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+17:29:02.303===========> AcctProcessor.postSession: SELECT DISTINCT ProcessedOn FROM M_Movement WHERE AD_Client_ID=? AND ProcessedOn<? AND Processed='Y' AND Posted IN ('N','d') AND IsActive='Y' [285]
+org.adempiere.exceptions.DBException: java.lang.IllegalStateException: DB.createConnection - No Database Connection
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:105)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:166)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+caused by: java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:166)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+17:29:02.600-----------> ClusterHeartbeatManager: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] Resetting heartbeat timestamps because of huge system clock jump! Clock-Jump: 99259 ms, Heartbeat-Timeout: 60000 ms [3416]
+19:35:14.785-----------> ClusterHeartbeatManager: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] Resetting heartbeat timestamps because of huge system clock jump! Clock-Jump: 102996 ms, Heartbeat-Timeout: 60000 ms [3711]
+19:36:31.394-----------> HikariPool.run: HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=53s718ms659µs159ns). [163]
+19:38:24.010-----------> ClusterHeartbeatManager: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] Resetting heartbeat timestamps because of huge system clock jump! Clock-Jump: 114738 ms, Heartbeat-Timeout: 60000 ms [3708]
+19:39:04.154-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 31763 ms [216]
+19:39:30.313-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 98471 ms [216]
+19:39:43.670-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] BroadcastOperationControlTask delayed 132059 ms [216]
+19:38:55.787-----------> HikariPool.run: HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m26s714ms358µs651ns). [163]
+19:40:08.539-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 27686 ms [216]
+19:40:20.547-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 10440 ms [216]
+19:40:36.792-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 15708 ms [216]
+19:40:55.905-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 17453 ms [216]
+19:40:55.957-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] BroadcastOperationControlTask delayed 61135 ms [216]
+19:40:42.598-----------> HikariPool.run: HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m47s85ms541µs425ns). [163]
+19:40:55.944-----------> ClusterHeartbeatManager: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] Resetting heartbeat timestamps because of huge system clock jump! Clock-Jump: 147253 ms, Heartbeat-Timeout: 60000 ms [3733]
+19:41:25.963-----------> HikariPool.run: HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=45s96ms596µs902ns). [163]

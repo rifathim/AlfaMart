@@ -1,0 +1,123 @@
+*** 2026-04-15 17:26:43.842 idempiere Log (CLogFile) ***
+17:26:43.842 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+17:26:43.843 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+17:26:43.845-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+17:26:45.767-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+17:26:45.784-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+17:26:45.784-----------> EMail.isValid: From is invalid=null [35]
+17:26:45.784-----------> EMail.isValid: From is invalid=null [35]
+17:26:45.787-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+17:26:46.474           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+17:26:47.237-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+17:26:47.548-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+17:26:47.721-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+17:26:48.676-----------> Sysnova_Validator.initialize:  [35]
+17:27:23.981-----------> Msg.getMsg: NOT found: Save Confirmation [528]
+17:27:37.407-----------> MInOutLineExt.save: beforeSave - MInOutLine[0,M_Product_ID=1003642,QtyEntered=10.000000,MovementQty=10.000000,M_AttributeSetInstance_ID=0] [523]
+java.lang.NullPointerException: Cannot invoke "String.equals(Object)" because the return value of "org.compiere.model.MInOut.getMovementType()" is null
+	at org.compiere.model.MInOutLine.beforeSave(MInOutLine.java:685)
+	at org.compiere.model.PO.save(PO.java:2433)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.shipment_Save(WApproveRejectPOReturn.java:4394)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.payment_Save(WApproveRejectPOReturn.java:2107)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:2013)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:1)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:337)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+	at org.zkoss.zk.ui.AbstractComponent.setPage0(AbstractComponent.java:524)
+	at org.zkoss.zk.ui.AbstractComponent.setPageBefore(AbstractComponent.java:438)
+	at org.zkoss.zk.ui.AbstractComponent.setPage(AbstractComponent.java:401)
+	at org.zkoss.zk.ui.AbstractComponent.detach(AbstractComponent.java:1966)
+	at org.adempiere.webui.component.Messagebox.close(Messagebox.java:573)
+	at org.adempiere.webui.component.Messagebox.validateOnClose(Messagebox.java:553)
+	at org.adempiere.webui.component.Messagebox.onEvent(Messagebox.java:528)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+
+17:27:37.412-----------> Msg.getMsg: NOT found: Document not saved.Please try Again. <br><br><font color=red> @ERROR@ <br>Cannot invoke "String.equals(Object)" because the return value of "org.compiere.model.MInOut.getMovementType()" is null</font>
+ [523]
+17:28:05.971-----------> Msg.getMsg: NOT found: Save Confirmation [469]
+17:28:48.782-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [533]
+17:29:56.631-----------> MInOutLineExt.save: beforeSave - MInOutLine[0,M_Product_ID=1003642,QtyEntered=10.000000,MovementQty=10.000000,M_AttributeSetInstance_ID=0] [523]
+java.lang.NullPointerException: Cannot invoke "String.equals(Object)" because the return value of "org.compiere.model.MInOut.getMovementType()" is null
+	at org.compiere.model.MInOutLine.beforeSave(MInOutLine.java:685)
+	at org.compiere.model.PO.save(PO.java:2433)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.shipment_Save(WApproveRejectPOReturn.java:4394)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.payment_Save(WApproveRejectPOReturn.java:2107)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:2013)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:1)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:337)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+	at org.zkoss.zk.ui.AbstractComponent.setPage0(AbstractComponent.java:524)
+	at org.zkoss.zk.ui.AbstractComponent.setPageBefore(AbstractComponent.java:438)
+	at org.zkoss.zk.ui.AbstractComponent.setPage(AbstractComponent.java:401)
+	at org.zkoss.zk.ui.AbstractComponent.detach(AbstractComponent.java:1966)
+	at org.adempiere.webui.component.Messagebox.close(Messagebox.java:573)
+	at org.adempiere.webui.component.Messagebox.validateOnClose(Messagebox.java:553)
+	at org.adempiere.webui.component.Messagebox.onEvent(Messagebox.java:528)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+
+17:29:56.640-----------> Msg.getMsg: NOT found: Document not saved.Please try Again. <br><br><font color=red> @ERROR@ <br>Cannot invoke "String.equals(Object)" because the return value of "org.compiere.model.MInOut.getMovementType()" is null</font>
+ [523]
+17:30:24.126-----------> Msg.getMsg: NOT found: Save Confirmation [469]
+17:31:05.609-----------> MInOutLineExt.save: beforeSave - MInOutLine[0,M_Product_ID=1003642,QtyEntered=10.000000,MovementQty=10.000000,M_AttributeSetInstance_ID=0] [525]
+java.lang.NullPointerException: Cannot invoke "String.equals(Object)" because the return value of "org.compiere.model.MInOut.getMovementType()" is null
+	at org.compiere.model.MInOutLine.beforeSave(MInOutLine.java:686)
+	at org.compiere.model.PO.save(PO.java:2433)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.shipment_Save(WApproveRejectPOReturn.java:4394)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.payment_Save(WApproveRejectPOReturn.java:2107)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:2013)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:1)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:337)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+	at org.zkoss.zk.ui.AbstractComponent.setPage0(AbstractComponent.java:524)
+	at org.zkoss.zk.ui.AbstractComponent.setPageBefore(AbstractComponent.java:438)
+	at org.zkoss.zk.ui.AbstractComponent.setPage(AbstractComponent.java:401)
+	at org.zkoss.zk.ui.AbstractComponent.detach(AbstractComponent.java:1966)
+	at org.adempiere.webui.component.Messagebox.close(Messagebox.java:573)
+	at org.adempiere.webui.component.Messagebox.validateOnClose(Messagebox.java:553)
+	at org.adempiere.webui.component.Messagebox.onEvent(Messagebox.java:528)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+
+17:31:05.614-----------> Msg.getMsg: NOT found: Document not saved.Please try Again. <br><br><font color=red> @ERROR@ <br>Cannot invoke "String.equals(Object)" because the return value of "org.compiere.model.MInOut.getMovementType()" is null</font>
+ [525]
+17:32:11.954-----------> Msg.getMsg: NOT found: Save Confirmation [469]
+17:32:25.450-----------> MInOutLineExt.save: beforeSave - MInOutLine[0,M_Product_ID=1003642,QtyEntered=10.000000,MovementQty=10.000000,M_AttributeSetInstance_ID=0] [520]
+java.lang.NullPointerException: Cannot invoke "String.equals(Object)" because the return value of "org.compiere.model.MInOut.getMovementType()" is null
+	at org.compiere.model.MInOutLine.beforeSave(MInOutLine.java:686)
+	at org.compiere.model.PO.save(PO.java:2433)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.shipment_Save(WApproveRejectPOReturn.java:4394)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.payment_Save(WApproveRejectPOReturn.java:2107)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:2013)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:1)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:337)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+	at org.zkoss.zk.ui.AbstractComponent.setPage0(AbstractComponent.java:524)
+	at org.zkoss.zk.ui.AbstractComponent.setPageBefore(AbstractComponent.java:438)
+	at org.zkoss.zk.ui.AbstractComponent.setPage(AbstractComponent.java:401)
+	at org.zkoss.zk.ui.AbstractComponent.detach(AbstractComponent.java:1966)
+	at org.adempiere.webui.component.Messagebox.close(Messagebox.java:573)
+	at org.adempiere.webui.component.Messagebox.validateOnClose(Messagebox.java:553)
+	at org.adempiere.webui.component.Messagebox.onEvent(Messagebox.java:528)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+
+17:32:25.454-----------> Msg.getMsg: NOT found: Document not saved.Please try Again. <br><br><font color=red> @ERROR@ <br>Cannot invoke "String.equals(Object)" because the return value of "org.compiere.model.MInOut.getMovementType()" is null</font>
+ [520]

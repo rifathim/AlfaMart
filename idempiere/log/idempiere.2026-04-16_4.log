@@ -1,0 +1,20 @@
+*** 2026-04-16 16:05:53.197 idempiere Log (CLogFile) ***
+16:05:53.197 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+16:05:53.198 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+16:05:53.201-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+16:05:55.286-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+16:05:55.303-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+16:05:55.303-----------> EMail.isValid: From is invalid=null [35]
+16:05:55.304-----------> EMail.isValid: From is invalid=null [35]
+16:05:55.306-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+16:05:55.965           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+16:05:56.780-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+16:05:57.087-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+16:05:57.253-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+16:05:58.274-----------> Sysnova_Validator.initialize:  [35]
+16:07:58.401-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [476]
+17:44:44.780-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [965]
+17:44:45.779-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [717]
+17:44:46.780-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [392]
+
+*** 2026-04-17 03:04:43.181 idempiere Log (CLogFile) ***

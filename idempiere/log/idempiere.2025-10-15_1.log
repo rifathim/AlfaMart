@@ -1,0 +1,81 @@
+*** 2025-10-15 09:35:00.518 idempiere Log (CLogFile) ***
+09:35:00.517 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+09:35:00.519 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+09:35:00.534-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+09:35:06.247-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:35:06.256-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:35:06.256-----------> EMail.isValid: From is invalid=null [26]
+09:35:06.256-----------> EMail.isValid: From is invalid=null [26]
+09:35:06.261-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+09:35:07.509           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+09:35:08.824-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+09:35:09.363-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+09:35:09.687-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+09:35:09.741-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Could not resolve module: org.idempiere.test [312]
+  Unresolved requirement: Import-Package: org.assertj.core.api; version="3.22.0"
+ [24]
+09:35:12.353-----------> Sysnova_Validator.initialize:  [26]
+09:35:12.438-----------> Sysnova_Validator.initialize:  [26]
+09:37:12.569-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [255]
+09:57:51.082-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@302d2cb3 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [249]
+09:57:56.094-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@2344966a (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [249]
+09:58:01.102-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@26729316 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [249]
+09:58:06.108-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@3fddd2ab (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [249]
+09:58:11.114-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@7ef92ad (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [249]
+09:58:37.787-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@27169e5f (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [196]
+09:58:42.795-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@11f68a1f (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [196]
+09:58:47.802-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@404a856c (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [196]
+09:58:52.809-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@1d7c9d83 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [196]
+09:58:57.817-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@4b5f3292 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [196]
+09:59:02.824-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@140872f7 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [196]
+09:59:07.832-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@2c3e123d (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [196]
+09:59:12.839-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@1da37a05 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [196]
+09:59:17.845-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@64747a73 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [196]
+09:59:22.852-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@714a8fb6 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [196]
+09:59:32.790===========> PreparedStatementProxy.init: SELECT DateResponse,UpdatedBy,IsSelectedWinner,IsSelfService,C_BPartner_Location_ID,C_Currency_ID,DeliveryDays,CreatedBy,Price,C_Order_ID,DateWorkStart,C_RfQ_ID,C_BPartner_ID,AD_Org_ID,AD_Client_ID,Description,IsComplete,AD_User_ID,Name,Processing,Help,Updated,DateWorkComplete,IsActive,Created,C_RfQResponse_ID,Ranking,DateInvited,Processed,CheckComplete,C_RfQResponse_UU,QuotationRef,Warranty,Delivery_Place_ID,C_PaymentTerm_ID,PaymentRule,TransportationMode,Supplier_Status FROM C_RfQResponse WHERE C_RfQResponse_ID=? [196]
+java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.model.PO.loadPO(PO.java:1568)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:166)
+	at org.compiere.model.X_C_RfQResponse.<init>(X_C_RfQResponse.java:42)
+	at org.compiere.model.MRfQResponse.<init>(MRfQResponse.java:71)
+
+10:00:08.735===========> MRfQResponseExt.loadPO: C_RfQResponse_ID=1000011, SQL=SELECT DateResponse,UpdatedBy,IsSelectedWinner,IsSelfService,C_BPartner_Location_ID,C_Currency_ID,DeliveryDays,CreatedBy,Price,C_Order_ID,DateWorkStart,C_RfQ_ID,C_BPartner_ID,AD_Org_ID,AD_Client_ID,Description,IsComplete,AD_User_ID,Name,Processing,Help,Updated,DateWorkComplete,IsActive,Created,C_RfQResponse_ID,Ranking,DateInvited,Processed,CheckComplete,C_RfQResponse_UU,QuotationRef,Warranty,Delivery_Place_ID,C_PaymentTerm_ID,PaymentRule,TransportationMode,Supplier_Status FROM C_RfQResponse WHERE C_RfQResponse_ID=? [196]
+org.adempiere.exceptions.DBException: java.lang.IllegalStateException: DB.createConnection - No Database Connection
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:105)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.model.PO.loadPO(PO.java:1568)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:166)
+	at org.compiere.model.X_C_RfQResponse.<init>(X_C_RfQResponse.java:42)
+	at org.compiere.model.MRfQResponse.<init>(MRfQResponse.java:71)
+caused by: java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.model.PO.loadPO(PO.java:1568)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:166)
+	at org.compiere.model.X_C_RfQResponse.<init>(X_C_RfQResponse.java:42)
+	at org.compiere.model.MRfQResponse.<init>(MRfQResponse.java:71)
+

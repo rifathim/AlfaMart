@@ -1,0 +1,201 @@
+*** 2025-10-06 00:14:16.227 idempiere Log (CLogFile) ***
+00:14:16.220-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+00:14:17.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [576]
+00:14:18.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+01:16:16.221-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1232]
+01:16:17.215-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [618]
+01:16:18.215-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1232]
+02:18:16.222-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+02:18:17.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1232]
+02:18:18.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+03:20:16.224-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+03:20:17.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1232]
+03:20:18.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+04:22:16.222-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+04:22:17.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1855]
+04:22:18.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+05:24:16.222-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+05:24:17.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1855]
+05:24:18.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+06:26:16.220-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1855]
+06:26:17.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+06:26:18.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1855]
+07:28:16.220-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1855]
+07:28:17.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [2467]
+07:28:18.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1855]
+08:30:16.222-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1855]
+08:30:17.220-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1232]
+08:30:18.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1855]
+09:32:16.220-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1855]
+09:32:17.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [2467]
+09:32:18.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1855]
+11:05:58.700-----------> GridTable.saveWarning: FillMandatory - Document Type
+ [3112]
+11:06:02.343-----------> GridTable.saveWarning: FillMandatory - Document Type
+ [3112]
+11:06:03.338-----------> GridTable.saveWarning: FillMandatory - Document Type
+ [3112]
+11:06:04.528-----------> GridTable.saveWarning: FillMandatory - Document Type
+ [3112]
+11:06:04.802-----------> GridTable.saveWarning: FillMandatory - Document Type
+ [3232]
+11:06:09.453-----------> GridTable.saveWarning: FillMandatory - Document Type
+ [3112]
+11:06:10.815-----------> GridTable.saveWarning: FillMandatory - Document Type
+ [3112]
+11:06:12.006-----------> GridTable.saveWarning: FillMandatory - Document Type
+ [3112]
+11:06:15.035-----------> MPreference.checkCrossTenant: Table=AD_Preference Record_ID=1000000 Env.AD_Client_ID=1000000 PO.AD_Client_ID=11 writing=false Session=1000162 [3112]
+11:06:15.050===========> AbstractModelFactory.getPO: (rs) - Table=AD_Preference,Class=class org.compiere.model.MPreference [3112]
+java.lang.reflect.InvocationTargetException
+	at jdk.internal.reflect.GeneratedConstructorAccessor62.newInstance(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:242)
+	at org.adempiere.base.AnnotationBasedModelFactory.getPO(AnnotationBasedModelFactory.java:230)
+	at org.compiere.model.MTable.getPO(MTable.java:701)
+	at org.compiere.model.Query.getPO(Query.java:400)
+	at org.compiere.model.Query.firstOnly(Query.java:431)
+	at org.adempiere.webui.util.UserPreference.loadPreference(UserPreference.java:157)
+	at org.adempiere.webui.window.WRecordInfo.dynInit(WRecordInfo.java:312)
+	at org.adempiere.webui.window.WRecordInfo.<init>(WRecordInfo.java:134)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:329)
+caused by: org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000162 for table AD_Preference Record_ID=1000000
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.compiere.model.PO.<init>(PO.java:212)
+	at org.compiere.model.X_AD_Preference.<init>(X_AD_Preference.java:95)
+	at org.compiere.model.MPreference.<init>(MPreference.java:65)
+	at jdk.internal.reflect.GeneratedConstructorAccessor62.newInstance(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:242)
+	at org.adempiere.base.AnnotationBasedModelFactory.getPO(AnnotationBasedModelFactory.java:230)
+	at org.compiere.model.MTable.getPO(MTable.java:701)
+	at org.compiere.model.Query.getPO(Query.java:400)
+	at org.compiere.model.Query.firstOnly(Query.java:431)
+	at org.adempiere.webui.util.UserPreference.loadPreference(UserPreference.java:157)
+	at org.adempiere.webui.window.WRecordInfo.dynInit(WRecordInfo.java:312)
+	at org.adempiere.webui.window.WRecordInfo.<init>(WRecordInfo.java:134)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:329)
+
+11:06:15.058===========> AbstractModelFactory.saveError: Error - Table=AD_Preference,Class=class org.compiere.model.MPreference [3112]
+11:06:15.060-----------> MPreference.checkCrossTenant: Table=AD_Preference Record_ID=1000000 Env.AD_Client_ID=1000000 PO.AD_Client_ID=11 writing=false Session=1000162 [3112]
+11:06:15.062===========> AbstractModelFactory.getPO: (rs) - Table=AD_Preference,Class=class org.compiere.model.MPreference [3112]
+java.lang.reflect.InvocationTargetException
+	at jdk.internal.reflect.GeneratedConstructorAccessor62.newInstance(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:242)
+	at org.adempiere.base.AnnotationBasedModelFactory.getPO(AnnotationBasedModelFactory.java:230)
+	at org.compiere.model.MTable.getPO(MTable.java:714)
+	at org.compiere.model.Query.getPO(Query.java:400)
+	at org.compiere.model.Query.firstOnly(Query.java:431)
+	at org.adempiere.webui.util.UserPreference.loadPreference(UserPreference.java:157)
+	at org.adempiere.webui.window.WRecordInfo.dynInit(WRecordInfo.java:312)
+	at org.adempiere.webui.window.WRecordInfo.<init>(WRecordInfo.java:134)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:329)
+caused by: org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000162 for table AD_Preference Record_ID=1000000
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.compiere.model.PO.<init>(PO.java:212)
+	at org.compiere.model.X_AD_Preference.<init>(X_AD_Preference.java:95)
+	at org.compiere.model.MPreference.<init>(MPreference.java:65)
+	at jdk.internal.reflect.GeneratedConstructorAccessor62.newInstance(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:242)
+	at org.adempiere.base.AnnotationBasedModelFactory.getPO(AnnotationBasedModelFactory.java:230)
+	at org.compiere.model.MTable.getPO(MTable.java:714)
+	at org.compiere.model.Query.getPO(Query.java:400)
+	at org.compiere.model.Query.firstOnly(Query.java:431)
+	at org.adempiere.webui.util.UserPreference.loadPreference(UserPreference.java:157)
+	at org.adempiere.webui.window.WRecordInfo.dynInit(WRecordInfo.java:312)
+	at org.adempiere.webui.window.WRecordInfo.<init>(WRecordInfo.java:134)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:329)
+
+11:06:15.068===========> AbstractModelFactory.saveError: Error - Table=AD_Preference,Class=class org.compiere.model.MPreference [3112]
+11:06:15.076-----------> MPreference.checkCrossTenant: Table=AD_Preference Record_ID=1000000 Env.AD_Client_ID=1000000 PO.AD_Client_ID=11 writing=false Session=1000162 [3112]
+11:06:15.078===========> AbstractModelFactory.getPO: (rs) - Table=AD_Preference,Class=class org.compiere.model.MPreference [3112]
+java.lang.reflect.InvocationTargetException
+	at jdk.internal.reflect.GeneratedConstructorAccessor62.newInstance(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:242)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:222)
+	at org.compiere.model.MTable.getPO(MTable.java:714)
+	at org.compiere.model.Query.getPO(Query.java:400)
+	at org.compiere.model.Query.firstOnly(Query.java:431)
+	at org.adempiere.webui.util.UserPreference.loadPreference(UserPreference.java:157)
+	at org.adempiere.webui.window.WRecordInfo.dynInit(WRecordInfo.java:312)
+	at org.adempiere.webui.window.WRecordInfo.<init>(WRecordInfo.java:134)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:329)
+caused by: org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000162 for table AD_Preference Record_ID=1000000
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.compiere.model.PO.<init>(PO.java:212)
+	at org.compiere.model.X_AD_Preference.<init>(X_AD_Preference.java:95)
+	at org.compiere.model.MPreference.<init>(MPreference.java:65)
+	at jdk.internal.reflect.GeneratedConstructorAccessor62.newInstance(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:242)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:222)
+	at org.compiere.model.MTable.getPO(MTable.java:714)
+	at org.compiere.model.Query.getPO(Query.java:400)
+	at org.compiere.model.Query.firstOnly(Query.java:431)
+	at org.adempiere.webui.util.UserPreference.loadPreference(UserPreference.java:157)
+	at org.adempiere.webui.window.WRecordInfo.dynInit(WRecordInfo.java:312)
+	at org.adempiere.webui.window.WRecordInfo.<init>(WRecordInfo.java:134)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:329)
+
+11:06:15.083===========> AbstractModelFactory.saveError: Error - Table=AD_Preference,Class=class org.compiere.model.MPreference [3112]
+11:06:15.084-----------> GenericPO.checkCrossTenant: Table=AD_Preference Record_ID=1000000 Env.AD_Client_ID=1000000 PO.AD_Client_ID=11 writing=false Session=1000162 [3112]
+11:06:15.085===========> WRecordInfo.<init>:  [3112]
+org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000162 for table AD_Preference Record_ID=1000000
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.adempiere.model.GenericPO.<init>(GenericPO.java:105)
+	at org.compiere.model.MTable.getPO(MTable.java:726)
+	at org.compiere.model.Query.getPO(Query.java:400)
+	at org.compiere.model.Query.firstOnly(Query.java:431)
+	at org.adempiere.webui.util.UserPreference.loadPreference(UserPreference.java:157)
+	at org.adempiere.webui.window.WRecordInfo.dynInit(WRecordInfo.java:312)
+	at org.adempiere.webui.window.WRecordInfo.<init>(WRecordInfo.java:134)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:329)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+
+11:06:18.206-----------> GridTable.saveWarning: FillMandatory - Document Type
+ [3112]
+11:06:18.238-----------> Msg.getMsg: NOT found: Table=AD_Preference,Class=class org.compiere.model.MPreference [3112]
+11:18:37.912-----------> MBPartnerExt.get_Value: Column not found - C_BPartner.JoiningDate [3291]
+11:18:37.920===========> MBPartnerExt.saveError: Error - Please provide Joining Date [3291]
+11:18:37.922-----------> MBPartnerExt.save: beforeSave failed - MBPartner[ID=0,Value=hendro,Name=hendro,Open=0] [3291]
+11:18:37.924-----------> GridTable.saveWarning: Error - Please provide Joining Date [3291]
+11:20:22.496-----------> MBPartnerExt.get_Value: Column not found - C_BPartner.JoiningDate [3171]
+11:20:22.497===========> MBPartnerExt.saveError: Error - Please provide Joining Date [3171]
+11:20:22.497-----------> MBPartnerExt.save: beforeSave failed - MBPartner[ID=0,Value=hendro,Name=hendro,Open=0] [3171]
+11:20:22.498-----------> GridTable.saveWarning: Error - Please provide Joining Date [3171]
+11:22:03.088-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [3171]
+11:22:03.090-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [3171]
+11:22:03.094-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [3171]
+11:22:03.095-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [3171]
+11:22:03.097-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [3171]
+11:22:03.098-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [3171]
+11:22:03.099-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [3171]
+11:22:03.100-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [3171]
+11:22:03.101-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [3171]
+11:22:03.102-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [3171]
+11:22:03.208-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [3171]
+11:57:52.947-----------> MClient.createEMail: From EMail incomplete: MUser[10,Name=System,EMailUserID=null] (System) [298]
+11:57:53.010-----------> MClient.createEMail: From EMail incomplete: MUser[10,Name=System,EMailUserID=null] (System) [298]
+12:00:33.736-----------> MBPartnerExt.get_Value: Column not found - C_BPartner.JoiningDate [3291]
+12:00:33.737===========> MBPartnerExt.saveError: Error - Please provide Joining Date [3291]
+12:00:33.738-----------> MBPartnerExt.save: beforeSave failed - MBPartner[ID=0,Value=HENDRO,Name=HENDRO,Open=0] [3291]
+12:00:33.739-----------> GridTable.saveWarning: Error - Please provide Joining Date [3291]

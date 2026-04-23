@@ -1,0 +1,262 @@
+*** 2025-10-07 14:19:49.15 idempiere Log (CLogFile) ***
+14:19:49.150 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+14:19:49.151 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+14:19:49.158-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+14:20:00.168-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+14:20:00.177-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+14:20:00.178-----------> EMail.isValid: From is invalid=null [26]
+14:20:00.178-----------> EMail.isValid: From is invalid=null [26]
+14:20:00.184-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+14:20:01.513           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+14:20:03.549-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+14:20:04.659-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+14:20:05.122-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+14:20:08.548-----------> Sysnova_Validator.initialize:  [26]
+14:22:08.728-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [252]
+14:26:51.989-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000000-Local Purchase Requisition,DocNoSequence_ID=0] [194]
+14:27:11.471===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.C_Activity_ID [194]
+14:27:11.479===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.C_Activity_ID [194]
+14:27:11.481===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.DateRequired [194]
+14:27:11.487===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.DateRequired [194]
+14:27:11.491===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.A_QTY_Original [194]
+14:27:11.496===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.A_QTY_Original [194]
+14:30:11.193===========> WApprovalWorkflow.getUserActivities: Select AD_WF_Activity_ID,docType_ID,documentno,C_BPartner_ID,preparedby_ID,amount,activityCreatedDate  ,(Select name from C_DocType where C_DocType_ID=docType_ID) as docTypeName ,(Select name from C_BPartner bp where bp.C_BPartner_ID=main.C_BPartner_ID) as bpname ,(Select case when pu.C_BPartner_ID > 0 then (Select name from C_BPartner bp where bp.C_BPartner_ID=pu.C_BPartner_ID) else pu.name end from ad_user pu where pu.AD_User_ID=main.preparedby_ID ) as preparedBy_name ,ad_org_ID  From ( SELECT 	AD_WF_Activity_ID,a.updated as activityCreatedDate ,(case 	when tb.tablename = 'C_Order' then ordr.C_DocType_ID when tb.tablename = 'M_Requisition' then rq.C_DocType_ID    when tb.tablename = 'C_Payment' then pay.C_DocType_ID     when tb.tablename = 'C_RfQ' then rf.C_DocType_ID    when tb.tablename = 'C_Invoice' then inv.C_DocType_ID     end) as docType_ID ,(case 	when tb.tablename = 'C_Order' then ordr.documentno when tb.tablename = 'M_Requisition' then rq.documentno  when tb.tablename = 'C_Payment' then pay.documentno  when tb.tablename = 'C_RfQ' then rf.documentno  when tb.tablename = 'C_Invoice' then inv.documentno  end) as documentno ,(case 	when tb.tablename = 'C_Order' then ordr.C_BPartner_ID   when tb.tablename = 'M_Requisition' then (Select C_BPartner_ID from ad_user usr where usr.ad_user_ID=rq.AD_User_ID) when tb.tablename = 'C_Payment' then pay.C_BPartner_ID  when tb.tablename = 'C_RfQ' then rf.C_BPartner_ID  when tb.tablename = 'C_Invoice' then inv.C_BPartner_ID  end) as C_BPartner_ID ,(case 	when tb.tablename = 'C_Order' then ordr.grandtotal when tb.tablename = 'M_Requisition' then rq.totallines when tb.tablename = 'C_Payment' then pay.payamt  when tb.tablename = 'C_Invoice' then inv.grandtotal  end) as amount ,(case 	when tb.tablename = 'C_Order' then ordr.createdby  when tb.tablename = 'M_Requisition' then rq.createdby when tb.tablename = 'C_Payment' then pay.createdby  when tb.tablename = 'C_RfQ' then rf.createdby  when tb.tablename = 'C_Invoice' then inv.createdby  end) as preparedby_ID  ,(case 	when tb.tablename = 'C_Order' then ordr.ad_org_ID  when tb.tablename = 'M_Requisition' then rq.ad_org_ID when tb.tablename = 'C_Invoice' then inv.ad_org_ID  when tb.tablename = 'C_RfQ' then rf.ad_org_ID   end) as ad_org_ID FROM 	AD_WF_Activity a  Join ad_table tb on (tb.AD_Table_ID = a.AD_Table_ID) Left Join C_Order ordr on (tb.tablename = 'C_Order' and ordr.C_Order_ID = a.record_ID) Left Join M_Requisition rq on (tb.tablename = 'M_Requisition' and rq.M_Requisition_ID = a.record_ID) Left Join C_Payment pay on (tb.tablename = 'C_Payment' and pay.C_Payment_ID = a.record_ID) Left Join C_RFQ rf on (tb.tablename = 'C_RfQ' and rf.C_RFQ_ID = a.record_ID) Left Join C_Invoice inv on (tb.tablename = 'C_Invoice' and inv.C_Invoice_ID = a.record_ID) WHERE 	a.Processed='N' AND a.WFState='OS' AND a.AD_Client_ID=1000000 AND (a.AD_User_ID=?)  AND (case when tb.tablename = 'C_Order' then ordr.C_Order_ID  when tb.tablename = 'M_Requisition' then rq.M_Requisition_ID when tb.tablename = 'C_Payment' then pay.C_Payment_ID  	when tb.tablename = 'C_RfQ' then rf.C_RfQ_ID when tb.tablename = 'C_Invoice' then inv.C_Invoice_ID   end) is not null AND a.AD_Client_ID IN(0,1000000) AND (a.AD_Org_ID IN (0,1000003,1000000,1000001,1000002)) AND  (a.AD_WF_Activity_ID IS NULL OR a.AD_WF_Activity_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=644 AND AD_User_ID<>1000001 AND IsActive='Y'))  ORDER BY a.Created ) main where 1=1  order by  activityCreatedDate  [174]
+org.postgresql.util.PSQLException: ERROR: column rf.c_doctype_id does not exist
+  Hint: Perhaps you meant to reference the column "rq.c_doctype_id".
+  Position: 766; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.getUserActivities(WApprovalWorkflow.java:1189)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.addReceiveLines(WApprovalWorkflow.java:1309)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.<init>(WApprovalWorkflow.java:307)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+
+14:30:49.682-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [174]
+14:30:49.683-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [174]
+14:30:49.684-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [174]
+14:30:49.686-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [174]
+14:30:49.687-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [174]
+14:30:49.689-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [174]
+14:30:49.690-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [174]
+14:30:49.693-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [174]
+14:30:49.693-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [174]
+14:30:49.694-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [174]
+14:30:49.827-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [174]
+14:31:42.044-----------> MRole.saveWarning: AccessTableNoView - Required=3(Tenant & Organization Data) != UserLevel=S   [174]
+14:31:42.045===========> GridWindowVO.createTabs: No Tabs - AD_Window_ID=1000026 - SELECT * FROM AD_Tab_v WHERE AD_Window_ID=? ORDER BY SeqNo [174]
+14:31:42.061===========> UiEngineImpl.handleError:  [174]
+org.adempiere.webui.exception.ApplicationException: With your current role and settings, you cannot view this information 
+
+You don't have the privileges (your Role does not allow to access the information) - or - set profile (e.g. if you want to see accounting records, Show Accounting must be set)(No Window Model Info)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:391)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+caused by: org.adempiere.webui.exception.ApplicationException: With your current role and settings, you cannot view this information 
+
+You don't have the privileges (your Role does not allow to access the information) - or - set profile (e.g. if you want to see accounting records, Show Accounting must be set)(No Window Model Info)
+	at org.adempiere.webui.adwindow.ADWindow.<init>(ADWindow.java:103)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:165)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+caused by: org.adempiere.webui.exception.ApplicationException: With your current role and settings, you cannot view this information 
+
+You don't have the privileges (your Role does not allow to access the information) - or - set profile (e.g. if you want to see accounting records, Show Accounting must be set)(No Window Model Info)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initComponents(AbstractADWindowContent.java:328)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.<init>(AbstractADWindowContent.java:271)
+	at org.adempiere.webui.adwindow.ADWindowContent.<init>(ADWindowContent.java:71)
+	at org.adempiere.webui.adwindow.ADWindow.init(ADWindow.java:112)
+	at org.adempiere.webui.adwindow.ADWindow.<init>(ADWindow.java:100)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:165)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+14:37:37.518-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [194]
+14:37:37.520-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [194]
+14:37:37.522-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [194]
+14:37:37.523-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [194]
+14:37:37.524-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [194]
+14:37:37.526-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [194]
+14:37:37.527-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [194]
+14:37:37.529-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [194]
+14:37:37.529-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [194]
+14:37:37.530-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [194]
+14:37:37.553-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [194]
+14:38:57.358-----------> MRole.saveWarning: AccessTableNoView - Required=3(Tenant & Organization Data) != UserLevel=S   [174]
+14:38:57.360===========> GridWindowVO.createTabs: No Tabs - AD_Window_ID=1000026 - SELECT * FROM AD_Tab_v WHERE AD_Window_ID=? ORDER BY SeqNo [174]
+14:38:57.367===========> UiEngineImpl.handleError:  [174]
+org.adempiere.webui.exception.ApplicationException: With your current role and settings, you cannot view this information 
+
+You don't have the privileges (your Role does not allow to access the information) - or - set profile (e.g. if you want to see accounting records, Show Accounting must be set)(No Window Model Info)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:391)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+caused by: org.adempiere.webui.exception.ApplicationException: With your current role and settings, you cannot view this information 
+
+You don't have the privileges (your Role does not allow to access the information) - or - set profile (e.g. if you want to see accounting records, Show Accounting must be set)(No Window Model Info)
+	at org.adempiere.webui.adwindow.ADWindow.<init>(ADWindow.java:103)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:165)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+caused by: org.adempiere.webui.exception.ApplicationException: With your current role and settings, you cannot view this information 
+
+You don't have the privileges (your Role does not allow to access the information) - or - set profile (e.g. if you want to see accounting records, Show Accounting must be set)(No Window Model Info)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initComponents(AbstractADWindowContent.java:328)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.<init>(AbstractADWindowContent.java:271)
+	at org.adempiere.webui.adwindow.ADWindowContent.<init>(ADWindowContent.java:71)
+	at org.adempiere.webui.adwindow.ADWindow.init(ADWindow.java:112)
+	at org.adempiere.webui.adwindow.ADWindow.<init>(ADWindow.java:100)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:165)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+14:46:22.368-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [367]
+14:46:22.374-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [367]
+14:46:22.380-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [367]
+14:46:22.383-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [367]
+14:46:22.385-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [367]
+14:46:22.387-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [367]
+14:46:22.389-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [367]
+14:46:22.394-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [367]
+14:46:22.395-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [367]
+14:46:22.399-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [367]
+14:46:22.440-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [367]
+14:47:36.312-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000000-Local Purchase Requisition,DocNoSequence_ID=0] [233]
+14:47:36.329===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.C_Activity_ID [233]
+14:47:36.332===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.C_Activity_ID [233]
+14:47:36.332===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.DateRequired [233]
+14:47:36.338===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.DateRequired [233]
+14:47:36.342===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.A_QTY_Original [233]
+14:47:36.348===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.A_QTY_Original [233]
+14:48:50.928-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [393]
+14:48:50.929-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [393]
+14:48:50.930-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [393]
+14:48:50.932-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [393]
+14:48:50.933-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [393]
+14:48:50.934-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [393]
+14:48:50.935-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [393]
+14:48:50.942-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [393]
+14:48:50.943-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [393]
+14:48:50.944-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [393]
+14:48:50.970-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [393]
+14:50:35.436-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [174]
+14:50:35.437-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [174]
+14:50:35.438-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [174]
+14:50:35.440-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [174]
+14:50:35.441-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [174]
+14:50:35.442-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [174]
+14:50:35.443-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [174]
+14:50:35.444-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [174]
+14:50:35.444-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [174]
+14:50:35.445-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [174]
+14:50:35.477-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [174]
+14:54:06.140-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000000-Local Purchase Requisition,DocNoSequence_ID=0] [178]
+14:54:06.158===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.C_Activity_ID [178]
+14:54:06.160===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.C_Activity_ID [178]
+14:54:06.161===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.DateRequired [178]
+14:54:06.164===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.DateRequired [178]
+14:54:06.165===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.A_QTY_Original [178]
+14:54:06.169===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.A_QTY_Original [178]
+14:56:14.569-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000000-Local Purchase Requisition,DocNoSequence_ID=0] [393]
+14:56:14.582===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.C_Activity_ID [393]
+14:56:14.584===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.C_Activity_ID [393]
+14:56:14.585===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.DateRequired [393]
+14:56:14.588===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.DateRequired [393]
+14:56:14.589===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.A_QTY_Original [393]
+14:56:14.592===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.A_QTY_Original [393]
+14:56:47.072-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000000-Local Purchase Requisition,DocNoSequence_ID=0] [389]
+14:56:47.086===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.C_Activity_ID [389]
+14:56:47.088===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.C_Activity_ID [389]
+14:56:47.089===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.DateRequired [389]
+14:56:47.091===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.DateRequired [389]
+14:56:47.093===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.A_QTY_Original [389]
+14:56:47.097===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.A_QTY_Original [389]
+14:57:23.773-----------> Msg.getMsg: NOT found: Current record was changed by another user, please ReQuery [393]
+14:57:55.099-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000000-Local Purchase Requisition,DocNoSequence_ID=0] [178]
+14:57:55.111===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.C_Activity_ID [178]
+14:57:55.113===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.C_Activity_ID [178]
+14:57:55.113===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.DateRequired [178]
+14:57:55.116===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.DateRequired [178]
+14:57:55.117===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.A_QTY_Original [178]
+14:57:55.120===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.A_QTY_Original [178]
+14:59:05.934-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000000-Local Purchase Requisition,DocNoSequence_ID=0] [446]
+14:59:05.950===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.C_Activity_ID [446]
+14:59:05.953===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.C_Activity_ID [446]
+14:59:05.953===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.DateRequired [446]
+14:59:05.956===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.DateRequired [446]
+14:59:05.957===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.A_QTY_Original [446]
+14:59:05.960===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.A_QTY_Original [446]

@@ -1,0 +1,219 @@
+*** 2026-04-08 12:07:19.689 idempiere Log (CLogFile) ***
+12:07:19.688 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+12:07:19.689 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+12:07:19.692-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+12:07:21.922-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+12:07:21.939-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+12:07:21.939-----------> EMail.isValid: From is invalid=null [35]
+12:07:21.939-----------> EMail.isValid: From is invalid=null [35]
+12:07:21.942-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+12:07:22.588           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+12:07:23.374-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+12:07:23.653-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+12:07:23.801-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+12:07:24.746-----------> Sysnova_Validator.initialize:  [35]
+12:09:24.863-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [535]
+14:04:58.713===========> UiEngineImpl.handleError:  [529]
+org.adempiere.exceptions.AdempiereException: Unparseable date: "'03312026'": Pattern[MMddyyyy]  Data['03312026']
+	at org.compiere.impexp.ImpFormatRow.parseDate(ImpFormatRow.java:462)
+	at org.compiere.impexp.ImpFormatRow.parse(ImpFormatRow.java:407)
+	at org.compiere.impexp.ImpFormat.parseLine(ImpFormat.java:434)
+	at org.adempiere.webui.apps.form.WFileImport.cmd_applyFormat(WFileImport.java:568)
+	at org.adempiere.webui.apps.form.WFileImport.onEvent(WFileImport.java:341)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+
+15:06:20.040-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1246]
+15:06:21.043-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [528]
+15:06:22.052-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1245]
+15:24:43.679-----------> ImportGLJournal.doIt: Invalid Period=2 [593]
+15:24:43.747-----------> ImportGLJournal.doIt: Invalid Account=2 [593]
+15:24:43.813-----------> ImportGLJournal.doIt: Zero Acct Balance=2 [593]
+15:24:43.816-----------> ImportGLJournal.doIt: Balance Source=null, Acct=null [593]
+15:24:43.823===========> ImportGLJournal.process: Errors=2 [593]
+java.lang.Exception: @Errors@=2
+	at org.compiere.process.ImportGLJournal.doIt(ImportGLJournal.java:625)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+15:25:20.855-----------> ImportGLJournal.doIt: Invalid Period=2 [758]
+15:25:20.878-----------> ImportGLJournal.doIt: Invalid Account=2 [758]
+15:25:21.293-----------> ImportGLJournal.doIt: Zero Acct Balance=2 [758]
+15:25:21.296-----------> ImportGLJournal.doIt: Balance Source=null, Acct=null [758]
+15:25:21.304===========> ImportGLJournal.process: Errors=2 [758]
+java.lang.Exception: @Errors@=2
+	at org.compiere.process.ImportGLJournal.doIt(ImportGLJournal.java:625)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+15:26:44.988-----------> ImportGLJournal.doIt: Invalid Period=2 [777]
+15:26:45.205-----------> ImportGLJournal.doIt: Invalid Account=2 [777]
+15:27:02.487-----------> ImportGLJournal.doIt: Zero Acct Balance=2 [777]
+15:27:09.119-----------> ImportGLJournal.doIt: Balance Source=null, Acct=null [777]
+15:27:46.130===========> ImportGLJournal.process: Errors=2 [777]
+java.lang.Exception: @Errors@=2
+	at org.compiere.process.ImportGLJournal.doIt(ImportGLJournal.java:625)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+15:29:45.414-----------> ImportGLJournal.doIt: Invalid Period=2 [605]
+15:29:45.437-----------> ImportGLJournal.doIt: Invalid Account=2 [605]
+15:29:52.015-----------> ImportGLJournal.doIt: Zero Acct Balance=2 [605]
+15:29:52.019-----------> ImportGLJournal.doIt: Balance Source=null, Acct=null [605]
+15:30:22.756===========> ImportGLJournal.process: Errors=2 [605]
+java.lang.Exception: @Errors@=2
+	at org.compiere.process.ImportGLJournal.doIt(ImportGLJournal.java:625)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+15:31:58.180-----------> ImportGLJournal.doIt: Invalid Period=2 [544]
+15:31:58.228-----------> ImportGLJournal.doIt: Invalid Account=2 [544]
+15:31:58.354-----------> ImportGLJournal.doIt: Zero Acct Balance=2 [544]
+15:31:58.357-----------> ImportGLJournal.doIt: Balance Source=null, Acct=null [544]
+15:32:04.783===========> ImportGLJournal.process: Errors=2 [544]
+java.lang.Exception: @Errors@=2
+	at org.compiere.process.ImportGLJournal.doIt(ImportGLJournal.java:625)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+15:32:33.966-----------> ImportGLJournal.doIt: Invalid Period=2 [612]
+15:32:33.985-----------> ImportGLJournal.doIt: Invalid Account=2 [612]
+15:32:34.034-----------> ImportGLJournal.doIt: Zero Acct Balance=2 [612]
+15:32:34.037-----------> ImportGLJournal.doIt: Balance Source=null, Acct=null [612]
+15:33:58.104-----------> ImportGLJournal.doIt: Invalid Period=2 [583]
+15:33:58.164-----------> ImportGLJournal.doIt: Invalid Account=2 [583]
+15:33:58.292-----------> ImportGLJournal.doIt: Zero Acct Balance=2 [583]
+15:33:58.295-----------> ImportGLJournal.doIt: Balance Source=null, Acct=null [583]
+15:34:36.162===========> ImportGLJournal.process: Errors=2 [583]
+java.lang.Exception: @Errors@=2
+	at org.compiere.process.ImportGLJournal.doIt(ImportGLJournal.java:625)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+15:41:10.925-----------> ImportGLJournal.doIt: Invalid Period=1 [892]
+15:41:10.988-----------> ImportGLJournal.doIt: Invalid Account=3 [892]
+15:41:11.583-----------> ImportGLJournal.doIt: Zero Acct Balance=3 [892]
+15:41:11.586-----------> ImportGLJournal.doIt: Balance Source=null, Acct=null [892]
+15:41:20.874===========> ImportGLJournal.process: Errors=3 [892]
+java.lang.Exception: @Errors@=3
+	at org.compiere.process.ImportGLJournal.doIt(ImportGLJournal.java:625)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+15:52:39.181-----------> ImportGLJournal.doIt: Balance Source=358500, Acct=358500.00 [457]
+15:53:53.174===========> ImportGLJournal.doIt:  [457]
+org.adempiere.exceptions.DBException: org.postgresql.util.PSQLException: ERROR: syntax error at or near "SubOrgKey"
+  Position: 48
+	at org.compiere.util.DB.executeUpdateEx(DB.java:1119)
+	at org.compiere.util.DB.executeUpdateEx(DB.java:1176)
+	at org.compiere.util.DB.executeUpdateEx(DB.java:1164)
+	at org.compiere.process.ImportGLJournal.doIt(ImportGLJournal.java:828)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: org.postgresql.util.PSQLException: ERROR: syntax error at or near "SubOrgKey"
+  Position: 48; State=42601; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor165.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdateEx(DB.java:1115)
+	at org.compiere.util.DB.executeUpdateEx(DB.java:1176)
+	at org.compiere.util.DB.executeUpdateEx(DB.java:1164)
+	at org.compiere.process.ImportGLJournal.doIt(ImportGLJournal.java:828)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+

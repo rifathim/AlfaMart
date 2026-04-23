@@ -1,0 +1,45 @@
+*** 2026-04-12 12:35:46.391 idempiere Log (CLogFile) ***
+12:35:46.391 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+12:35:46.392 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+12:35:46.394-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+12:35:48.332-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+12:35:48.350-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+12:35:48.350-----------> EMail.isValid: From is invalid=null [35]
+12:35:48.351-----------> EMail.isValid: From is invalid=null [35]
+12:35:48.353-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+12:35:49.062           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+12:35:49.795-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+12:35:50.084-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+12:35:50.247-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+12:35:51.216-----------> Sysnova_Validator.initialize:  [35]
+12:37:51.311-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [476]
+13:47:35.086-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [465]
+13:47:36.132-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [895]
+13:47:38.161-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [393]
+16:03:44.714-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1237]
+16:15:35.394-----------> DefaultFormFactory.newFormInstance: Web UI form not implemented for the swing form org.sysnova.webui.apps.form.WAdvPayBillSubmit [1016]
+16:15:35.395===========> UiEngineImpl.handleError:  [1016]
+org.adempiere.webui.exception.ApplicationException: Failed to open org.sysnova.webui.apps.form.WAdvPayBillSubmit
+	at org.adempiere.webui.panel.ADForm.openForm(ADForm.java:235)
+	at org.adempiere.webui.desktop.TabbedDesktop.openForm(TabbedDesktop.java:97)
+	at org.adempiere.webui.desktop.DefaultDesktop.openForm(DefaultDesktop.java:1088)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:99)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.component.FavoriteSimpleTreeModel.onEvent(FavoriteSimpleTreeModel.java:290)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+

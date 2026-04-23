@@ -1,0 +1,16 @@
+*** 2025-12-14 15:39:00.93 idempiere Log (CLogFile) ***
+15:39:00.929 Setup.<init>: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [1]
+15:39:01.023 ConfigurationData.load: /u01/Idempiere/AlfaMart/idempiere/idempiereEnv.properties [1]
+15:39:01.078 AnnotationBasedModelFactory.lambda$0: AnnotationBasedModelFactory loaded 751 classes in 1.508s [33]
+15:39:04.314 Config.test: OK: JavaHome=/u01/eclipse-24/eclipse/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.10.v20240120-1143/jre [125]
+15:39:04.316 Config.test: OK: Version=17.0.10 [125]
+15:39:04.319 ConfigurationData.testAdempiere: OK: AdempiereHome = /u01/Idempiere/AlfaMart/idempiere [125]
+15:39:04.343 KeyStoreMgt.<init>: /u01/Idempiere/AlfaMart/idempiere/jettyhome/etc/keystore [125]
+15:39:04.355 ConfigurationData.testAdempiere: OK: KeyStore = /u01/Idempiere/AlfaMart/idempiere/jettyhome/etc/keystore [125]
+15:39:04.358 Config.test: OK: AppsServer = /0.0.0.0 [125]
+15:39:04.920-----------> ConfigurationData.testPort: In Use=http://0.0.0.0:8081/ [125]
+15:39:04.921-----------> ConfigurationData.test: Not correct: Web Port = 8081 [125]
+15:39:04.923===========> ConfigurationPanel$1.finished: Error Web Port 
+(Not correct: Web Port = 8081) [122]
+
+*** 2025-12-14 15:39:09.634 idempiere Log (CLogFile) ***

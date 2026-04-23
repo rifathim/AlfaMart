@@ -1,0 +1,31 @@
+*** 2026-02-02 15:46:29.508 idempiere Log (CLogFile) ***
+15:46:29.508 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+15:46:29.509 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+15:46:29.511-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+15:46:31.569-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+15:46:31.589-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+15:46:31.589-----------> EMail.isValid: From is invalid=null [35]
+15:46:31.590-----------> EMail.isValid: From is invalid=null [35]
+15:46:31.592-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+15:46:32.249           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+15:46:33.037-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+15:46:33.317-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfatest/172.16.253.22:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+15:46:33.480-----------> Node: [172.16.9.212]:5701 [adempiere.alfatest/172.16.253.22:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+15:46:34.329-----------> Sysnova_Validator.initialize:  [35]
+15:48:34.447-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [534]
+16:09:41.650===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [453]
+16:09:50.168===========> MLookup.logLookup: M_Requisition.M_Requisition_ID: Loader - ERROR: column mi.m_requisitionline_id does not exist
+  Hint: Perhaps you meant to reference the column "mr.m_requisitionline_id".
+  Position: 882, Column=M_Requisition_ID, Table=M_Requisition [572]
+16:09:50.214===========> MLookup.logLookup: M_Requisition.M_Requisition_ID: Loader - ERROR: column mi.m_requisitionline_id does not exist
+  Hint: Perhaps you meant to reference the column "mr.m_requisitionline_id".
+  Position: 882, Column=M_Requisition_ID, Table=M_Requisition [573]
+16:10:12.994===========> MRole.addAccessSQL: TableName not correctly parsed - TableNameIn=M_Product_Category - AccessSqlParser[m_product_category|0] - #1 m_product_category
+ = SELECT m_product_category_id,Name  FROM  m_product_category  WHERE  ad_client_id=1000001 ORDER BY Name [610]
+16:11:04.631-----------> Msg.getMsg: NOT found: <br><br><br><b><b><font size=1>Confirm Return Qty.</font></b><br><table border='1'><tr BGCOLOR='#C0C0C0'><td colspan=5 ><font size=1>Product</font></td><td><font size=1>Available Qty</font></td><td><font size=1>Internal Use Qty</font></td></tr><tr><td BGCOLOR='#87AFC7' colspan=5><font size=-2>100046 - ISPAHANI BEST LEAF TEA 500GR</font></td><td BGCOLOR='#4E9258'><font size=-2></font>396.0</td><td BGCOLOR='#66FFCC'><font size=-2>5</font></td></tr></table><table> </br> [610]
+16:11:05.401===========> MInventoryExt.set_Value: Column not found - M_Inventory.C_BPartner_ID [453]
+16:11:05.409===========> MInventoryExt.saveError: ColumnNotFound - M_Inventory.C_BPartner_ID [453]
+16:11:05.409===========> MInventoryExt.set_Value: Column not found - M_Inventory.ReferenceNo [453]
+16:11:05.422===========> MInventoryExt.saveError: ColumnNotFound - M_Inventory.ReferenceNo [453]
+16:11:05.723===========> MInventoryLineExt.set_Value: Column not found - M_InventoryLine.C_Activity_ID [453]
+16:11:05.730===========> MInventoryLineExt.saveError: ColumnNotFound - M_InventoryLine.C_Activity_ID [453]

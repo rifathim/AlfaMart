@@ -1,0 +1,17 @@
+*** 2025-10-12 10:41:03.072 idempiere Log (CLogFile) ***
+10:41:03.070 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [25]
+10:41:03.073 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [25]
+10:41:03.085-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [25]
+10:41:10.600-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [25]
+10:41:10.622-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [25]
+10:41:10.623-----------> EMail.isValid: From is invalid=null [25]
+10:41:10.623-----------> EMail.isValid: From is invalid=null [25]
+10:41:10.630-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [25]
+10:41:12.483           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [25]
+10:41:14.228-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [25]
+10:41:14.859-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [25]
+10:41:15.197-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [25]
+10:41:15.258-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Could not resolve module: org.idempiere.test [312]
+  Unresolved requirement: Import-Package: org.assertj.core.api; version="3.22.0"
+ [23]
+10:41:17.932-----------> Sysnova_Validator.initialize:  [25]

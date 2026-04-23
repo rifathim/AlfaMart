@@ -1,0 +1,238 @@
+*** 2026-04-09 10:29:45.823 idempiere Log (CLogFile) ***
+10:29:45.823-----------> Msg.getMsg: NOT found: ProcessError [551]
+10:29:45.823===========> ProcessUtil.startJavaProcess: org.adempiere.report.jasper.ReportStarter [551]
+org.adempiere.exceptions.AdempiereException: Can not load report from path: /u01/adempiereReports/Account_Ledger_New.jasper
+	at org.adempiere.report.jasper.ReportStarter.startProcess0(ReportStarter.java:271)
+	at org.adempiere.report.jasper.ReportStarter.startProcess(ReportStarter.java:206)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:245)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+
+11:27:49.754-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@108fe411 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [659]
+11:27:50.032-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@25c643e7 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [846]
+11:27:59.761-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@66576746 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [659]
+11:28:00.039-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@3eeb0d48 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [846]
+11:28:09.771-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@5d216979 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [659]
+11:28:10.050-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@61f23eb (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [846]
+11:28:19.783-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@47278d90 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [659]
+11:28:20.060-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@19a39856 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [846]
+11:28:20.793-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@46b200dd (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [518]
+11:28:39.748===========> DB.getSQLValueTS: SELECT CURRENT_TIMESTAMP FROM DUAL [659]
+java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.compiere.util.DB.getSQLValueTSEx(DB.java:1633)
+	at org.compiere.util.DB.getSQLValueTS(DB.java:1702)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:139)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+11:28:40.021===========> DB.getSQLValueTS: SELECT CURRENT_TIMESTAMP FROM DUAL [846]
+java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.compiere.util.DB.getSQLValueTSEx(DB.java:1633)
+	at org.compiere.util.DB.getSQLValueTS(DB.java:1702)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:139)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+11:29:10.783===========> DB.getSQLValueTS: SELECT CURRENT_TIMESTAMP FROM DUAL [518]
+java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.compiere.util.DB.getSQLValueTSEx(DB.java:1633)
+	at org.compiere.util.DB.getSQLValueTS(DB.java:1702)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:139)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+11:31:04.063-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [3500]
+11:31:04.568-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [460]
+11:31:05.073-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [3500]
+11:31:57.680===========> PreparedStatementProxy.init: SELECT AD_Client_ID,Updated,CreatedBy,Remote_Addr,Remote_Host,Created,UpdatedBy,IsActive,AD_Org_ID,WebSession,AD_Session_ID,Processed,Description,AD_Role_ID,LoginDate,AD_Session_UU,ServerName FROM AD_Session WHERE AD_Session_ID=? [3329]
+java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.model.PO.loadPO(PO.java:1568)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:166)
+	at org.compiere.model.X_AD_Session.<init>(X_AD_Session.java:40)
+	at org.compiere.model.MSession.<init>(MSession.java:163)
+	at org.adempiere.webui.session.SessionContextListener.cleanup(SessionContextListener.java:273)
+
+11:32:57.681===========> MSession.loadPO: AD_Session_ID=1006906, SQL=SELECT AD_Client_ID,Updated,CreatedBy,Remote_Addr,Remote_Host,Created,UpdatedBy,IsActive,AD_Org_ID,WebSession,AD_Session_ID,Processed,Description,AD_Role_ID,LoginDate,AD_Session_UU,ServerName FROM AD_Session WHERE AD_Session_ID=? [3329]
+org.adempiere.exceptions.DBException: java.lang.IllegalStateException: DB.createConnection - No Database Connection
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:105)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.model.PO.loadPO(PO.java:1568)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:166)
+	at org.compiere.model.X_AD_Session.<init>(X_AD_Session.java:40)
+	at org.compiere.model.MSession.<init>(MSession.java:163)
+	at org.adempiere.webui.session.SessionContextListener.cleanup(SessionContextListener.java:273)
+caused by: java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.model.PO.loadPO(PO.java:1568)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:166)
+	at org.compiere.model.X_AD_Session.<init>(X_AD_Session.java:40)
+	at org.compiere.model.MSession.<init>(MSession.java:163)
+	at org.adempiere.webui.session.SessionContextListener.cleanup(SessionContextListener.java:273)
+
+11:33:57.685-----------> MSession.checkCrossTenant: Table=AD_Session Record_ID=0 Env.AD_Client_ID=1000001 PO.AD_Client_ID=0 writing=true Session=1006906 [3329]
+11:34:03.560-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [3507]
+11:33:57.686===========> Configuration.invokeDesktopCleanups: Failed to invoke class org.adempiere.webui.session.SessionContextListener [3329]
+org.adempiere.exceptions.CrossTenantException: Cross tenant PO writing request detected from session 1006906 for table AD_Session Record_ID=0
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6067)
+	at org.compiere.model.PO.save(PO.java:2382)
+	at org.compiere.model.PO.saveEx(PO.java:2637)
+	at org.adempiere.webui.session.SessionContextListener.cleanup(SessionContextListener.java:275)
+	at org.zkoss.zk.ui.util.Configuration.invokeDesktopCleanups(Configuration.java:907)
+	at org.zkoss.zk.ui.impl.SimpleDesktopCache.desktopDestroyed(SimpleDesktopCache.java:145)
+	at org.zkoss.zk.ui.impl.SimpleDesktopCache.stop(SimpleDesktopCache.java:232)
+	at org.zkoss.zk.ui.impl.SessionDesktopCacheProvider.sessionDestroyed(SessionDesktopCacheProvider.java:60)
+	at org.zkoss.zk.ui.impl.AbstractWebApp.sessionDestroyed(AbstractWebApp.java:373)
+	at org.zkoss.zk.ui.http.WebManager.sessionDestroyed(WebManager.java:527)
+	at org.zkoss.zk.ui.http.HttpSessionListener23.sessionDestroyed(HttpSessionListener23.java:55)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.lambda$onSessionDestroyed$1(SessionHandler.java:708)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1518)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1511)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.onSessionDestroyed(SessionHandler.java:711)
+	at org.eclipse.jetty.session.ManagedSession.invalidate(ManagedSession.java:641)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$ServletSessionApi.invalidate(SessionHandler.java:835)
+	at org.zkoss.zk.ui.http.SimpleSession.invalidateNow(SimpleSession.java:315)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.doDeactivate(UiEngineImpl.java:2122)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1389)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+
+11:35:00.688===========> PreparedStatementProxy.init: SELECT * FROM R_Request WHERE AD_Client_ID=? AND SalesRep_ID=0 AND Processed='N' [725]
+java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.server.RequestProcessor.findSalesRep(RequestProcessor.java:574)
+	at org.compiere.server.RequestProcessor.doWork(RequestProcessor.java:74)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+11:35:00.817===========> PreparedStatementProxy.init: SELECT * FROM R_Request WHERE AD_Client_ID=? AND SalesRep_ID=0 AND Processed='N' [699]
+java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.server.RequestProcessor.findSalesRep(RequestProcessor.java:574)
+	at org.compiere.server.RequestProcessor.doWork(RequestProcessor.java:74)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+11:35:57.689===========> PreparedStatementProxy.init: UPDATE AD_Session SET Processed='Y' WHERE WebSession=? AND ServerName=? AND Processed='N' [3329]
+java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.executeUpdate(DB.java:1040)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.adempiere.webui.LoggedSessionListener.removeADSession(LoggedSessionListener.java:143)
+	at org.adempiere.webui.LoggedSessionListener.sessionDestroyed(LoggedSessionListener.java:66)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.lambda$onSessionDestroyed$1(SessionHandler.java:708)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1518)
+
+11:36:57.690-----------> ManagedSession.invalidate: Error during Session destroy listener [3329]
+org.adempiere.exceptions.DBException: java.lang.IllegalStateException: DB.createConnection - No Database Connection
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:105)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.executeUpdate(DB.java:1040)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.adempiere.webui.LoggedSessionListener.removeADSession(LoggedSessionListener.java:143)
+	at org.adempiere.webui.LoggedSessionListener.sessionDestroyed(LoggedSessionListener.java:66)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.lambda$onSessionDestroyed$1(SessionHandler.java:708)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1518)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1511)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.onSessionDestroyed(SessionHandler.java:711)
+	at org.eclipse.jetty.session.ManagedSession.invalidate(ManagedSession.java:641)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$ServletSessionApi.invalidate(SessionHandler.java:835)
+	at org.zkoss.zk.ui.http.SimpleSession.invalidateNow(SimpleSession.java:315)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.doDeactivate(UiEngineImpl.java:2122)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1389)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+caused by: java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.executeUpdate(DB.java:1040)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.adempiere.webui.LoggedSessionListener.removeADSession(LoggedSessionListener.java:143)
+	at org.adempiere.webui.LoggedSessionListener.sessionDestroyed(LoggedSessionListener.java:66)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.lambda$onSessionDestroyed$1(SessionHandler.java:708)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1518)
+
+13:59:37.754-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [3791]
+13:59:38.756-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [3640]
+13:59:39.757-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [3787]

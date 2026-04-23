@@ -1,0 +1,23 @@
+*** 2026-01-11 12:32:32.266 idempiere Log (CLogFile) ***
+12:32:32.266 Setup.<init>: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [1]
+12:32:32.305 ConfigurationData.load: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiereEnv.properties [1]
+12:32:32.362 AnnotationBasedModelFactory.lambda$0: AnnotationBasedModelFactory loaded 751 classes in 0.444s [40]
+12:32:47.429 Config.test: OK: JavaHome=/usr/lib/jvm/java-17-openjdk-amd64 [241]
+12:32:47.430 Config.test: OK: Version=17.0.17 [241]
+12:32:47.430 ConfigurationData.testAdempiere: OK: AdempiereHome = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere [241]
+12:32:47.432 KeyStoreMgt.<init>: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [241]
+12:32:47.436 ConfigurationData.testAdempiere: OK: KeyStore = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [241]
+12:32:47.436 Config.test: OK: AppsServer = /0.0.0.0 [241]
+12:32:47.445 Config.test: OK: Web Port = 8081 [241]
+12:32:47.493 Config.test: OK: SSL Port = 8444 [241]
+12:32:47.493 ConfigPostgreSQL.test: OK: Database Server = /172.16.253.22 [241]
+12:32:47.505 ConfigPostgreSQL.test: OK: Database Port = 5562 [241]
+12:34:47.994===========> ConfigPostgreSQL.testJDBC: org.postgresql.util.PSQLException: FATAL: client_login_timeout (server down) [241]
+12:34:47.995-----------> ConfigPostgreSQL.test: Error connecting: jdbc:postgresql://172.16.253.22:5562/template1 - postgres/******** [241]
+12:34:47.995 ConfigPostgreSQL.test: OK: System Connection = jdbc:postgresql://172.16.253.22:5562/template1 [241]
+12:34:48.003===========> ConfigPostgreSQL.testJDBC: org.postgresql.util.PSQLException: FATAL: no such database: alfamarterp [241]
+12:34:48.004-----------> ConfigurationData.test: Database imported? Cannot connect to User: adempiere/******** [241]
+12:34:48.004===========> ConfigurationPanel$1.finished: Error JDBC Connection 
+(Database imported? Cannot connect to User: adempiere/********) [238]
+
+*** 2026-01-11 12:44:14.987 idempiere Log (CLogFile) ***

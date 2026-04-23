@@ -1,0 +1,2 @@
+*** 2025-10-15 02:21:27.667 idempiere Log (CLogFile) ***
+02:21:27.656===========> Doc_MatchPO.post: Resubmit - Cannot lock M_MatchPO_ID=1000005, Force=false,RePost=false [357]

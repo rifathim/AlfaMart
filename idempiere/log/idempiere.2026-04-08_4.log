@@ -1,0 +1,23 @@
+*** 2026-04-08 15:55:25.617 idempiere Log (CLogFile) ***
+15:55:25.616 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+15:55:25.617 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+15:55:25.619-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+15:55:27.447-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+15:55:27.630-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+15:55:27.630-----------> EMail.isValid: From is invalid=null [35]
+15:55:27.630-----------> EMail.isValid: From is invalid=null [35]
+15:55:27.633-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+15:55:28.210           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+15:55:28.941-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+15:55:29.230-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+15:55:29.398-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+15:55:30.365-----------> Sysnova_Validator.initialize:  [35]
+15:56:57.966-----------> ImportGLJournal.doIt: Balance Source=358500, Acct=358500.00 [397]
+15:57:18.264-----------> ImportGLJournal.doIt: Zero Acct Balance=1 [397]
+15:57:18.716-----------> ImportGLJournal.doIt: Zero Acct Balance=1 [397]
+15:57:30.499-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [473]
+17:26:19.852-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [461]
+17:26:20.859-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [410]
+17:26:22.884-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [410]
+
+*** 2026-04-09 10:29:45.823 idempiere Log (CLogFile) ***

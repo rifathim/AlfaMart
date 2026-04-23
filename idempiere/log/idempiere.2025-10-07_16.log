@@ -1,0 +1,432 @@
+*** 2025-10-07 16:36:05.84 idempiere Log (CLogFile) ***
+16:36:05.840 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+16:36:05.842 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+16:36:05.848-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+16:36:10.804-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:36:10.814-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:36:10.814-----------> EMail.isValid: From is invalid=null [26]
+16:36:10.814-----------> EMail.isValid: From is invalid=null [26]
+16:36:10.822-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+16:36:12.655           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+16:36:14.119-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+16:36:14.763-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+16:36:15.150-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+16:36:17.706-----------> Sysnova_Validator.initialize:  [26]
+16:37:39.383-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [194]
+16:37:39.385-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [194]
+16:37:39.386-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [194]
+16:37:39.388-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [194]
+16:37:39.390-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [194]
+16:37:39.391-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [194]
+16:37:39.393-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [194]
+16:37:39.397-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [194]
+16:37:39.401-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [194]
+16:37:39.403-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [194]
+16:37:39.715-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [194]
+16:38:17.977-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [254]
+16:38:59.210-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000000-Local Purchase Requisition,DocNoSequence_ID=0] [191]
+16:38:59.245===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.C_Activity_ID [191]
+16:38:59.248===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.C_Activity_ID [191]
+16:38:59.249===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.DateRequired [191]
+16:38:59.252===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.DateRequired [191]
+16:38:59.253===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.A_QTY_Original [191]
+16:38:59.258===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.A_QTY_Original [191]
+17:04:10.139===========> WApprovalWorkflow.getUserActivities: Select AD_WF_Activity_ID,docType_ID,documentno,C_BPartner_ID,preparedby_ID,amount,activityCreatedDate  ,(Select name from C_DocType where C_DocType_ID=docType_ID) as docTypeName ,(Select name from C_BPartner bp where bp.C_BPartner_ID=main.C_BPartner_ID) as bpname ,(Select case when pu.C_BPartner_ID > 0 then (Select name from C_BPartner bp where bp.C_BPartner_ID=pu.C_BPartner_ID) else pu.name end from ad_user pu where pu.AD_User_ID=main.preparedby_ID ) as preparedBy_name ,ad_org_ID  From ( SELECT 	AD_WF_Activity_ID,a.updated as activityCreatedDate ,(case 	when tb.tablename = 'C_Order' then ordr.C_DocType_ID when tb.tablename = 'M_Requisition' then rq.C_DocType_ID    when tb.tablename = 'C_Payment' then pay.C_DocType_ID     when tb.tablename = 'C_RfQ' then rf.C_DocType_ID    when tb.tablename = 'C_Invoice' then inv.C_DocType_ID     end) as docType_ID ,(case 	when tb.tablename = 'C_Order' then ordr.documentno when tb.tablename = 'M_Requisition' then rq.documentno  when tb.tablename = 'C_Payment' then pay.documentno  when tb.tablename = 'C_RfQ' then rf.documentno  when tb.tablename = 'C_Invoice' then inv.documentno  end) as documentno ,(case 	when tb.tablename = 'C_Order' then ordr.C_BPartner_ID   when tb.tablename = 'M_Requisition' then (Select C_BPartner_ID from ad_user usr where usr.ad_user_ID=rq.AD_User_ID) when tb.tablename = 'C_Payment' then pay.C_BPartner_ID  when tb.tablename = 'C_RfQ' then rf.C_BPartner_ID  when tb.tablename = 'C_Invoice' then inv.C_BPartner_ID  end) as C_BPartner_ID ,(case 	when tb.tablename = 'C_Order' then ordr.grandtotal when tb.tablename = 'M_Requisition' then rq.totallines when tb.tablename = 'C_Payment' then pay.payamt  when tb.tablename = 'C_Invoice' then inv.grandtotal  end) as amount ,(case 	when tb.tablename = 'C_Order' then ordr.createdby  when tb.tablename = 'M_Requisition' then rq.createdby when tb.tablename = 'C_Payment' then pay.createdby  when tb.tablename = 'C_RfQ' then rf.createdby  when tb.tablename = 'C_Invoice' then inv.createdby  end) as preparedby_ID  ,(case 	when tb.tablename = 'C_Order' then ordr.ad_org_ID  when tb.tablename = 'M_Requisition' then rq.ad_org_ID when tb.tablename = 'C_Invoice' then inv.ad_org_ID  when tb.tablename = 'C_RfQ' then rf.ad_org_ID   end) as ad_org_ID FROM 	AD_WF_Activity a  Join ad_table tb on (tb.AD_Table_ID = a.AD_Table_ID) Left Join C_Order ordr on (tb.tablename = 'C_Order' and ordr.C_Order_ID = a.record_ID) Left Join M_Requisition rq on (tb.tablename = 'M_Requisition' and rq.M_Requisition_ID = a.record_ID) Left Join C_Payment pay on (tb.tablename = 'C_Payment' and pay.C_Payment_ID = a.record_ID) Left Join C_RFQ rf on (tb.tablename = 'C_RfQ' and rf.C_RFQ_ID = a.record_ID) Left Join C_Invoice inv on (tb.tablename = 'C_Invoice' and inv.C_Invoice_ID = a.record_ID) WHERE 	a.Processed='N' AND a.WFState='OS' AND a.AD_Client_ID=1000000 AND (a.AD_User_ID=?)  AND (case when tb.tablename = 'C_Order' then ordr.C_Order_ID  when tb.tablename = 'M_Requisition' then rq.M_Requisition_ID when tb.tablename = 'C_Payment' then pay.C_Payment_ID  	when tb.tablename = 'C_RfQ' then rf.C_RfQ_ID when tb.tablename = 'C_Invoice' then inv.C_Invoice_ID   end) is not null AND a.AD_Client_ID IN(0,1000000) AND (a.AD_Org_ID IN (0,1000003,1000004,1000005,1000000,1000001,1000002)) AND  (a.AD_WF_Activity_ID IS NULL OR a.AD_WF_Activity_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=644 AND AD_User_ID<>1000005 AND IsActive='Y'))  ORDER BY a.Created ) main where 1=1  order by  activityCreatedDate  [194]
+org.postgresql.util.PSQLException: ERROR: column rf.c_doctype_id does not exist
+  Hint: Perhaps you meant to reference the column "rq.c_doctype_id".
+  Position: 766; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.getUserActivities(WApprovalWorkflow.java:1189)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.addReceiveLines(WApprovalWorkflow.java:1309)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.<init>(WApprovalWorkflow.java:307)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+
+17:04:20.595===========> WApprovalWorkflow.getUserActivities: Select AD_WF_Activity_ID,docType_ID,documentno,C_BPartner_ID,preparedby_ID,amount,activityCreatedDate  ,(Select name from C_DocType where C_DocType_ID=docType_ID) as docTypeName ,(Select name from C_BPartner bp where bp.C_BPartner_ID=main.C_BPartner_ID) as bpname ,(Select case when pu.C_BPartner_ID > 0 then (Select name from C_BPartner bp where bp.C_BPartner_ID=pu.C_BPartner_ID) else pu.name end from ad_user pu where pu.AD_User_ID=main.preparedby_ID ) as preparedBy_name ,ad_org_ID  From ( SELECT 	AD_WF_Activity_ID,a.updated as activityCreatedDate ,(case 	when tb.tablename = 'C_Order' then ordr.C_DocType_ID when tb.tablename = 'M_Requisition' then rq.C_DocType_ID    when tb.tablename = 'C_Payment' then pay.C_DocType_ID     when tb.tablename = 'C_RfQ' then rf.C_DocType_ID    when tb.tablename = 'C_Invoice' then inv.C_DocType_ID     end) as docType_ID ,(case 	when tb.tablename = 'C_Order' then ordr.documentno when tb.tablename = 'M_Requisition' then rq.documentno  when tb.tablename = 'C_Payment' then pay.documentno  when tb.tablename = 'C_RfQ' then rf.documentno  when tb.tablename = 'C_Invoice' then inv.documentno  end) as documentno ,(case 	when tb.tablename = 'C_Order' then ordr.C_BPartner_ID   when tb.tablename = 'M_Requisition' then (Select C_BPartner_ID from ad_user usr where usr.ad_user_ID=rq.AD_User_ID) when tb.tablename = 'C_Payment' then pay.C_BPartner_ID  when tb.tablename = 'C_RfQ' then rf.C_BPartner_ID  when tb.tablename = 'C_Invoice' then inv.C_BPartner_ID  end) as C_BPartner_ID ,(case 	when tb.tablename = 'C_Order' then ordr.grandtotal when tb.tablename = 'M_Requisition' then rq.totallines when tb.tablename = 'C_Payment' then pay.payamt  when tb.tablename = 'C_Invoice' then inv.grandtotal  end) as amount ,(case 	when tb.tablename = 'C_Order' then ordr.createdby  when tb.tablename = 'M_Requisition' then rq.createdby when tb.tablename = 'C_Payment' then pay.createdby  when tb.tablename = 'C_RfQ' then rf.createdby  when tb.tablename = 'C_Invoice' then inv.createdby  end) as preparedby_ID  ,(case 	when tb.tablename = 'C_Order' then ordr.ad_org_ID  when tb.tablename = 'M_Requisition' then rq.ad_org_ID when tb.tablename = 'C_Invoice' then inv.ad_org_ID  when tb.tablename = 'C_RfQ' then rf.ad_org_ID   end) as ad_org_ID FROM 	AD_WF_Activity a  Join ad_table tb on (tb.AD_Table_ID = a.AD_Table_ID) Left Join C_Order ordr on (tb.tablename = 'C_Order' and ordr.C_Order_ID = a.record_ID) Left Join M_Requisition rq on (tb.tablename = 'M_Requisition' and rq.M_Requisition_ID = a.record_ID) Left Join C_Payment pay on (tb.tablename = 'C_Payment' and pay.C_Payment_ID = a.record_ID) Left Join C_RFQ rf on (tb.tablename = 'C_RfQ' and rf.C_RFQ_ID = a.record_ID) Left Join C_Invoice inv on (tb.tablename = 'C_Invoice' and inv.C_Invoice_ID = a.record_ID) WHERE 	a.Processed='N' AND a.WFState='OS' AND a.AD_Client_ID=1000000 AND (a.AD_User_ID=?)  AND (case when tb.tablename = 'C_Order' then ordr.C_Order_ID  when tb.tablename = 'M_Requisition' then rq.M_Requisition_ID when tb.tablename = 'C_Payment' then pay.C_Payment_ID  	when tb.tablename = 'C_RfQ' then rf.C_RfQ_ID when tb.tablename = 'C_Invoice' then inv.C_Invoice_ID   end) is not null AND a.AD_Client_ID IN(0,1000000) AND (a.AD_Org_ID IN (0,1000003,1000004,1000005,1000000,1000001,1000002)) AND  (a.AD_WF_Activity_ID IS NULL OR a.AD_WF_Activity_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=644 AND AD_User_ID<>1000005 AND IsActive='Y'))  ORDER BY a.Created ) main where 1=1  and  AD_Org_ID = 1000000 order by  activityCreatedDate  [198]
+org.postgresql.util.PSQLException: ERROR: column rf.c_doctype_id does not exist
+  Hint: Perhaps you meant to reference the column "rq.c_doctype_id".
+  Position: 766; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.getUserActivities(WApprovalWorkflow.java:1189)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.addReceiveLines(WApprovalWorkflow.java:1309)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.valueChange(WApprovalWorkflow.java:2512)
+	at org.adempiere.webui.editor.WEditor.fireValueChange(WEditor.java:489)
+	at org.adempiere.webui.editor.WTableDirEditor.onEvent(WTableDirEditor.java:617)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+
+17:04:20.606===========> WApprovalWorkflow.getUserActivities: Select AD_WF_Activity_ID,docType_ID,documentno,C_BPartner_ID,preparedby_ID,amount,activityCreatedDate  ,(Select name from C_DocType where C_DocType_ID=docType_ID) as docTypeName ,(Select name from C_BPartner bp where bp.C_BPartner_ID=main.C_BPartner_ID) as bpname ,(Select case when pu.C_BPartner_ID > 0 then (Select name from C_BPartner bp where bp.C_BPartner_ID=pu.C_BPartner_ID) else pu.name end from ad_user pu where pu.AD_User_ID=main.preparedby_ID ) as preparedBy_name ,ad_org_ID  From ( SELECT 	AD_WF_Activity_ID,a.updated as activityCreatedDate ,(case 	when tb.tablename = 'C_Order' then ordr.C_DocType_ID when tb.tablename = 'M_Requisition' then rq.C_DocType_ID    when tb.tablename = 'C_Payment' then pay.C_DocType_ID     when tb.tablename = 'C_RfQ' then rf.C_DocType_ID    when tb.tablename = 'C_Invoice' then inv.C_DocType_ID     end) as docType_ID ,(case 	when tb.tablename = 'C_Order' then ordr.documentno when tb.tablename = 'M_Requisition' then rq.documentno  when tb.tablename = 'C_Payment' then pay.documentno  when tb.tablename = 'C_RfQ' then rf.documentno  when tb.tablename = 'C_Invoice' then inv.documentno  end) as documentno ,(case 	when tb.tablename = 'C_Order' then ordr.C_BPartner_ID   when tb.tablename = 'M_Requisition' then (Select C_BPartner_ID from ad_user usr where usr.ad_user_ID=rq.AD_User_ID) when tb.tablename = 'C_Payment' then pay.C_BPartner_ID  when tb.tablename = 'C_RfQ' then rf.C_BPartner_ID  when tb.tablename = 'C_Invoice' then inv.C_BPartner_ID  end) as C_BPartner_ID ,(case 	when tb.tablename = 'C_Order' then ordr.grandtotal when tb.tablename = 'M_Requisition' then rq.totallines when tb.tablename = 'C_Payment' then pay.payamt  when tb.tablename = 'C_Invoice' then inv.grandtotal  end) as amount ,(case 	when tb.tablename = 'C_Order' then ordr.createdby  when tb.tablename = 'M_Requisition' then rq.createdby when tb.tablename = 'C_Payment' then pay.createdby  when tb.tablename = 'C_RfQ' then rf.createdby  when tb.tablename = 'C_Invoice' then inv.createdby  end) as preparedby_ID  ,(case 	when tb.tablename = 'C_Order' then ordr.ad_org_ID  when tb.tablename = 'M_Requisition' then rq.ad_org_ID when tb.tablename = 'C_Invoice' then inv.ad_org_ID  when tb.tablename = 'C_RfQ' then rf.ad_org_ID   end) as ad_org_ID FROM 	AD_WF_Activity a  Join ad_table tb on (tb.AD_Table_ID = a.AD_Table_ID) Left Join C_Order ordr on (tb.tablename = 'C_Order' and ordr.C_Order_ID = a.record_ID) Left Join M_Requisition rq on (tb.tablename = 'M_Requisition' and rq.M_Requisition_ID = a.record_ID) Left Join C_Payment pay on (tb.tablename = 'C_Payment' and pay.C_Payment_ID = a.record_ID) Left Join C_RFQ rf on (tb.tablename = 'C_RfQ' and rf.C_RFQ_ID = a.record_ID) Left Join C_Invoice inv on (tb.tablename = 'C_Invoice' and inv.C_Invoice_ID = a.record_ID) WHERE 	a.Processed='N' AND a.WFState='OS' AND a.AD_Client_ID=1000000 AND (a.AD_User_ID=?)  AND (case when tb.tablename = 'C_Order' then ordr.C_Order_ID  when tb.tablename = 'M_Requisition' then rq.M_Requisition_ID when tb.tablename = 'C_Payment' then pay.C_Payment_ID  	when tb.tablename = 'C_RfQ' then rf.C_RfQ_ID when tb.tablename = 'C_Invoice' then inv.C_Invoice_ID   end) is not null AND a.AD_Client_ID IN(0,1000000) AND (a.AD_Org_ID IN (0,1000003,1000004,1000005,1000000,1000001,1000002)) AND  (a.AD_WF_Activity_ID IS NULL OR a.AD_WF_Activity_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=644 AND AD_User_ID<>1000005 AND IsActive='Y'))  ORDER BY a.Created ) main where 1=1  and  AD_Org_ID = 1000000 order by  activityCreatedDate  [198]
+org.postgresql.util.PSQLException: ERROR: column rf.c_doctype_id does not exist
+  Hint: Perhaps you meant to reference the column "rq.c_doctype_id".
+  Position: 766; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.getUserActivities(WApprovalWorkflow.java:1189)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.addReceiveLines(WApprovalWorkflow.java:1309)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.valueChange(WApprovalWorkflow.java:2524)
+	at org.adempiere.webui.editor.WEditor.fireValueChange(WEditor.java:489)
+	at org.adempiere.webui.editor.WTableDirEditor.onEvent(WTableDirEditor.java:617)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+
+17:04:23.351===========> WApprovalWorkflow.getUserActivities: Select AD_WF_Activity_ID,docType_ID,documentno,C_BPartner_ID,preparedby_ID,amount,activityCreatedDate  ,(Select name from C_DocType where C_DocType_ID=docType_ID) as docTypeName ,(Select name from C_BPartner bp where bp.C_BPartner_ID=main.C_BPartner_ID) as bpname ,(Select case when pu.C_BPartner_ID > 0 then (Select name from C_BPartner bp where bp.C_BPartner_ID=pu.C_BPartner_ID) else pu.name end from ad_user pu where pu.AD_User_ID=main.preparedby_ID ) as preparedBy_name ,ad_org_ID  From ( SELECT 	AD_WF_Activity_ID,a.updated as activityCreatedDate ,(case 	when tb.tablename = 'C_Order' then ordr.C_DocType_ID when tb.tablename = 'M_Requisition' then rq.C_DocType_ID    when tb.tablename = 'C_Payment' then pay.C_DocType_ID     when tb.tablename = 'C_RfQ' then rf.C_DocType_ID    when tb.tablename = 'C_Invoice' then inv.C_DocType_ID     end) as docType_ID ,(case 	when tb.tablename = 'C_Order' then ordr.documentno when tb.tablename = 'M_Requisition' then rq.documentno  when tb.tablename = 'C_Payment' then pay.documentno  when tb.tablename = 'C_RfQ' then rf.documentno  when tb.tablename = 'C_Invoice' then inv.documentno  end) as documentno ,(case 	when tb.tablename = 'C_Order' then ordr.C_BPartner_ID   when tb.tablename = 'M_Requisition' then (Select C_BPartner_ID from ad_user usr where usr.ad_user_ID=rq.AD_User_ID) when tb.tablename = 'C_Payment' then pay.C_BPartner_ID  when tb.tablename = 'C_RfQ' then rf.C_BPartner_ID  when tb.tablename = 'C_Invoice' then inv.C_BPartner_ID  end) as C_BPartner_ID ,(case 	when tb.tablename = 'C_Order' then ordr.grandtotal when tb.tablename = 'M_Requisition' then rq.totallines when tb.tablename = 'C_Payment' then pay.payamt  when tb.tablename = 'C_Invoice' then inv.grandtotal  end) as amount ,(case 	when tb.tablename = 'C_Order' then ordr.createdby  when tb.tablename = 'M_Requisition' then rq.createdby when tb.tablename = 'C_Payment' then pay.createdby  when tb.tablename = 'C_RfQ' then rf.createdby  when tb.tablename = 'C_Invoice' then inv.createdby  end) as preparedby_ID  ,(case 	when tb.tablename = 'C_Order' then ordr.ad_org_ID  when tb.tablename = 'M_Requisition' then rq.ad_org_ID when tb.tablename = 'C_Invoice' then inv.ad_org_ID  when tb.tablename = 'C_RfQ' then rf.ad_org_ID   end) as ad_org_ID FROM 	AD_WF_Activity a  Join ad_table tb on (tb.AD_Table_ID = a.AD_Table_ID) Left Join C_Order ordr on (tb.tablename = 'C_Order' and ordr.C_Order_ID = a.record_ID) Left Join M_Requisition rq on (tb.tablename = 'M_Requisition' and rq.M_Requisition_ID = a.record_ID) Left Join C_Payment pay on (tb.tablename = 'C_Payment' and pay.C_Payment_ID = a.record_ID) Left Join C_RFQ rf on (tb.tablename = 'C_RfQ' and rf.C_RFQ_ID = a.record_ID) Left Join C_Invoice inv on (tb.tablename = 'C_Invoice' and inv.C_Invoice_ID = a.record_ID) WHERE 	a.Processed='N' AND a.WFState='OS' AND a.AD_Client_ID=1000000 AND (a.AD_User_ID=?)  AND (case when tb.tablename = 'C_Order' then ordr.C_Order_ID  when tb.tablename = 'M_Requisition' then rq.M_Requisition_ID when tb.tablename = 'C_Payment' then pay.C_Payment_ID  	when tb.tablename = 'C_RfQ' then rf.C_RfQ_ID when tb.tablename = 'C_Invoice' then inv.C_Invoice_ID   end) is not null AND a.AD_Client_ID IN(0,1000000) AND (a.AD_Org_ID IN (0,1000003,1000004,1000005,1000000,1000001,1000002)) AND  (a.AD_WF_Activity_ID IS NULL OR a.AD_WF_Activity_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=644 AND AD_User_ID<>1000005 AND IsActive='Y'))  ORDER BY a.Created ) main where 1=1  and  activityCreatedDate > '2025-10-06 00:00:00.0' and  AD_Org_ID = 1000000 order by  activityCreatedDate  [326]
+org.postgresql.util.PSQLException: ERROR: column rf.c_doctype_id does not exist
+  Hint: Perhaps you meant to reference the column "rq.c_doctype_id".
+  Position: 766; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.getUserActivities(WApprovalWorkflow.java:1189)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.addReceiveLines(WApprovalWorkflow.java:1309)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.valueChange(WApprovalWorkflow.java:2524)
+	at org.adempiere.webui.editor.WEditor.fireValueChange(WEditor.java:489)
+	at org.adempiere.webui.editor.WDateEditor.onEvent(WDateEditor.java:152)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+
+17:04:23.362===========> WApprovalWorkflow.getUserActivities: Select AD_WF_Activity_ID,docType_ID,documentno,C_BPartner_ID,preparedby_ID,amount,activityCreatedDate  ,(Select name from C_DocType where C_DocType_ID=docType_ID) as docTypeName ,(Select name from C_BPartner bp where bp.C_BPartner_ID=main.C_BPartner_ID) as bpname ,(Select case when pu.C_BPartner_ID > 0 then (Select name from C_BPartner bp where bp.C_BPartner_ID=pu.C_BPartner_ID) else pu.name end from ad_user pu where pu.AD_User_ID=main.preparedby_ID ) as preparedBy_name ,ad_org_ID  From ( SELECT 	AD_WF_Activity_ID,a.updated as activityCreatedDate ,(case 	when tb.tablename = 'C_Order' then ordr.C_DocType_ID when tb.tablename = 'M_Requisition' then rq.C_DocType_ID    when tb.tablename = 'C_Payment' then pay.C_DocType_ID     when tb.tablename = 'C_RfQ' then rf.C_DocType_ID    when tb.tablename = 'C_Invoice' then inv.C_DocType_ID     end) as docType_ID ,(case 	when tb.tablename = 'C_Order' then ordr.documentno when tb.tablename = 'M_Requisition' then rq.documentno  when tb.tablename = 'C_Payment' then pay.documentno  when tb.tablename = 'C_RfQ' then rf.documentno  when tb.tablename = 'C_Invoice' then inv.documentno  end) as documentno ,(case 	when tb.tablename = 'C_Order' then ordr.C_BPartner_ID   when tb.tablename = 'M_Requisition' then (Select C_BPartner_ID from ad_user usr where usr.ad_user_ID=rq.AD_User_ID) when tb.tablename = 'C_Payment' then pay.C_BPartner_ID  when tb.tablename = 'C_RfQ' then rf.C_BPartner_ID  when tb.tablename = 'C_Invoice' then inv.C_BPartner_ID  end) as C_BPartner_ID ,(case 	when tb.tablename = 'C_Order' then ordr.grandtotal when tb.tablename = 'M_Requisition' then rq.totallines when tb.tablename = 'C_Payment' then pay.payamt  when tb.tablename = 'C_Invoice' then inv.grandtotal  end) as amount ,(case 	when tb.tablename = 'C_Order' then ordr.createdby  when tb.tablename = 'M_Requisition' then rq.createdby when tb.tablename = 'C_Payment' then pay.createdby  when tb.tablename = 'C_RfQ' then rf.createdby  when tb.tablename = 'C_Invoice' then inv.createdby  end) as preparedby_ID  ,(case 	when tb.tablename = 'C_Order' then ordr.ad_org_ID  when tb.tablename = 'M_Requisition' then rq.ad_org_ID when tb.tablename = 'C_Invoice' then inv.ad_org_ID  when tb.tablename = 'C_RfQ' then rf.ad_org_ID   end) as ad_org_ID FROM 	AD_WF_Activity a  Join ad_table tb on (tb.AD_Table_ID = a.AD_Table_ID) Left Join C_Order ordr on (tb.tablename = 'C_Order' and ordr.C_Order_ID = a.record_ID) Left Join M_Requisition rq on (tb.tablename = 'M_Requisition' and rq.M_Requisition_ID = a.record_ID) Left Join C_Payment pay on (tb.tablename = 'C_Payment' and pay.C_Payment_ID = a.record_ID) Left Join C_RFQ rf on (tb.tablename = 'C_RfQ' and rf.C_RFQ_ID = a.record_ID) Left Join C_Invoice inv on (tb.tablename = 'C_Invoice' and inv.C_Invoice_ID = a.record_ID) WHERE 	a.Processed='N' AND a.WFState='OS' AND a.AD_Client_ID=1000000 AND (a.AD_User_ID=?)  AND (case when tb.tablename = 'C_Order' then ordr.C_Order_ID  when tb.tablename = 'M_Requisition' then rq.M_Requisition_ID when tb.tablename = 'C_Payment' then pay.C_Payment_ID  	when tb.tablename = 'C_RfQ' then rf.C_RfQ_ID when tb.tablename = 'C_Invoice' then inv.C_Invoice_ID   end) is not null AND a.AD_Client_ID IN(0,1000000) AND (a.AD_Org_ID IN (0,1000003,1000004,1000005,1000000,1000001,1000002)) AND  (a.AD_WF_Activity_ID IS NULL OR a.AD_WF_Activity_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=644 AND AD_User_ID<>1000005 AND IsActive='Y'))  ORDER BY a.Created ) main where 1=1  and  activityCreatedDate > '2025-10-06 00:00:00.0' and  AD_Org_ID = 1000000 order by  activityCreatedDate  [326]
+org.postgresql.util.PSQLException: ERROR: column rf.c_doctype_id does not exist
+  Hint: Perhaps you meant to reference the column "rq.c_doctype_id".
+  Position: 766; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.getUserActivities(WApprovalWorkflow.java:1189)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.addReceiveLines(WApprovalWorkflow.java:1309)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.valueChange(WApprovalWorkflow.java:2533)
+	at org.adempiere.webui.editor.WEditor.fireValueChange(WEditor.java:489)
+	at org.adempiere.webui.editor.WDateEditor.onEvent(WDateEditor.java:152)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+
+17:04:25.241===========> WApprovalWorkflow.getUserActivities: Select AD_WF_Activity_ID,docType_ID,documentno,C_BPartner_ID,preparedby_ID,amount,activityCreatedDate  ,(Select name from C_DocType where C_DocType_ID=docType_ID) as docTypeName ,(Select name from C_BPartner bp where bp.C_BPartner_ID=main.C_BPartner_ID) as bpname ,(Select case when pu.C_BPartner_ID > 0 then (Select name from C_BPartner bp where bp.C_BPartner_ID=pu.C_BPartner_ID) else pu.name end from ad_user pu where pu.AD_User_ID=main.preparedby_ID ) as preparedBy_name ,ad_org_ID  From ( SELECT 	AD_WF_Activity_ID,a.updated as activityCreatedDate ,(case 	when tb.tablename = 'C_Order' then ordr.C_DocType_ID when tb.tablename = 'M_Requisition' then rq.C_DocType_ID    when tb.tablename = 'C_Payment' then pay.C_DocType_ID     when tb.tablename = 'C_RfQ' then rf.C_DocType_ID    when tb.tablename = 'C_Invoice' then inv.C_DocType_ID     end) as docType_ID ,(case 	when tb.tablename = 'C_Order' then ordr.documentno when tb.tablename = 'M_Requisition' then rq.documentno  when tb.tablename = 'C_Payment' then pay.documentno  when tb.tablename = 'C_RfQ' then rf.documentno  when tb.tablename = 'C_Invoice' then inv.documentno  end) as documentno ,(case 	when tb.tablename = 'C_Order' then ordr.C_BPartner_ID   when tb.tablename = 'M_Requisition' then (Select C_BPartner_ID from ad_user usr where usr.ad_user_ID=rq.AD_User_ID) when tb.tablename = 'C_Payment' then pay.C_BPartner_ID  when tb.tablename = 'C_RfQ' then rf.C_BPartner_ID  when tb.tablename = 'C_Invoice' then inv.C_BPartner_ID  end) as C_BPartner_ID ,(case 	when tb.tablename = 'C_Order' then ordr.grandtotal when tb.tablename = 'M_Requisition' then rq.totallines when tb.tablename = 'C_Payment' then pay.payamt  when tb.tablename = 'C_Invoice' then inv.grandtotal  end) as amount ,(case 	when tb.tablename = 'C_Order' then ordr.createdby  when tb.tablename = 'M_Requisition' then rq.createdby when tb.tablename = 'C_Payment' then pay.createdby  when tb.tablename = 'C_RfQ' then rf.createdby  when tb.tablename = 'C_Invoice' then inv.createdby  end) as preparedby_ID  ,(case 	when tb.tablename = 'C_Order' then ordr.ad_org_ID  when tb.tablename = 'M_Requisition' then rq.ad_org_ID when tb.tablename = 'C_Invoice' then inv.ad_org_ID  when tb.tablename = 'C_RfQ' then rf.ad_org_ID   end) as ad_org_ID FROM 	AD_WF_Activity a  Join ad_table tb on (tb.AD_Table_ID = a.AD_Table_ID) Left Join C_Order ordr on (tb.tablename = 'C_Order' and ordr.C_Order_ID = a.record_ID) Left Join M_Requisition rq on (tb.tablename = 'M_Requisition' and rq.M_Requisition_ID = a.record_ID) Left Join C_Payment pay on (tb.tablename = 'C_Payment' and pay.C_Payment_ID = a.record_ID) Left Join C_RFQ rf on (tb.tablename = 'C_RfQ' and rf.C_RFQ_ID = a.record_ID) Left Join C_Invoice inv on (tb.tablename = 'C_Invoice' and inv.C_Invoice_ID = a.record_ID) WHERE 	a.Processed='N' AND a.WFState='OS' AND a.AD_Client_ID=1000000 AND (a.AD_User_ID=?)  AND (case when tb.tablename = 'C_Order' then ordr.C_Order_ID  when tb.tablename = 'M_Requisition' then rq.M_Requisition_ID when tb.tablename = 'C_Payment' then pay.C_Payment_ID  	when tb.tablename = 'C_RfQ' then rf.C_RfQ_ID when tb.tablename = 'C_Invoice' then inv.C_Invoice_ID   end) is not null AND a.AD_Client_ID IN(0,1000000) AND (a.AD_Org_ID IN (0,1000003,1000004,1000005,1000000,1000001,1000002)) AND  (a.AD_WF_Activity_ID IS NULL OR a.AD_WF_Activity_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=644 AND AD_User_ID<>1000005 AND IsActive='Y'))  ORDER BY a.Created ) main where 1=1  and  activityCreatedDate > '2025-10-06 00:00:00.0' and  activityCreatedDate < '2025-10-08 00:00:00.0' and  AD_Org_ID = 1000000 order by  activityCreatedDate  [326]
+org.postgresql.util.PSQLException: ERROR: column rf.c_doctype_id does not exist
+  Hint: Perhaps you meant to reference the column "rq.c_doctype_id".
+  Position: 766; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.getUserActivities(WApprovalWorkflow.java:1189)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.addReceiveLines(WApprovalWorkflow.java:1309)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.valueChange(WApprovalWorkflow.java:2524)
+	at org.adempiere.webui.editor.WEditor.fireValueChange(WEditor.java:489)
+	at org.adempiere.webui.editor.WDateEditor.onEvent(WDateEditor.java:152)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+
+17:04:25.265===========> WApprovalWorkflow.getUserActivities: Select AD_WF_Activity_ID,docType_ID,documentno,C_BPartner_ID,preparedby_ID,amount,activityCreatedDate  ,(Select name from C_DocType where C_DocType_ID=docType_ID) as docTypeName ,(Select name from C_BPartner bp where bp.C_BPartner_ID=main.C_BPartner_ID) as bpname ,(Select case when pu.C_BPartner_ID > 0 then (Select name from C_BPartner bp where bp.C_BPartner_ID=pu.C_BPartner_ID) else pu.name end from ad_user pu where pu.AD_User_ID=main.preparedby_ID ) as preparedBy_name ,ad_org_ID  From ( SELECT 	AD_WF_Activity_ID,a.updated as activityCreatedDate ,(case 	when tb.tablename = 'C_Order' then ordr.C_DocType_ID when tb.tablename = 'M_Requisition' then rq.C_DocType_ID    when tb.tablename = 'C_Payment' then pay.C_DocType_ID     when tb.tablename = 'C_RfQ' then rf.C_DocType_ID    when tb.tablename = 'C_Invoice' then inv.C_DocType_ID     end) as docType_ID ,(case 	when tb.tablename = 'C_Order' then ordr.documentno when tb.tablename = 'M_Requisition' then rq.documentno  when tb.tablename = 'C_Payment' then pay.documentno  when tb.tablename = 'C_RfQ' then rf.documentno  when tb.tablename = 'C_Invoice' then inv.documentno  end) as documentno ,(case 	when tb.tablename = 'C_Order' then ordr.C_BPartner_ID   when tb.tablename = 'M_Requisition' then (Select C_BPartner_ID from ad_user usr where usr.ad_user_ID=rq.AD_User_ID) when tb.tablename = 'C_Payment' then pay.C_BPartner_ID  when tb.tablename = 'C_RfQ' then rf.C_BPartner_ID  when tb.tablename = 'C_Invoice' then inv.C_BPartner_ID  end) as C_BPartner_ID ,(case 	when tb.tablename = 'C_Order' then ordr.grandtotal when tb.tablename = 'M_Requisition' then rq.totallines when tb.tablename = 'C_Payment' then pay.payamt  when tb.tablename = 'C_Invoice' then inv.grandtotal  end) as amount ,(case 	when tb.tablename = 'C_Order' then ordr.createdby  when tb.tablename = 'M_Requisition' then rq.createdby when tb.tablename = 'C_Payment' then pay.createdby  when tb.tablename = 'C_RfQ' then rf.createdby  when tb.tablename = 'C_Invoice' then inv.createdby  end) as preparedby_ID  ,(case 	when tb.tablename = 'C_Order' then ordr.ad_org_ID  when tb.tablename = 'M_Requisition' then rq.ad_org_ID when tb.tablename = 'C_Invoice' then inv.ad_org_ID  when tb.tablename = 'C_RfQ' then rf.ad_org_ID   end) as ad_org_ID FROM 	AD_WF_Activity a  Join ad_table tb on (tb.AD_Table_ID = a.AD_Table_ID) Left Join C_Order ordr on (tb.tablename = 'C_Order' and ordr.C_Order_ID = a.record_ID) Left Join M_Requisition rq on (tb.tablename = 'M_Requisition' and rq.M_Requisition_ID = a.record_ID) Left Join C_Payment pay on (tb.tablename = 'C_Payment' and pay.C_Payment_ID = a.record_ID) Left Join C_RFQ rf on (tb.tablename = 'C_RfQ' and rf.C_RFQ_ID = a.record_ID) Left Join C_Invoice inv on (tb.tablename = 'C_Invoice' and inv.C_Invoice_ID = a.record_ID) WHERE 	a.Processed='N' AND a.WFState='OS' AND a.AD_Client_ID=1000000 AND (a.AD_User_ID=?)  AND (case when tb.tablename = 'C_Order' then ordr.C_Order_ID  when tb.tablename = 'M_Requisition' then rq.M_Requisition_ID when tb.tablename = 'C_Payment' then pay.C_Payment_ID  	when tb.tablename = 'C_RfQ' then rf.C_RfQ_ID when tb.tablename = 'C_Invoice' then inv.C_Invoice_ID   end) is not null AND a.AD_Client_ID IN(0,1000000) AND (a.AD_Org_ID IN (0,1000003,1000004,1000005,1000000,1000001,1000002)) AND  (a.AD_WF_Activity_ID IS NULL OR a.AD_WF_Activity_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=644 AND AD_User_ID<>1000005 AND IsActive='Y'))  ORDER BY a.Created ) main where 1=1  and  activityCreatedDate > '2025-10-06 00:00:00.0' and  activityCreatedDate < '2025-10-08 00:00:00.0' and  AD_Org_ID = 1000000 order by  activityCreatedDate  [326]
+org.postgresql.util.PSQLException: ERROR: column rf.c_doctype_id does not exist
+  Hint: Perhaps you meant to reference the column "rq.c_doctype_id".
+  Position: 766; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.getUserActivities(WApprovalWorkflow.java:1189)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.addReceiveLines(WApprovalWorkflow.java:1309)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.valueChange(WApprovalWorkflow.java:2533)
+	at org.adempiere.webui.editor.WEditor.fireValueChange(WEditor.java:489)
+	at org.adempiere.webui.editor.WDateEditor.onEvent(WDateEditor.java:152)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+
+17:04:31.508===========> WApprovalWorkflow.getUserActivities: Select AD_WF_Activity_ID,docType_ID,documentno,C_BPartner_ID,preparedby_ID,amount,activityCreatedDate  ,(Select name from C_DocType where C_DocType_ID=docType_ID) as docTypeName ,(Select name from C_BPartner bp where bp.C_BPartner_ID=main.C_BPartner_ID) as bpname ,(Select case when pu.C_BPartner_ID > 0 then (Select name from C_BPartner bp where bp.C_BPartner_ID=pu.C_BPartner_ID) else pu.name end from ad_user pu where pu.AD_User_ID=main.preparedby_ID ) as preparedBy_name ,ad_org_ID  From ( SELECT 	AD_WF_Activity_ID,a.updated as activityCreatedDate ,(case 	when tb.tablename = 'C_Order' then ordr.C_DocType_ID when tb.tablename = 'M_Requisition' then rq.C_DocType_ID    when tb.tablename = 'C_Payment' then pay.C_DocType_ID     when tb.tablename = 'C_RfQ' then rf.C_DocType_ID    when tb.tablename = 'C_Invoice' then inv.C_DocType_ID     end) as docType_ID ,(case 	when tb.tablename = 'C_Order' then ordr.documentno when tb.tablename = 'M_Requisition' then rq.documentno  when tb.tablename = 'C_Payment' then pay.documentno  when tb.tablename = 'C_RfQ' then rf.documentno  when tb.tablename = 'C_Invoice' then inv.documentno  end) as documentno ,(case 	when tb.tablename = 'C_Order' then ordr.C_BPartner_ID   when tb.tablename = 'M_Requisition' then (Select C_BPartner_ID from ad_user usr where usr.ad_user_ID=rq.AD_User_ID) when tb.tablename = 'C_Payment' then pay.C_BPartner_ID  when tb.tablename = 'C_RfQ' then rf.C_BPartner_ID  when tb.tablename = 'C_Invoice' then inv.C_BPartner_ID  end) as C_BPartner_ID ,(case 	when tb.tablename = 'C_Order' then ordr.grandtotal when tb.tablename = 'M_Requisition' then rq.totallines when tb.tablename = 'C_Payment' then pay.payamt  when tb.tablename = 'C_Invoice' then inv.grandtotal  end) as amount ,(case 	when tb.tablename = 'C_Order' then ordr.createdby  when tb.tablename = 'M_Requisition' then rq.createdby when tb.tablename = 'C_Payment' then pay.createdby  when tb.tablename = 'C_RfQ' then rf.createdby  when tb.tablename = 'C_Invoice' then inv.createdby  end) as preparedby_ID  ,(case 	when tb.tablename = 'C_Order' then ordr.ad_org_ID  when tb.tablename = 'M_Requisition' then rq.ad_org_ID when tb.tablename = 'C_Invoice' then inv.ad_org_ID  when tb.tablename = 'C_RfQ' then rf.ad_org_ID   end) as ad_org_ID FROM 	AD_WF_Activity a  Join ad_table tb on (tb.AD_Table_ID = a.AD_Table_ID) Left Join C_Order ordr on (tb.tablename = 'C_Order' and ordr.C_Order_ID = a.record_ID) Left Join M_Requisition rq on (tb.tablename = 'M_Requisition' and rq.M_Requisition_ID = a.record_ID) Left Join C_Payment pay on (tb.tablename = 'C_Payment' and pay.C_Payment_ID = a.record_ID) Left Join C_RFQ rf on (tb.tablename = 'C_RfQ' and rf.C_RFQ_ID = a.record_ID) Left Join C_Invoice inv on (tb.tablename = 'C_Invoice' and inv.C_Invoice_ID = a.record_ID) WHERE 	a.Processed='N' AND a.WFState='OS' AND a.AD_Client_ID=1000000 AND (a.AD_User_ID=?)  AND (case when tb.tablename = 'C_Order' then ordr.C_Order_ID  when tb.tablename = 'M_Requisition' then rq.M_Requisition_ID when tb.tablename = 'C_Payment' then pay.C_Payment_ID  	when tb.tablename = 'C_RfQ' then rf.C_RfQ_ID when tb.tablename = 'C_Invoice' then inv.C_Invoice_ID   end) is not null AND a.AD_Client_ID IN(0,1000000) AND (a.AD_Org_ID IN (0,1000003,1000004,1000005,1000000,1000001,1000002)) AND  (a.AD_WF_Activity_ID IS NULL OR a.AD_WF_Activity_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=644 AND AD_User_ID<>1000005 AND IsActive='Y'))  ORDER BY a.Created ) main where 1=1  and docType_ID = 1000000 and  activityCreatedDate > '2025-10-06 00:00:00.0' and  activityCreatedDate < '2025-10-08 00:00:00.0' and  AD_Org_ID = 1000000 order by  activityCreatedDate  [198]
+org.postgresql.util.PSQLException: ERROR: column rf.c_doctype_id does not exist
+  Hint: Perhaps you meant to reference the column "rq.c_doctype_id".
+  Position: 766; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.getUserActivities(WApprovalWorkflow.java:1189)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.addReceiveLines(WApprovalWorkflow.java:1309)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.onEvent(WApprovalWorkflow.java:710)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+
+17:29:14.536-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [402]
+17:29:14.541-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [402]
+17:29:14.544-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [402]
+17:29:14.547-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [402]
+17:29:14.549-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [402]
+17:29:14.550-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [402]
+17:29:14.552-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [402]
+17:29:14.554-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [402]
+17:29:14.554-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [402]
+17:29:14.556-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [402]
+17:29:14.595-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [402]
+17:35:49.596-----------> Msg.getMsg: NOT found: Select Approve Yes/No [475]
+17:35:56.342-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>   [191]
+17:36:02.891-----------> Msg.getMsg: NOT found: info [191]
+17:37:15.650-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>  <font color=red size=3><b> N.B. This Document will be Completed. There will be no further way to forward. </b> </font> [198]
+17:37:18.910-----------> Msg.getMsg: NOT found: info [326]
+17:40:28.880===========> WRequisitionForm.getRequisitionLineData:  SELECT req.m_requisition_id, 
+(select name from ad_org where ad_org_id=req.ad_org_id) as orgname,
+(select name from c_doctype where c_doctype_id=req.c_doctype_id) as doctype,
+(select name from ad_user where ad_user_id=req.ad_user_id) as loginuser,
+(select name from AD_Ref_List where AD_Reference_ID=154 and value=priorityrule) as priority,
+(select name from C_ElementValue where C_ElementValue_id=req.user2_id) as location
+, case when coalesce(req.ad_userto_id,0) > 0 then 'Assigned' else 'Not Assigned' end from M_Requisition req   where  req.AD_Client_ID=1000000 and docstatus in('CO')
+ and req.ad_org_id=1000000 and (coalesce(req.ad_userto_id,0) <= 0 or coalesce(req.ad_userto_id,0) = 0 )  and exists   (Select 1 From ( SELECT   ln.m_requisition_ID as Requision_ID, documentno     ,ln.m_requisitionline_ID from     M_Requisition rq     Join M_RequisitionLine  ln on (rq.M_Requisition_ID=ln.M_Requisition_ID)     left join c_orderline oln  on(ln.c_orderline_id = oln.c_orderline_id)     left join c_orderline orln  on(ln.M_RequisitionLine_id = orln.M_RequisitionLine_id) where     rq.AD_Client_ID=1000000 and rq.m_requisition_id = req.m_requisition_id    and rq.docstatus in ('CO','CL') Group by ln.m_requisition_ID, documentno,ln.m_requisitionline_ID Having (ln.qty) > coalesce(sum(coalesce(oln.qtyordered,0)+coalesce(orln.qtyordered,0)),0)  )pp )  order by  req.DateDoc desc [198]
+org.postgresql.util.PSQLException: ERROR: column req.user2_id does not exist
+  Position: 400; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WRequisitionAssignment.getRequisitionLineData(WRequisitionAssignment.java:1988)
+	at org.sysnova.webui.apps.form.WRequisitionAssignment.<init>(WRequisitionAssignment.java:286)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+
+17:42:17.631===========> WRequisitionForm.getRequisitionLineData:  SELECT req.m_requisition_id, 
+(select name from ad_org where ad_org_id=req.ad_org_id) as orgname,
+(select name from c_doctype where c_doctype_id=req.c_doctype_id) as doctype,
+(select name from ad_user where ad_user_id=req.ad_user_id) as loginuser,
+(select name from AD_Ref_List where AD_Reference_ID=154 and value=priorityrule) as priority,
+(select name from C_ElementValue where C_ElementValue_id=req.user2_id) as location
+, case when coalesce(req.ad_userto_id,0) > 0 then 'Assigned' else 'Not Assigned' end from M_Requisition req   where  req.AD_Client_ID=1000000 and docstatus in('CO')
+ and req.ad_org_id=1000000 and (coalesce(req.ad_userto_id,0) <= 0 or coalesce(req.ad_userto_id,0) = 0 )  and exists   (Select 1 From ( SELECT   ln.m_requisition_ID as Requision_ID, documentno     ,ln.m_requisitionline_ID from     M_Requisition rq     Join M_RequisitionLine  ln on (rq.M_Requisition_ID=ln.M_Requisition_ID)     left join c_orderline oln  on(ln.c_orderline_id = oln.c_orderline_id)     left join c_orderline orln  on(ln.M_RequisitionLine_id = orln.M_RequisitionLine_id) where     rq.AD_Client_ID=1000000 and rq.m_requisition_id = req.m_requisition_id    and rq.docstatus in ('CO','CL') Group by ln.m_requisition_ID, documentno,ln.m_requisitionline_ID Having (ln.qty) > coalesce(sum(coalesce(oln.qtyordered,0)+coalesce(orln.qtyordered,0)),0)  )pp )  order by  req.DateDoc desc [326]
+org.postgresql.util.PSQLException: ERROR: column req.user2_id does not exist
+  Position: 400; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WRequisitionAssignment.getRequisitionLineData(WRequisitionAssignment.java:1988)
+	at org.sysnova.webui.apps.form.WRequisitionAssignment.<init>(WRequisitionAssignment.java:286)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+
+17:43:15.587-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [475]
+17:43:15.588-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [475]
+17:43:15.589-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [475]
+17:43:15.592-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [475]
+17:43:15.593-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [475]
+17:43:15.594-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [475]
+17:43:15.595-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [475]
+17:43:15.598-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [475]
+17:43:15.598-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [475]
+17:43:15.599-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [475]
+17:43:15.626-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [475]
+17:45:16.747-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [198]
+17:45:16.748-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [198]
+17:45:16.806-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [198]
+17:45:16.807-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [198]
+17:45:16.859-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [198]
+17:45:16.860-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [198]
+17:45:16.890-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [198]
+17:45:16.891-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [198]
+17:45:16.926-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [198]
+17:45:16.926-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [198]
+17:45:16.959-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [198]
+17:45:16.960-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [198]
+17:45:17.003-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [198]
+17:45:17.004-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [198]
+17:54:54.689-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [191]
+17:54:54.691-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [191]
+17:54:54.740-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [191]
+17:54:54.741-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [191]
+17:54:54.801-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [191]
+17:54:54.802-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [191]
+17:54:54.850-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [191]
+17:54:54.851-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [191]
+17:54:54.899-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [191]
+17:54:54.899-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [191]
+17:54:54.936-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [191]
+17:54:54.937-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [191]
+17:54:54.968-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [191]
+17:54:54.969-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [191]
+17:55:39.018===========> UiEngineImpl.handleError:  [326]
+java.lang.NullPointerException: Cannot invoke "java.sql.Timestamp.before(java.sql.Timestamp)" because "datedlvr" is null
+	at org.sysnova.webui.apps.form.WRequisitionAssignment.isCheck(WRequisitionAssignment.java:1587)
+	at org.sysnova.webui.apps.form.WRequisitionAssignment.onEvent(WRequisitionAssignment.java:920)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+
+17:56:34.450===========> UiEngineImpl.handleError:  [194]
+java.lang.NullPointerException: Cannot invoke "java.sql.Timestamp.before(java.sql.Timestamp)" because "datedlvr" is null
+	at org.sysnova.webui.apps.form.WRequisitionAssignment.isCheck(WRequisitionAssignment.java:1587)
+	at org.sysnova.webui.apps.form.WRequisitionAssignment.onEvent(WRequisitionAssignment.java:920)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+
+17:56:59.362-----------> Msg.getMsg: NOT found: Want To Assign [198]
+17:57:12.220===========> MRequisitionExt.set_Value: Column not found - M_Requisition.DeliveryDate [326]
+17:57:12.225===========> MRequisitionExt.saveError: ColumnNotFound - M_Requisition.DeliveryDate [326]
+17:57:12.225===========> MRequisitionExt.set_Value: Column not found - M_Requisition.AssignDate [326]
+17:57:12.229===========> MRequisitionExt.saveError: ColumnNotFound - M_Requisition.AssignDate [326]
+17:57:12.333-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [326]
+17:57:12.334-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [326]
+17:57:12.373-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [326]
+17:57:12.373-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [326]
+17:57:12.411-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [326]
+17:57:12.412-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [326]
+17:57:12.453-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [326]
+17:57:12.453-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [326]
+17:57:12.491-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [326]
+17:57:12.492-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [326]
+17:57:12.532-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.AssignDate [326]
+17:57:12.534-----------> MRequisitionExt.get_Value: Column not found - M_Requisition.DeliveryDate [326]
+17:58:13.967-----------> Msg.getMsg: NOT found: Don't Login with * Organization [194]
+18:58:04.585-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [198]
+18:58:05.094-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [709]
+18:58:05.601-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [198]
+18:59:17.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [530]
+18:59:18.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [326]
+18:59:19.222-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [326]

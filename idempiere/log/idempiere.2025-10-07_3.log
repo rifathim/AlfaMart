@@ -1,0 +1,56 @@
+*** 2025-10-07 10:34:17.36 idempiere Log (CLogFile) ***
+10:34:17.359 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+10:34:17.362 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+10:34:17.369-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+10:34:23.952-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:34:23.962-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:34:23.962-----------> EMail.isValid: From is invalid=null [26]
+10:34:23.963-----------> EMail.isValid: From is invalid=null [26]
+10:34:23.971-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+10:34:25.471           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+10:34:27.339-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+10:34:28.206-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+10:34:28.641-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+10:34:30.888-----------> Sysnova_Validator.initialize:  [26]
+10:36:31.062-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [250]
+10:41:40.360-----------> GenericPO.checkCrossTenant: Table=T_DocWiseSupervisor Record_ID=1000000 Env.AD_Client_ID=11 PO.AD_Client_ID=1000000 writing=false Session=1000230 [187]
+10:41:40.370===========> UiEngineImpl.handleError:  [187]
+org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000230 for table T_DocWiseSupervisor Record_ID=1000000
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.adempiere.model.GenericPO.<init>(GenericPO.java:85)
+	at org.compiere.model.MTable.getPO(MTable.java:641)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:371)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+	at fi.jawsy.jawwa.zk.atmosphere.AtmosphereServerPush$EventListenerWrapper.onEvent(AtmosphereServerPush.java:219)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleInfo.invoke(DesktopImpl.java:1828)
+
+10:53:43.888-----------> MUser.checkCrossTenant: Table=AD_User Record_ID=101 Env.AD_Client_ID=1000000 PO.AD_Client_ID=11 writing=false Session=1000229 [181]
+10:53:43.890===========> WRecordInfo.<init>:  [181]
+org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000229 for table AD_User Record_ID=101
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.compiere.model.PO.<init>(PO.java:166)
+	at org.compiere.model.X_AD_User.<init>(X_AD_User.java:40)
+	at org.compiere.model.MUser.<init>(MUser.java:360)
+	at org.adempiere.webui.window.RecordTimeLinePanel.buildChangeLogMessage(RecordTimeLinePanel.java:360)
+	at org.adempiere.webui.window.RecordTimeLinePanel.render(RecordTimeLinePanel.java:201)
+	at org.adempiere.webui.window.WRecordInfo.dynInit(WRecordInfo.java:405)
+	at org.adempiere.webui.window.WRecordInfo.<init>(WRecordInfo.java:134)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:329)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+
+10:59:54.712-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [344]
+10:59:54.715-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [344]
+10:59:54.718-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [344]
+10:59:54.722-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [344]
+10:59:54.725-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [344]
+10:59:54.727-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [344]
+10:59:54.729-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [344]
+10:59:54.733-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [344]
+10:59:54.735-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [344]
+10:59:54.737-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [344]
+10:59:54.873-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [344]

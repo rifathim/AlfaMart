@@ -1,0 +1,7 @@
+INDEX VERSION 1.134
+/u01/Idempiere/AlfaMart/idempiere/.metadata/.plugins/org.eclipse.jst.jsp.core/jspsearch/3103699529.index
+/org.adempiere.server/src/main/server
+/u01/Idempiere/AlfaMart/idempiere/.metadata/.plugins/org.eclipse.jst.jsp.core/jspsearch/2806040996.index
+/org.adempiere.ui.zk/WEB-INF/src
+/u01/Idempiere/AlfaMart/idempiere/.metadata/.plugins/org.eclipse.jst.jsp.core/jspsearch/986734569.index
+/org.adempiere.server/src/main/server

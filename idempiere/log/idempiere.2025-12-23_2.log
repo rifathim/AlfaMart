@@ -1,0 +1,50 @@
+*** 2025-12-23 12:19:53.585 idempiere Log (CLogFile) ***
+12:19:53.584 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+12:19:53.587 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+12:19:53.599-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+12:19:58.216-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:19:58.238-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:19:58.239-----------> EMail.isValid: From is invalid=null [26]
+12:19:58.239-----------> EMail.isValid: From is invalid=null [26]
+12:19:58.244-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+12:20:00.380           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+12:27:18.427-----------> HikariPool.run: HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=46s525ms930µs538ns). [169]
+12:27:18.426-----------> WebAppContext.doStart: Failed startup of context oeje8w.WebAppContext@36513450{/osgi,/osgi,file:///u01/Idempiere/AlfaMart/idempiere/org.idempiere.felix.webconsole/,false}{file:///u01/Idempiere/AlfaMart/idempiere/org.idempiere.felix.webconsole/} [26]
+java.lang.Exception: Timeout scanning annotations
+	at org.eclipse.jetty.ee8.annotations.AnnotationConfiguration.scanForAnnotations(AnnotationConfiguration.java:503)
+	at org.eclipse.jetty.ee8.annotations.AnnotationConfiguration.configure(AnnotationConfiguration.java:432)
+	at org.eclipse.jetty.ee8.webapp.Configurations.configure(Configurations.java:422)
+	at org.eclipse.jetty.ee8.webapp.WebAppContext.configure(WebAppContext.java:485)
+	at org.eclipse.jetty.ee8.webapp.WebAppContext.startContext(WebAppContext.java:1162)
+	at org.eclipse.jetty.ee8.nested.ContextHandler.doStartInContext(ContextHandler.java:626)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.call(ContextHandler.java:1457)
+	at org.eclipse.jetty.ee8.nested.ContextHandler.doStart(ContextHandler.java:615)
+	at org.eclipse.jetty.ee8.servlet.ServletContextHandler.doStart(ServletContextHandler.java:243)
+	at org.eclipse.jetty.ee8.webapp.WebAppContext.doStart(WebAppContext.java:502)
+	at org.eclipse.jetty.util.component.AbstractLifeCycle.start(AbstractLifeCycle.java:93)
+	at org.eclipse.jetty.util.component.ContainerLifeCycle.start(ContainerLifeCycle.java:169)
+	at org.eclipse.jetty.util.component.ContainerLifeCycle.doStart(ContainerLifeCycle.java:113)
+	at org.eclipse.jetty.server.Handler$Abstract.doStart(Handler.java:491)
+	at org.eclipse.jetty.server.handler.ContextHandler.lambda$doStart$0(ContextHandler.java:762)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.call(ContextHandler.java:1463)
+	at org.eclipse.jetty.server.handler.ContextHandler.doStart(ContextHandler.java:762)
+	at org.eclipse.jetty.ee8.nested.ContextHandler$CoreContextHandler.doStart(ContextHandler.java:2352)
+	at org.eclipse.jetty.util.component.AbstractLifeCycle.start(AbstractLifeCycle.java:93)
+	at org.eclipse.jetty.deploy.bindings.StandardStarter.processBinding(StandardStarter.java:40)
+	at org.eclipse.jetty.deploy.AppLifeCycle.runBindings(AppLifeCycle.java:183)
+
+12:27:21.310-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+12:27:22.774-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+12:27:23.229-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+12:28:14.398-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 24247 ms [219]
+12:28:00.892-----------> HikariPool.run: HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m9s866ms392µs540ns). [169]
+12:29:08.535-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 76719 ms [219]
+12:29:24.881-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] BroadcastOperationControlTask delayed 104060 ms [219]
+12:29:53.334-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 29815 ms [219]
+12:30:10.760-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 16645 ms [219]
+12:30:16.886-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] BroadcastOperationControlTask delayed 39649 ms [219]
+12:29:41.854-----------> HikariPool.run: HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m49s957ms446µs234ns). [169]
+12:31:07.517-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 16489 ms [219]
+12:31:19.063-----------> InvocationMonitor: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] MonitorInvocationsTask delayed 10620 ms [219]
+12:30:48.175-----------> HikariPool.run: HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m7s199ms452µs57ns). [169]
+12:31:26.114-----------> ClusterHeartbeatManager: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] Resetting heartbeat timestamps because of huge system clock jump! Clock-Jump: 33196 ms, Heartbeat-Timeout: 60000 ms [276]

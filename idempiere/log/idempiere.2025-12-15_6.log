@@ -1,0 +1,624 @@
+*** 2025-12-15 15:42:41.54 idempiere Log (CLogFile) ***
+15:42:41.539 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+15:42:41.540 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+15:42:41.547-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+15:42:45.192-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+15:42:45.224-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+15:42:45.225-----------> EMail.isValid: From is invalid=null [26]
+15:42:45.225-----------> EMail.isValid: From is invalid=null [26]
+15:42:45.231-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+15:42:46.999           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+15:42:48.581-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+15:42:49.151-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+15:42:49.473-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+15:42:52.156-----------> Sysnova_Validator.initialize:  [26]
+15:42:52.233-----------> Sysnova_Validator.initialize:  [26]
+15:44:52.415-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [223]
+15:46:26.676-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [163]
+15:47:23.438===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [218]
+15:47:27.379===========> MOrg.loadPO: NO Data found for AD_Org_UU='6458df9f-1b2d-4754-af97-bad165d619fb' [166]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.loadByUU(PO.java:1500)
+	at org.compiere.model.MTable.getPOByUU(MTable.java:742)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:369)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+	at fi.jawsy.jawwa.zk.atmosphere.AtmosphereServerPush$EventListenerWrapper.onEvent(AtmosphereServerPush.java:219)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleInfo.invoke(DesktopImpl.java:1828)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleListener.onEvent(DesktopImpl.java:1843)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+
+15:48:36.855===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [250]
+15:49:19.459===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [218]
+16:16:05.748===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [166]
+16:19:00.043-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [397]
+16:19:00.050-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [397]
+16:19:00.056-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [397]
+16:19:00.062-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [397]
+16:19:00.066-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [397]
+16:19:00.079-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [397]
+16:19:00.080-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [397]
+16:19:00.080-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [397]
+16:19:00.085-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [397]
+16:19:00.085-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [397]
+16:19:00.085-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [397]
+16:19:00.086-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [397]
+16:19:00.086-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [397]
+16:19:00.086-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [397]
+16:19:00.086-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [397]
+16:19:00.087-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [397]
+16:19:00.087-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [397]
+16:19:00.094-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [397]
+16:19:00.099-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [397]
+16:19:00.103-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [397]
+16:19:00.109-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [397]
+16:19:00.116-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [397]
+16:19:00.158-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [397]
+16:19:00.158-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [397]
+16:19:00.158-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [397]
+16:19:00.163-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [397]
+16:19:00.168-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [397]
+16:19:00.168-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [397]
+16:19:00.173-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [397]
+16:19:00.177-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [397]
+16:19:00.178-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [397]
+16:19:00.715-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [397]
+16:19:52.262-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [394]
+16:19:52.279-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [394]
+16:19:52.283-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [394]
+16:19:52.289-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [394]
+16:19:52.293-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [394]
+16:19:52.308-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [394]
+16:19:52.308-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [394]
+16:19:52.308-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [394]
+16:19:52.313-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [394]
+16:19:52.313-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [394]
+16:19:52.314-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [394]
+16:19:52.314-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [394]
+16:19:52.314-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [394]
+16:19:52.314-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [394]
+16:19:52.315-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [394]
+16:19:52.315-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [394]
+16:19:52.315-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [394]
+16:19:52.327-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [394]
+16:19:52.335-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [394]
+16:19:52.340-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [394]
+16:19:52.345-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [394]
+16:19:52.353-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [394]
+16:19:52.363-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [394]
+16:19:52.363-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [394]
+16:19:52.364-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [394]
+16:19:52.371-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [394]
+16:19:52.376-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [394]
+16:19:52.376-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [394]
+16:19:52.402-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [394]
+16:19:52.402-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [394]
+16:19:52.408-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [394]
+16:19:52.649-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Parent Report [394]
+16:19:52.655-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Group Defaults [394]
+16:19:52.683-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Depreciation Table [394]
+16:19:52.687-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Convention Report [394]
+16:19:52.694-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Depreciation Method [394]
+16:19:52.851-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [394]
+16:19:52.871===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [394]
+16:20:08.399-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [394]
+16:20:08.404-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [394]
+16:20:08.411-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [394]
+16:20:08.416-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [394]
+16:20:08.421-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [394]
+16:20:08.430-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [394]
+16:20:08.432-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [394]
+16:20:08.433-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [394]
+16:20:08.438-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [394]
+16:20:08.439-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [394]
+16:20:08.439-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [394]
+16:20:08.440-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [394]
+16:20:08.440-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [394]
+16:20:08.441-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [394]
+16:20:08.442-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [394]
+16:20:08.442-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [394]
+16:20:08.442-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [394]
+16:20:08.448-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [394]
+16:20:08.452-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [394]
+16:20:08.460-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [394]
+16:20:08.465-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [394]
+16:20:08.473-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [394]
+16:20:08.478-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [394]
+16:20:08.478-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [394]
+16:20:08.478-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [394]
+16:20:08.484-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [394]
+16:20:08.490-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [394]
+16:20:08.491-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [394]
+16:20:08.497-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [394]
+16:20:08.498-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [394]
+16:20:08.502-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [394]
+16:20:08.712-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Parent Report [394]
+16:20:08.712-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Group Defaults [394]
+16:20:08.712-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Depreciation Table [394]
+16:20:08.712-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Convention Report [394]
+16:20:08.713-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Depreciation Method [394]
+16:20:08.719-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [394]
+16:20:08.739===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [394]
+16:20:16.673===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [397]
+16:20:45.449-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Treasury Payment [397]
+16:20:45.588===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [397]
+16:20:46.485===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [397]
+16:21:00.816===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [397]
+16:21:03.622===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [397]
+16:21:06.651===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [393]
+16:21:09.744===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [393]
+16:22:10.188-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Cash Bill Receive By Treasury [163]
+16:22:10.341===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [163]
+16:22:11.673===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [163]
+16:24:07.933-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Multiple Bill Payment [393]
+16:24:08.115===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [393]
+16:24:09.180===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [393]
+16:26:17.128-----------> Msg.getMsg: NOT found: Bill To Be Assigned [397]
+16:26:24.746-----------> DefaultFormFactory.newFormInstance: Web UI form not implemented for the swing form org.sysnova.webui.apps.form.WCashBillRcvByTreasury [393]
+16:26:24.751===========> UiEngineImpl.handleError:  [393]
+org.adempiere.webui.exception.ApplicationException: Failed to open org.sysnova.webui.apps.form.WCashBillRcvByTreasury
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:391)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+caused by: org.adempiere.webui.exception.ApplicationException: Failed to open org.sysnova.webui.apps.form.WCashBillRcvByTreasury
+	at org.adempiere.webui.panel.ADForm.openForm(ADForm.java:235)
+	at org.adempiere.webui.desktop.TabbedDesktop.openForm(TabbedDesktop.java:97)
+	at org.adempiere.webui.desktop.DefaultDesktop.openForm(DefaultDesktop.java:1088)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:99)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+
+16:26:43.362===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [397]
+16:26:43.953===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [397]
+16:48:43.143-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [429]
+16:48:43.674-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [447]
+16:48:44.194-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [166]
+16:51:10.306-----------> Msg.getMsg: NOT found: Bill To Be Assigned [429]
+16:52:12.147===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [429]
+16:52:58.126-----------> Msg.getMsg: NOT found: Bill To Be Assigned [393]
+16:54:06.920===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [397]
+16:54:51.314-----------> Msg.getMsg: NOT found: Bill To Be Assigned [429]
+16:55:16.171-----------> Msg.getMsg: NOT found: Bill To Be Assigned [429]
+16:55:16.440-----------> Msg.getMsg: NOT found: Bill Received Successfully. [429]
+16:55:30.021-----------> Msg.getMsg: NOT found: Bill To Be Assigned [393]
+16:55:43.713-----------> Msg.getMsg: NOT found: Bill To Be Assigned [393]
+16:56:21.532-----------> Msg.getMsg: NOT found: </br> SMS can not be sent. [397]
+16:56:21.535-----------> Msg.getMsg: NOT found: Bill To Be Assigned [397]
+16:56:21.578-----------> Msg.getMsg: NOT found: Payment Received Successfully. [397]
+16:56:21.579-----------> Msg.getMsg: NOT found: Bill To Be Assigned [397]
+16:56:35.501-----------> DefaultFormFactory.newFormInstance: Web UI form not implemented for the swing form org.sysnova.webui.apps.form.WTreasuryPayment [429]
+16:56:35.503===========> UiEngineImpl.handleError:  [429]
+org.adempiere.webui.exception.ApplicationException: Failed to open org.sysnova.webui.apps.form.WTreasuryPayment
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:391)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+caused by: org.adempiere.webui.exception.ApplicationException: Failed to open org.sysnova.webui.apps.form.WTreasuryPayment
+	at org.adempiere.webui.panel.ADForm.openForm(ADForm.java:235)
+	at org.adempiere.webui.desktop.TabbedDesktop.openForm(TabbedDesktop.java:97)
+	at org.adempiere.webui.desktop.DefaultDesktop.openForm(DefaultDesktop.java:1088)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:99)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+
+16:58:12.879===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [429]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:444)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+17:15:11.494-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [393]
+17:15:11.511-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [393]
+17:15:11.525-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [393]
+17:15:11.535-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [393]
+17:15:11.542-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [393]
+17:15:11.544-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [393]
+17:15:11.546-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [393]
+17:15:11.547-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [393]
+17:15:11.556-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [393]
+17:15:11.557-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [393]
+17:15:11.558-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [393]
+17:15:11.559-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [393]
+17:15:11.559-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [393]
+17:15:11.560-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [393]
+17:15:11.561-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [393]
+17:15:11.562-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [393]
+17:15:11.563-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [393]
+17:15:11.579-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [393]
+17:15:11.592-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [393]
+17:15:11.620-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [393]
+17:15:11.853-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [393]
+17:15:12.100-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [393]
+17:15:12.115-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [393]
+17:15:12.116-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [393]
+17:15:12.118-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [393]
+17:15:12.141-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [393]
+17:15:12.160-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [393]
+17:15:12.173-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Cash Bill Receive By Treasury [393]
+17:15:12.186-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [393]
+17:15:12.187-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [393]
+17:15:12.187-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [393]
+17:15:12.214-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Treasury Payment [393]
+17:15:12.234-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Multiple Bill Payment [393]
+17:15:12.287-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [393]
+17:15:12.615-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Parent Report [393]
+17:15:12.615-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Group Defaults [393]
+17:15:12.616-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Depreciation Table [393]
+17:15:12.616-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Convention Report [393]
+17:15:12.616-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Depreciation Method [393]
+17:15:12.622-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [393]
+17:15:12.639===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [393]
+17:15:13.327===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [393]
+17:15:34.068-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [429]
+17:15:34.077-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [429]
+17:15:34.085-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [429]
+17:15:34.091-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [429]
+17:15:34.099-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [429]
+17:15:34.105-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [429]
+17:15:34.106-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [429]
+17:15:34.106-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [429]
+17:15:34.112-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [429]
+17:15:34.113-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [429]
+17:15:34.113-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [429]
+17:15:34.114-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [429]
+17:15:34.114-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [429]
+17:15:34.114-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [429]
+17:15:34.114-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [429]
+17:15:34.114-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [429]
+17:15:34.114-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [429]
+17:15:34.119-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [429]
+17:15:34.123-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [429]
+17:15:34.129-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [429]
+17:15:34.133-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [429]
+17:15:34.139-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [429]
+17:15:34.144-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [429]
+17:15:34.144-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [429]
+17:15:34.144-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [429]
+17:15:34.150-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [429]
+17:15:34.155-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [429]
+17:15:34.159-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Cash Bill Receive By Treasury [429]
+17:15:34.166-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [429]
+17:15:34.166-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [429]
+17:15:34.167-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [429]
+17:15:34.171-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Treasury Payment [429]
+17:15:34.177-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Multiple Bill Payment [429]
+17:15:34.187-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [429]
+17:15:34.390-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Parent Report [429]
+17:15:34.391-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Group Defaults [429]
+17:15:34.391-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Depreciation Table [429]
+17:15:34.392-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Convention Report [429]
+17:15:34.393-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Depreciation Method [429]
+17:15:34.403-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [429]
+17:15:34.438===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [429]
+17:17:01.976===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [393]
+17:17:04.197===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [429]
+17:17:06.081===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [429]
+17:17:07.936===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [393]
+17:17:10.047===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [393]
+17:17:12.169===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [393]
+17:17:15.717===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [429]
+17:17:18.136===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [393]
+17:17:20.598===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [393]
+17:17:23.766===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [393]
+17:17:25.528===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [429]
+17:17:27.988===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [429]
+17:17:32.924===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [393]
+17:17:44.703-----------> DefaultFormFactory.newFormInstance: Web UI form not implemented for the swing form org.sysnova.webui.apps.form.WCashBillRcvByTreasury [429]
+17:17:44.705===========> UiEngineImpl.handleError:  [429]
+org.adempiere.webui.exception.ApplicationException: Failed to open org.sysnova.webui.apps.form.WCashBillRcvByTreasury
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:391)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+caused by: org.adempiere.webui.exception.ApplicationException: Failed to open org.sysnova.webui.apps.form.WCashBillRcvByTreasury
+	at org.adempiere.webui.panel.ADForm.openForm(ADForm.java:235)
+	at org.adempiere.webui.desktop.TabbedDesktop.openForm(TabbedDesktop.java:97)
+	at org.adempiere.webui.desktop.DefaultDesktop.openForm(DefaultDesktop.java:1088)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:99)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+
+17:34:15.685===========> JRFillSubreport.prepare: Fill 1: exception [304]
+net.sf.jasperreports.engine.JRException: Error executing SQL statement for: Payment_Voucher_or_Receipt_Voucher_Multiple_subreport1.
+	at net.sf.jasperreports.engine.query.JRJdbcQueryExecuter.createDatasource(JRJdbcQueryExecuter.java:367)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.createQueryDatasource(JRFillDataset.java:1286)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.initDatasource(JRFillDataset.java:736)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.setParameters(BaseReportFiller.java:465)
+	at net.sf.jasperreports.engine.fill.JRBaseFiller.fill(JRBaseFiller.java:591)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.fill(BaseReportFiller.java:416)
+	at net.sf.jasperreports.engine.fill.JRFillSubreport.fillSubreport(JRFillSubreport.java:826)
+	at net.sf.jasperreports.engine.fill.JRSubreportRunnable.run(JRSubreportRunnable.java:61)
+	at net.sf.jasperreports.engine.fill.AbstractThreadSubreportRunner.run(AbstractThreadSubreportRunner.java:221)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+caused by: org.postgresql.util.PSQLException: ERROR: column e.parentelementvalue_id does not exist
+  Position: 214; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at net.sf.jasperreports.engine.query.JRJdbcQueryExecuter.createDatasource(JRJdbcQueryExecuter.java:317)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.createQueryDatasource(JRFillDataset.java:1286)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.initDatasource(JRFillDataset.java:736)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.setParameters(BaseReportFiller.java:465)
+	at net.sf.jasperreports.engine.fill.JRBaseFiller.fill(JRBaseFiller.java:591)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.fill(BaseReportFiller.java:416)
+	at net.sf.jasperreports.engine.fill.JRFillSubreport.fillSubreport(JRFillSubreport.java:826)
+	at net.sf.jasperreports.engine.fill.JRSubreportRunnable.run(JRSubreportRunnable.java:61)
+	at net.sf.jasperreports.engine.fill.AbstractThreadSubreportRunner.run(AbstractThreadSubreportRunner.java:221)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+17:34:15.706-----------> Msg.getMsg: NOT found: ProcessError [304]
+17:34:15.708===========> ProcessUtil.startJavaProcess: org.adempiere.report.jasper.ReportStarter [304]
+net.sf.jasperreports.engine.JRRuntimeException: net.sf.jasperreports.engine.JRException: Error executing SQL statement for: Payment_Voucher_or_Receipt_Voucher_Multiple_subreport1.
+	at net.sf.jasperreports.engine.fill.JRFillSubreport.prepare(JRFillSubreport.java:969)
+	at net.sf.jasperreports.engine.fill.JRFillElementContainer.prepareElements(JRFillElementContainer.java:542)
+	at net.sf.jasperreports.engine.fill.JRFillBand.fill(JRFillBand.java:453)
+	at net.sf.jasperreports.engine.fill.JRFillBand.fill(JRFillBand.java:428)
+	at net.sf.jasperreports.engine.fill.JRVerticalFiller.fillColumnBand(JRVerticalFiller.java:2616)
+	at net.sf.jasperreports.engine.fill.JRVerticalFiller.fillGroupFooter(JRVerticalFiller.java:1036)
+	at net.sf.jasperreports.engine.fill.JRVerticalFiller.fillGroupFooters(JRVerticalFiller.java:930)
+	at net.sf.jasperreports.engine.fill.JRVerticalFiller.fillReportContent(JRVerticalFiller.java:288)
+	at net.sf.jasperreports.engine.fill.JRVerticalFiller.fillReport(JRVerticalFiller.java:123)
+	at net.sf.jasperreports.engine.fill.JRBaseFiller.fill(JRBaseFiller.java:631)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.fill(BaseReportFiller.java:416)
+	at org.adempiere.report.jasper.ReportStarter.startProcess0(ReportStarter.java:469)
+	at org.adempiere.report.jasper.ReportStarter.startProcess(ReportStarter.java:206)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:245)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: net.sf.jasperreports.engine.JRException: Error executing SQL statement for: Payment_Voucher_or_Receipt_Voucher_Multiple_subreport1.
+	at net.sf.jasperreports.engine.query.JRJdbcQueryExecuter.createDatasource(JRJdbcQueryExecuter.java:367)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.createQueryDatasource(JRFillDataset.java:1286)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.initDatasource(JRFillDataset.java:736)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.setParameters(BaseReportFiller.java:465)
+	at net.sf.jasperreports.engine.fill.JRBaseFiller.fill(JRBaseFiller.java:591)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.fill(BaseReportFiller.java:416)
+	at net.sf.jasperreports.engine.fill.JRFillSubreport.fillSubreport(JRFillSubreport.java:826)
+	at net.sf.jasperreports.engine.fill.JRSubreportRunnable.run(JRSubreportRunnable.java:61)
+	at net.sf.jasperreports.engine.fill.AbstractThreadSubreportRunner.run(AbstractThreadSubreportRunner.java:221)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+caused by: org.postgresql.util.PSQLException: ERROR: column e.parentelementvalue_id does not exist
+  Position: 214; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at net.sf.jasperreports.engine.query.JRJdbcQueryExecuter.createDatasource(JRJdbcQueryExecuter.java:317)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.createQueryDatasource(JRFillDataset.java:1286)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.initDatasource(JRFillDataset.java:736)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.setParameters(BaseReportFiller.java:465)
+	at net.sf.jasperreports.engine.fill.JRBaseFiller.fill(JRBaseFiller.java:591)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.fill(BaseReportFiller.java:416)
+	at net.sf.jasperreports.engine.fill.JRFillSubreport.fillSubreport(JRFillSubreport.java:826)
+	at net.sf.jasperreports.engine.fill.JRSubreportRunnable.run(JRSubreportRunnable.java:61)
+	at net.sf.jasperreports.engine.fill.AbstractThreadSubreportRunner.run(AbstractThreadSubreportRunner.java:221)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+17:35:07.082===========> JRFillSubreport.prepare: Fill 1: exception [306]
+net.sf.jasperreports.engine.JRException: Error executing SQL statement for: Payment_Voucher_or_Receipt_Voucher_Multiple_subreport1.
+	at net.sf.jasperreports.engine.query.JRJdbcQueryExecuter.createDatasource(JRJdbcQueryExecuter.java:367)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.createQueryDatasource(JRFillDataset.java:1286)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.initDatasource(JRFillDataset.java:736)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.setParameters(BaseReportFiller.java:465)
+	at net.sf.jasperreports.engine.fill.JRBaseFiller.fill(JRBaseFiller.java:591)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.fill(BaseReportFiller.java:416)
+	at net.sf.jasperreports.engine.fill.JRFillSubreport.fillSubreport(JRFillSubreport.java:826)
+	at net.sf.jasperreports.engine.fill.JRSubreportRunnable.run(JRSubreportRunnable.java:61)
+	at net.sf.jasperreports.engine.fill.AbstractThreadSubreportRunner.run(AbstractThreadSubreportRunner.java:221)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+caused by: org.postgresql.util.PSQLException: ERROR: column e.parentelementvalue_id does not exist
+  Position: 214; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at net.sf.jasperreports.engine.query.JRJdbcQueryExecuter.createDatasource(JRJdbcQueryExecuter.java:317)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.createQueryDatasource(JRFillDataset.java:1286)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.initDatasource(JRFillDataset.java:736)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.setParameters(BaseReportFiller.java:465)
+	at net.sf.jasperreports.engine.fill.JRBaseFiller.fill(JRBaseFiller.java:591)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.fill(BaseReportFiller.java:416)
+	at net.sf.jasperreports.engine.fill.JRFillSubreport.fillSubreport(JRFillSubreport.java:826)
+	at net.sf.jasperreports.engine.fill.JRSubreportRunnable.run(JRSubreportRunnable.java:61)
+	at net.sf.jasperreports.engine.fill.AbstractThreadSubreportRunner.run(AbstractThreadSubreportRunner.java:221)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+17:35:07.101-----------> Msg.getMsg: NOT found: ProcessError [306]
+17:35:07.102===========> ProcessUtil.startJavaProcess: org.adempiere.report.jasper.ReportStarter [306]
+net.sf.jasperreports.engine.JRRuntimeException: net.sf.jasperreports.engine.JRException: Error executing SQL statement for: Payment_Voucher_or_Receipt_Voucher_Multiple_subreport1.
+	at net.sf.jasperreports.engine.fill.JRFillSubreport.prepare(JRFillSubreport.java:969)
+	at net.sf.jasperreports.engine.fill.JRFillElementContainer.prepareElements(JRFillElementContainer.java:542)
+	at net.sf.jasperreports.engine.fill.JRFillBand.fill(JRFillBand.java:453)
+	at net.sf.jasperreports.engine.fill.JRFillBand.fill(JRFillBand.java:428)
+	at net.sf.jasperreports.engine.fill.JRVerticalFiller.fillColumnBand(JRVerticalFiller.java:2616)
+	at net.sf.jasperreports.engine.fill.JRVerticalFiller.fillGroupFooter(JRVerticalFiller.java:1036)
+	at net.sf.jasperreports.engine.fill.JRVerticalFiller.fillGroupFooters(JRVerticalFiller.java:930)
+	at net.sf.jasperreports.engine.fill.JRVerticalFiller.fillReportEnd(JRVerticalFiller.java:307)
+	at net.sf.jasperreports.engine.fill.JRVerticalFiller.fillReport(JRVerticalFiller.java:126)
+	at net.sf.jasperreports.engine.fill.JRBaseFiller.fill(JRBaseFiller.java:631)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.fill(BaseReportFiller.java:416)
+	at org.adempiere.report.jasper.ReportStarter.startProcess0(ReportStarter.java:469)
+	at org.adempiere.report.jasper.ReportStarter.startProcess(ReportStarter.java:206)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:245)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: net.sf.jasperreports.engine.JRException: Error executing SQL statement for: Payment_Voucher_or_Receipt_Voucher_Multiple_subreport1.
+	at net.sf.jasperreports.engine.query.JRJdbcQueryExecuter.createDatasource(JRJdbcQueryExecuter.java:367)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.createQueryDatasource(JRFillDataset.java:1286)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.initDatasource(JRFillDataset.java:736)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.setParameters(BaseReportFiller.java:465)
+	at net.sf.jasperreports.engine.fill.JRBaseFiller.fill(JRBaseFiller.java:591)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.fill(BaseReportFiller.java:416)
+	at net.sf.jasperreports.engine.fill.JRFillSubreport.fillSubreport(JRFillSubreport.java:826)
+	at net.sf.jasperreports.engine.fill.JRSubreportRunnable.run(JRSubreportRunnable.java:61)
+	at net.sf.jasperreports.engine.fill.AbstractThreadSubreportRunner.run(AbstractThreadSubreportRunner.java:221)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+caused by: org.postgresql.util.PSQLException: ERROR: column e.parentelementvalue_id does not exist
+  Position: 214; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at net.sf.jasperreports.engine.query.JRJdbcQueryExecuter.createDatasource(JRJdbcQueryExecuter.java:317)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.createQueryDatasource(JRFillDataset.java:1286)
+	at net.sf.jasperreports.engine.fill.JRFillDataset.initDatasource(JRFillDataset.java:736)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.setParameters(BaseReportFiller.java:465)
+	at net.sf.jasperreports.engine.fill.JRBaseFiller.fill(JRBaseFiller.java:591)
+	at net.sf.jasperreports.engine.fill.BaseReportFiller.fill(BaseReportFiller.java:416)
+	at net.sf.jasperreports.engine.fill.JRFillSubreport.fillSubreport(JRFillSubreport.java:826)
+	at net.sf.jasperreports.engine.fill.JRSubreportRunnable.run(JRSubreportRunnable.java:61)
+	at net.sf.jasperreports.engine.fill.AbstractThreadSubreportRunner.run(AbstractThreadSubreportRunner.java:221)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+18:25:42.595-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [397]
+18:25:43.109-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [393]
+18:25:43.621-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [397]
+18:35:23.451-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [397]
+18:35:23.959-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [393]
+18:35:24.471-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [166]
+
+*** 2025-12-17 08:32:32.367 idempiere Log (CLogFile) ***

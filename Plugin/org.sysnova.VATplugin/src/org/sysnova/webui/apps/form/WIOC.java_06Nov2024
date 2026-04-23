@@ -1,0 +1,1877 @@
+/******************************************************************************
+ * Product: Adempiere ERP & CRM Smart Business Solution                       *
+ * Copyright (C) 1999-2006 ComPiere, Inc. All Rights Reserved.                *
+ * This program is free software; you can redistribute it and/or modify it    *
+ * under the terms version 2 of the GNU General Public License as published   *
+ * by the Free Software Foundation. This program is distributed in the hope   *
+ * that it will be useful, but WITHOUT ANY WARRANTY; without even the implied *
+ * warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.           *
+ * See the GNU General Public License for more details.                       *
+ * You should have received a copy of the GNU General Public License along    *
+ * with this program; if not, write to the Free Software Foundation, Inc.,    *
+ * 59 Temple Place, Suite 330, Boston, MA 02111-1307 USA.                     *
+ * For the text or an alternative of this public license, you may reach us    *
+ * ComPiere, Inc., 2620 Augustine Dr. #245, Santa Clara, CA 95054, USA        *
+ * or via info@compiere.org or http://www.compiere.org/license.html           *
+ *****************************************************************************/
+
+/**
+ * WProductConversion 
+ * @author	Ayesha Siddika Suchi
+ * @date	May 30 , 2024
+*/
+
+package org.sysnova.webui.apps.form;
+
+import java.math.BigDecimal;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Timestamp;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.Map;
+import java.util.Properties;
+import java.util.Set;
+import java.util.Vector;
+import java.util.logging.Level;
+
+import org.adempiere.exceptions.DBException;
+import org.adempiere.util.Callback;
+import org.adempiere.webui.component.Button;
+import org.adempiere.webui.component.Checkbox;
+import org.adempiere.webui.component.ConfirmPanel;
+import org.adempiere.webui.component.Grid;
+import org.adempiere.webui.component.Label;
+import org.adempiere.webui.component.ListItem;
+import org.adempiere.webui.component.Listbox;
+import org.adempiere.webui.component.Panel;
+import org.adempiere.webui.component.Row;
+import org.adempiere.webui.component.Rows;
+import org.adempiere.webui.component.Textbox;
+import org.adempiere.webui.editor.WDateEditor;
+import org.adempiere.webui.editor.WNumberEditor;
+import org.adempiere.webui.editor.WSearchEditor;
+import org.adempiere.webui.editor.WTableDirEditor;
+import org.adempiere.webui.event.ValueChangeEvent;
+import org.adempiere.webui.event.ValueChangeListener;
+import org.adempiere.webui.panel.ADForm;
+import org.adempiere.webui.panel.CustomForm;
+import org.adempiere.webui.panel.IFormController;
+import org.adempiere.webui.session.SessionManager;
+import org.adempiere.webui.util.ZKUpdateUtil;
+import org.adempiere.webui.window.FDialog;
+import org.compiere.model.GridField;
+import org.compiere.model.GridFieldVO;
+import org.compiere.model.GridTab;
+import org.compiere.model.MAttributeInstance;
+import org.compiere.model.MAttributeSet;
+import org.compiere.model.MAttributeSetInstance;
+import org.compiere.model.MDocType;
+import org.compiere.model.MLookup;
+import org.compiere.model.MLookupFactory;
+import org.compiere.model.MPeriod;
+import org.compiere.model.MProduct;
+import org.compiere.model.MProduction;
+import org.compiere.model.MProductionLine;
+import org.compiere.model.MProductionPlan;
+import org.compiere.model.MRole;
+import org.compiere.util.CLogger;
+import org.compiere.util.DB;
+import org.compiere.util.DisplayType;
+import org.compiere.util.Env;
+import org.compiere.util.KeyNamePair;
+import org.compiere.util.Msg;
+import org.compiere.util.Trx;
+import org.sysnova.model.MProductExt;
+import org.sysnova.model.X_T_HSCode;
+import org.sysnova.model.X_T_IOC;
+import org.sysnova.model.X_T_IOCLine;
+import org.sysnova.model.MProductExt;
+import org.zkoss.zk.ui.event.Event;
+import org.zkoss.zk.ui.event.EventListener;
+import org.zkoss.zk.ui.event.Events;
+import org.zkoss.zk.ui.util.Clients;
+import org.zkoss.zul.Caption;
+import org.zkoss.zul.Groupbox;
+
+public class WIOC extends CustomViewFormFactory implements IFormController, EventListener<Event>, ValueChangeListener {
+
+	private static final long serialVersionUID = 1L;
+	/** Logger */
+	private static CLogger log = CLogger.getCLogger(WIOC.class);
+
+	private CustomForm form = new CustomForm();
+	int m_WindowNo = form.getWindowNo();
+	String versionNo = "v 1.3.3 2011/02/06"; // 06 Feb 11 12:30 PM
+
+	/** Optional Transaction */
+	private String m_trxName = null;
+	Properties ctx = Env.getCtx();
+	Trx trx = null;
+	private String info = "";
+	String trxName = "WProductConversion"; // 18 Nov 09
+	int statusID = 0; // 17 june 09
+	boolean isSave = false; // 12 July 09
+	boolean isEntered = false; // 29 July 09
+	String errorMsg = "";
+
+	Grid summaryLayout = new Grid();
+	Rows summaryRows = summaryLayout.newRows();
+	Row summaryRow = null;
+	private HashMap summaryMap = new HashMap();
+
+	private ConfirmPanel confirmPanel = new ConfirmPanel(true);
+
+	private Label orgLabel = new Label();
+	private WTableDirEditor orgField;
+	private int AD_Org_ID = 0;
+
+	private Label wareHouseLabel = new Label();
+	private Listbox wareHouseField = new Listbox();
+	private int ad_warehouse_id = 0;
+
+	private Label locatorLabel = new Label();
+	private Listbox locatorField = new Listbox();
+	private int M_Locator_ID = 0;
+	KeyNamePair[] locatorKeyNamePair;
+
+	private Label lblqty = new Label("Produce Qty");
+	private WNumberEditor qtyField = new WNumberEditor("qtyField", false, false, true, DisplayType.Quantity, "");
+	private BigDecimal ProduceQty = Env.ZERO;
+
+	private int tabNo = 0;
+	private int ad_Window_ID = 8418;
+	private int ad_Tab_ID = 0;
+	private GridTab m_mTab = null;
+	MAttributeInstance mAttributeInstance = null;
+	private int produce_M_AttributeSetInstance_ID = 0;
+
+	private Label descLabel = new Label();
+	private Textbox desc;
+
+	private ArrayList m_selectionList = new ArrayList();
+	private ArrayList<Integer> m_productList = new ArrayList<Integer>();
+	private ArrayList<String> m_attributesetInsFromList = new ArrayList<String>();
+	private ArrayList<String> m_AvlQtyList = new ArrayList<String>();
+	private ArrayList<Textbox> m_MovQtyList = new ArrayList<Textbox>();
+	///////////////////////////////////////////////////////////
+	// panel 1
+	private Groupbox grpSelectionPanel = new Groupbox();
+	Panel parameterPanel = new Panel();
+
+	// panel 2
+	private Groupbox grpSelectionPanel2 = new Groupbox();
+	Panel parameterPanel2 = new Panel();
+
+	private Groupbox grpSelectProd = new Groupbox();
+	Panel HeaderPanel = new Panel();
+	Grid entryPanelLayout = new Grid();
+	Rows productRows1 = entryPanelLayout.newRows();
+	Row productColRow1 = null;
+
+	Panel productListPanel = new Panel();
+	Grid productLayout = new Grid();
+	Rows productRows = productLayout.newRows();
+	Row productRow = null;
+	// panel 3
+	private Groupbox grpSelectionPanel3 = new Groupbox();
+	Panel parameterPanel3 = new Panel();
+
+	private Groupbox grpSelectProd2 = new Groupbox();
+	Panel productListPanel2 = new Panel();
+	Grid productLayout2 = new Grid();
+	Rows productRows2 = productLayout2.newRows();
+	Row productRow2 = null;
+
+	Panel HeaderPanel2 = new Panel();
+	Grid entryPanelLayout2 = new Grid();
+	Rows productRows3 = entryPanelLayout2.newRows();
+	Row productColRow3 = null;
+
+	private Label lblFinishedProduct = new Label("Finished Goods");
+	private WSearchEditor FinishedproductSearch = null;
+	private int Finished_M_Product_ID = 0;
+
+	private Label lblProductUnit = new Label("Unit");
+	private Label lblProductUnitVal = new Label("");
+	private int C_UOM_ID = 0;
+
+	private Label lblHSCode = new Label("HS Code");
+	private Label lblHSCodeVal = new Label("");
+	private int HS_Code_ID = 0;
+
+	private Label submissiondateLabel = new Label();
+	private WDateEditor submissiondateField = new WDateEditor();
+
+	private Label validFromdateLabel = new Label("Valid From");
+	private WDateEditor validFromdateField = new WDateEditor();
+
+	private Label bomLabel = new Label("BOM");
+	private Listbox bomField = new Listbox();
+	private int bom_ID = 0;
+
+	private Label lblConsumedProduct = new Label("Consumed Product");
+	private WSearchEditor ConsumedproductSearch = null;
+	private int Consumed_M_Product_ID = 0;
+
+	private Label lblConsumedProductUnit = new Label("Unit");
+	private Label lblConsumedProductUnitVal = new Label("");
+	private int ConsumedC_UOM_ID = 0;
+
+	private Label lblERPPrice = new Label("ERP Unit Price");
+	private WNumberEditor ERPPriceField = new WNumberEditor();
+
+	private Label lblUnitPrice = new Label("Unit Price");
+	private WNumberEditor UnitPriceField = new WNumberEditor();
+
+	private Label lblConsumptionQty = new Label("Consumption Qty");
+	private WNumberEditor ConsumptionQtyField = new WNumberEditor();
+
+	private Label lblWastageQty = new Label("Wastage Qty");
+	private WNumberEditor WastageQtyField = new WNumberEditor();
+
+	private Button addConsumeBtn = new Button("ADD");
+
+	private ArrayList ConsumedproductList = new ArrayList();
+
+	private Label lblValueAdditionProduct = new Label("Value Addition");
+	private WSearchEditor ValueAdditionproductSearch = null;
+	private int ValueAddition_M_Product_ID = 0;
+
+	private Label lblValueAdditionPercentAmount = new Label("Percent");
+	private WNumberEditor ValueAdditionAmountPercentField = new WNumberEditor();
+
+	private Label lblValueAdditionAmount = new Label("Amount");
+	private WNumberEditor ValueAdditionAmountField = new WNumberEditor();
+
+	private Button addValueAdditionBtn = new Button("ADD");
+
+	private ArrayList ValueAdditionproductList = new ArrayList();
+	int AD_Client_ID = Env.getAD_Client_ID(Env.getCtx());
+	private ArrayList m_selectionList1 = new ArrayList();
+
+	private ArrayList BOMproductList = new ArrayList();
+	int T_IOC_ID = 0;
+	///////////////////////////////////////////////////////////
+
+	public WIOC() {
+
+		log.info("");
+		Env.setContext(Env.getCtx(), m_WindowNo, "", "");
+		try {
+			confirmPanel = new ConfirmPanel(true);
+			dynParameter();
+			int StatusID = getStatusID();
+			System.out.println("StatusID::" + StatusID);
+			createMainPanel();
+			createSelectionPanel();
+			confirmPanel.addActionListener(Events.ON_CLICK, this);
+		} catch (Exception e) {
+			log.log(Level.SEVERE, "", e);
+		}
+	} // init
+
+	/**
+	 * Dispose
+	 */
+	public void dispose() {
+
+		if (m_selectionList != null)
+			m_selectionList.clear();
+		if (m_selectionList1 != null)
+			m_selectionList1.clear();
+
+		if (grpSelectProd != null)
+			grpSelectProd.getChildren().clear();
+		if (grpSelectProd2 != null)
+			grpSelectProd2.getChildren().clear();
+
+		ConsumedproductList.clear();
+		ValueAdditionproductList.clear();
+
+	} // dispose
+
+	/**
+	 * Initialize Parameter fields
+	 * 
+	 * @throws Exception if Lookups cannot be initialized
+	 */
+
+	private void dynParameter() throws Exception {
+		Properties ctx = Env.getCtx();
+		AD_Client_ID = Env.getAD_Client_ID(Env.getCtx());
+		// Date set to Login Date
+		// submissiondateField.setValue(Env.getContextAsDate(Env.getCtx(), "#Date"));
+		validFromdateField.setValue(Env.getContextAsDate(Env.getCtx(), "#Date"));
+		AD_Org_ID = Env.getAD_Org_ID(Env.getCtx());
+
+		MLookup orgL = MLookupFactory.get(Env.getCtx(), m_WindowNo, 0, 2163, DisplayType.TableDir);
+		orgField = new WTableDirEditor("AD_Org_ID", false, false, true, orgL);
+		orgField.addValueChangeListener(this);
+
+		int AD_Column_ID = 1402;
+		MLookup lookupProduct = MLookupFactory.get(Env.getCtx(), m_WindowNo, 0, AD_Column_ID, DisplayType.Search);
+		FinishedproductSearch = new WSearchEditor("M_Product_ID", true, false, true, lookupProduct);
+		FinishedproductSearch.addValueChangeListener(this);
+
+		ConsumedproductSearch = new WSearchEditor("M_Product_ID", true, false, true, lookupProduct);
+		ConsumedproductSearch.addValueChangeListener(this);
+
+		String ValidationCode = " M_Product.isActive = 'Y' and M_Product.producttype in  ('E','S') ";
+		MLookup servicePL = MLookupFactory.get(Env.getCtx(), m_WindowNo, AD_Column_ID, DisplayType.Table,
+				Env.getLanguage(Env.getCtx()), "M_Product_ID", 0, false, ValidationCode);
+		ValueAdditionproductSearch = new WSearchEditor("M_Product_ID", true, false, true, servicePL);
+		ValueAdditionproductSearch.addValueChangeListener(this);
+
+	} // dynParameter
+
+	/**************************************************************************
+	 * Create Selection Panel
+	 */
+
+	private void createSelectionPanel() {
+		orgLabel.setValue("BIN"); // 17 June 09
+		orgLabel.setTooltiptext(versionNo); // 04 Aug 09
+		submissiondateLabel.setText("Submission Date");
+
+		Caption caption = new Caption("Finished Goods"); // 01 Aug 09
+
+		Rows rows = null;
+		Row row1 = null;
+		Grid parameterLayout = new Grid();
+
+		grpSelectionPanel.appendChild(parameterPanel);
+		parameterPanel.appendChild(parameterLayout);
+
+		rows = parameterLayout.newRows();
+
+		row1 = rows.newRow();
+		row1.setStyle("background-color:#F6F5F2");
+
+		row1.appendCellChild(orgLabel, 1);
+		row1.appendCellChild(orgField.getComponent(), 3);
+		orgField.setValue("" + AD_Org_ID);
+
+		row1.appendCellChild(lblFinishedProduct, 1);
+		row1.appendCellChild(FinishedproductSearch.getComponent(), 3);
+
+		row1.appendCellChild(lblProductUnit, 1);
+		row1.appendCellChild(lblProductUnitVal, 3);
+
+		row1.appendCellChild(lblHSCode, 1);
+		row1.appendCellChild(lblHSCodeVal, 4);
+
+		row1 = rows.newRow();
+		row1.setStyle("background-color:#F6F5F2");
+
+		KeyNamePair[] bomKeyNamePair = getBOM(Finished_M_Product_ID);
+		bomField.setRows(1);
+		bomField.setMold("select");
+		for (int i = 0; i < bomKeyNamePair.length; i++) {
+			bomField.appendItem(bomKeyNamePair[i].getName(), bomKeyNamePair[i]);
+		}
+		bomLabel.setStyle("font-weight: bold;color:#666699");
+		row1.appendCellChild(bomLabel, 1);
+		row1.appendCellChild(bomField, 3);
+		bomField.addEventListener(Events.ON_SELECT, this);
+		ZKUpdateUtil.setWidth(bomField, "100%");
+
+		row1.appendCellChild(validFromdateLabel, 1);
+		row1.appendCellChild(validFromdateField.getComponent(), 3);
+
+		row1.appendCellChild(submissiondateLabel, 1);
+		row1.appendCellChild(submissiondateField.getComponent(), 3);
+
+		row1.appendCellChild(new Label(), 5);
+
+		grpSelectionPanel.appendChild(caption);
+		// Enabled in ActionPerformed
+		confirmPanel.setEnabled("Ok", false);
+
+		ZKUpdateUtil.setWidth(orgField.getComponent(), "100%");
+		ZKUpdateUtil.setWidth(wareHouseField, "100%");
+		ZKUpdateUtil.setWidth(locatorField, "100%");
+		ZKUpdateUtil.setWidth(FinishedproductSearch.getComponent(), "100%");
+		ZKUpdateUtil.setWidth(qtyField.getComponent(), "80%");
+		ZKUpdateUtil.setWidth(lblHSCodeVal, "100%");
+
+		orgLabel.setStyle("font-weight:bold");
+		validFromdateLabel.setStyle("font-weight:bold");
+		lblFinishedProduct.setStyle("font-weight:bold");
+		lblHSCode.setStyle("font-weight:bold");
+		bomLabel.setStyle("font-weight:bold");
+		submissiondateLabel.setStyle("font-weight:bold");
+		lblProductUnit.setStyle("font-weight:bold");
+		lblHSCodeVal.setStyle("font-size:10px");
+
+		// 2
+		rows = null;
+		row1 = null;
+		Grid parameterLayout2 = new Grid();
+
+		grpSelectionPanel2.appendChild(parameterPanel2);
+		parameterPanel2.appendChild(parameterLayout2);
+		caption = new Caption("Consumed Selection"); // 01 Aug 09
+		grpSelectionPanel2.appendChild(caption);
+
+		rows = parameterLayout2.newRows();
+
+		row1 = rows.newRow();
+		row1.setStyle("background-color:#FFFBF5");
+
+		row1.appendCellChild(lblConsumedProduct, 2);
+		row1.appendCellChild(ConsumedproductSearch.getComponent(), 3);
+
+		row1.appendCellChild(lblConsumedProductUnit, 1);
+		row1.appendCellChild(lblConsumedProductUnitVal, 3);
+
+		row1.appendCellChild(lblERPPrice, 1);
+		row1.appendCellChild(ERPPriceField.getComponent(), 3);
+
+		row1.appendCellChild(lblUnitPrice, 1);
+		row1.appendCellChild(UnitPriceField.getComponent(), 3);
+
+		row1 = rows.newRow();
+		row1.setStyle("background-color:#FFFBF5");
+
+		row1.appendCellChild(lblConsumptionQty, 2);
+		row1.appendCellChild(ConsumptionQtyField.getComponent(), 3);
+
+		row1.appendCellChild(lblWastageQty, 1);
+		row1.appendCellChild(WastageQtyField.getComponent(), 3);
+
+		row1.appendCellChild(addConsumeBtn, 2);
+		addConsumeBtn.addActionListener(this);
+
+		row1.appendCellChild(new Label(), 6);
+
+		lblConsumedProduct.setStyle("font-weight:bold");
+		lblConsumedProductUnit.setStyle("font-weight:bold");
+		lblERPPrice.setStyle("font-weight:bold");
+		lblUnitPrice.setStyle("font-weight:bold");
+		bomLabel.setStyle("font-weight:bold");
+		lblConsumptionQty.setStyle("font-weight:bold");
+		lblWastageQty.setStyle("font-weight:bold");
+
+		// 3
+		rows = null;
+		row1 = null;
+		Grid parameterLayout3 = new Grid();
+
+		grpSelectionPanel3.appendChild(parameterPanel3);
+		parameterPanel3.appendChild(parameterLayout3);
+		caption = new Caption("Value Addition Expenses");
+		grpSelectionPanel3.appendChild(caption);
+
+		rows = parameterLayout3.newRows();
+
+		row1 = rows.newRow();
+		row1.setStyle("background-color:#FEFCF3");
+
+		row1.appendCellChild(lblValueAdditionProduct, 2);
+		row1.appendCellChild(ValueAdditionproductSearch.getComponent(), 3);
+
+		row1.appendCellChild(lblValueAdditionPercentAmount, 1);
+		row1.appendCellChild(ValueAdditionAmountPercentField.getComponent(), 2);
+		ValueAdditionAmountPercentField.addValueChangeListener(this);
+
+		row1.appendCellChild(lblValueAdditionAmount, 1);
+		row1.appendCellChild(ValueAdditionAmountField.getComponent(), 2);
+
+		row1.appendCellChild(addValueAdditionBtn, 2);
+		addValueAdditionBtn.addActionListener(this);
+
+		lblValueAdditionProduct.setStyle("font-weight:bold");
+		lblValueAdditionPercentAmount.setStyle("font-weight:bold");
+		lblValueAdditionAmount.setStyle("font-weight:bold");
+
+	} // createSelectionPanel
+
+	private KeyNamePair[] getBOM(int produce_M_Product_ID) {
+
+		int AD_Client_ID = Env.getAD_Client_ID(Env.getCtx());
+		String sql = "select ppb.pp_product_bom_id,ppb.name from pp_product_bom ppb " + "	where AD_Client_ID = "
+				+ AD_Client_ID + " and ppb.m_product_id = " + produce_M_Product_ID;
+		return DB.getKeyNamePairs(sql, true);
+
+	}
+
+	/**
+	 * Get Array of getWareHouses
+	 * 
+	 * @return wareHouses
+	 */
+	private KeyNamePair[] getWareHouses(String orgId) {
+		String sql = "" + "SELECT M_Warehouse_ID,Value FROM  M_Warehouse WHERE  AD_Org_ID=" + orgId
+				+ " and isActive ='Y' ORDER BY Value";
+		return DB.getKeyNamePairs(
+				MRole.getDefault().addAccessSQL(sql, "M_Warehouse", MRole.SQL_NOTQUALIFIED, MRole.SQL_RO), true);
+	} // getWareHouses
+
+	/**
+	 * Get Array of getLocators
+	 * 
+	 * @return locators
+	 */
+	private KeyNamePair[] getLocators(String wareHouseId) {
+
+		String sql = "SELECT  M_Locator_ID,Value "
+				+ "  ,regexp_replace(Value, '\\d', '', 'g') AS string_without_numbers "
+				+ "  ,COALESCE(matched_number::int, 0) AS extracted_number " + "FROM  " + "  M_Locator t   "
+				+ " LEFT JOIN LATERAL (  SELECT (regexp_matches(t.value, '\\d+'))[1] AS matched_number "
+				+ " ) subquery ON true WHERE  t.M_Warehouse_ID =  " + wareHouseId
+				+ "    AND t.isintransit = 'N' order by string_without_numbers,matched_number::int";
+
+		return DB.getKeyNamePairs(sql, true);
+	} // getWareHouses
+
+	/**************************************************************************
+	 * Create Main Panel. Called when changing Product
+	 */
+
+	private void createMainPanel() {
+		// log.config(": " + m_product);
+		// System.out.println("createmainpanel()");
+		form.getChildren().clear();
+
+		m_selectionList.clear();
+		m_productList.clear();
+		m_AvlQtyList.clear();
+		m_attributesetInsFromList.clear();
+		m_MovQtyList.clear();
+		summaryMap.clear();
+
+		form.appendChild(grpSelectionPanel);
+		form.appendChild(grpSelectionPanel2);
+		form.appendChild(grpSelectProd);
+		form.appendChild(grpSelectionPanel3);
+		form.appendChild(grpSelectProd2);
+		form.appendChild(confirmPanel);
+		form.setBorder("normal");
+
+		Caption title = new Caption(Msg.getMsg(Env.getCtx(), "Products In Location"));
+		grpSelectProd.getChildren().clear();
+		// grpSelectProd.appendChild(title);
+
+		grpSelectionPanel
+				.setStyle("background-color: #f0eeff;height:20%;top:0%; width:99%;position:absolute; overflow:auto");
+		grpSelectionPanel2
+				.setStyle("background-color: #f0eeff;height:20%;top:20%; width:99%;position:absolute; overflow:auto");
+		grpSelectProd
+				.setStyle("background-color: #f0eeff;height:20%;top:40%; width:99%;position:absolute; overflow:auto");
+		grpSelectionPanel3
+				.setStyle("background-color: #f0eeff;height:15%;top:60%; width:99%;position:absolute; overflow:auto");
+		grpSelectProd2
+				.setStyle("background-color: #f0eeff;height:20%;top:75%;width:99%;position:absolute; overflow:auto");
+		confirmPanel.setStyle(
+				"background-color: #f0eeff;height:1%; width:100%;top:95%; position:absolute; right:2%;overflow:auto");
+
+		confirmPanel.setEnabled("Ok", true);
+	} // createMainPanel
+
+	public void addConsumedProductLines() {
+
+		if (productRows != null) {
+			productRows.getChildren().clear();
+		}
+
+		if (productRow != null) {
+			productRow.getChildren().clear();
+		}
+
+		if (productListPanel != null) {
+			productListPanel.getChildren().clear();
+		}
+
+		if (productRows1 != null) {
+			productRows1.getChildren().clear();
+		}
+		if (productColRow1 != null) {
+			productColRow1.getChildren().clear();
+		}
+
+		m_selectionList.clear();
+
+		if (ConsumedproductList != null && ConsumedproductList.size() > 0) {
+			productColRow1 = productRows1.newRow();
+			productColRow1.setStyle(
+					"background-color: #c6efeb;color:#800000; font-weight:bold;height:20px;border-bottom:none");
+
+			Label t = new Label("Select");
+			productColRow1.appendCellChild(t, 1);
+			t.setStyle("font-weight: bold;color:#666699");
+
+			t = new Label("Code");
+			productColRow1.appendCellChild(t, 2);
+			t.setStyle("font-weight: bold;color:#666699");
+
+			t = new Label("Name");
+			productColRow1.appendCellChild(t, 4);
+			t.setStyle("font-weight: bold;color:#666699");
+
+			t = new Label("UOM");
+			productColRow1.appendCellChild(t, 2);
+			t.setStyle("font-weight: bold;color:#666699");
+
+			t = new Label("ERP Price");
+			productColRow1.appendCellChild(t, 2);
+			t.setStyle("font-weight: bold;color:#666699");
+
+			t = new Label("Unit Price");
+			productColRow1.appendCellChild(t, 2);
+			t.setStyle("font-weight: bold;color:#666699");
+
+			t = new Label("Consumption Qty");
+			productColRow1.appendCellChild(t, 2);
+			t.setStyle("font-weight: bold;color:#666699");
+
+			t = new Label("Wastage Qty");
+			productColRow1.appendCellChild(t, 2);
+			t.setStyle("font-weight: bold;color:#666699");
+
+			t = new Label("Total Qty");
+			productColRow1.appendCellChild(t, 2);
+			t.setStyle("font-weight: bold;color:#666699");
+
+			t = new Label("Total Amount");
+			productColRow1.appendCellChild(t, 2);
+			t.setStyle("font-weight: bold;color:#666699");
+
+			// ========for extra panel
+			HeaderPanel.appendChild(entryPanelLayout);
+			HeaderPanel.setStyle("height:32px;width:99.5%;");
+			grpSelectProd.appendChild(HeaderPanel);
+			// end
+
+			grpSelectProd.appendChild(productListPanel);
+			productListPanel.setStyle("height:68%; width:100%; overflow:auto");
+			productListPanel.appendChild(productLayout);
+
+			BigDecimal total_AvlQty = Env.ZERO;
+			for (int i = 0; i < ConsumedproductList.size(); i++) {
+				Vector productLine = (Vector) ConsumedproductList.get(i);
+				addProductConsumedLine(productLine, i);
+			}
+		}
+	} // addBOMLines
+
+	private void addProductConsumedLine(Vector productLine, int i) {
+		//
+		int M_Product_ID = (Integer) productLine.get(0);
+		MProduct mp = new MProduct(Env.getCtx(), M_Product_ID, null);
+
+		int uom_ID = (Integer) productLine.get(1);
+		WNumberEditor ERPPriceFieldline = (WNumberEditor) productLine.get(2);
+		WNumberEditor UnitPriceFieldline = (WNumberEditor) productLine.get(3);
+		WNumberEditor ConsumptionQtyFieldline = (WNumberEditor) productLine.get(4);
+		WNumberEditor WastageQtyFieldline = (WNumberEditor) productLine.get(5);
+		WNumberEditor totalQtyField = (WNumberEditor) productLine.get(6);
+		WNumberEditor totalAmtField = (WNumberEditor) productLine.get(7);
+
+		productRow = productRows.newRow();
+		if (i % 2 == 0)
+			productRow.setStyle("border-width:0.1px;background:#F0F8FF");
+		else
+			productRow.setStyle("border-width:0.1px;background: #F5F5F5");
+
+		// select
+		Checkbox cb = new Checkbox();
+		cb.setSelected(true);
+		cb.setEnabled(true);
+		cb.addActionListener(this);
+		m_selectionList.add(cb);
+		productRow.appendCellChild(cb, 1);
+
+		Label t = new Label(mp.getValue());
+		t.setTooltiptext(mp.getName());
+		productRow.appendCellChild(t, 2);
+
+		// add product Name
+		t = new Label(mp.getName());
+		t.setTooltiptext(mp.getName());
+		productRow.appendCellChild(t, 4);
+
+		t = new Label(mp.getUOMSymbol());
+		productRow.appendCellChild(t, 2);
+
+		productRow.appendCellChild(ERPPriceFieldline.getComponent(), 2);
+		ERPPriceFieldline.addValueChangeListener(this);
+
+		productRow.appendCellChild(UnitPriceFieldline.getComponent(), 2);
+		UnitPriceFieldline.addValueChangeListener(this);
+
+		productRow.appendCellChild(ConsumptionQtyFieldline.getComponent(), 2);
+		ConsumptionQtyFieldline.addValueChangeListener(this);
+
+		productRow.appendCellChild(WastageQtyFieldline.getComponent(), 2);
+		WastageQtyFieldline.addValueChangeListener(this);
+
+		productRow.appendCellChild(totalQtyField.getComponent(), 2);
+		totalQtyField.addValueChangeListener(this);
+
+		productRow.appendCellChild(totalAmtField.getComponent(), 2);
+		totalAmtField.addValueChangeListener(this);
+
+	}
+
+	public void addValueAdditionproductLines() {
+
+		if (productRows2 != null) {
+			productRows2.getChildren().clear();
+		}
+
+		if (productRow2 != null) {
+			productRow2.getChildren().clear();
+		}
+
+		if (productListPanel2 != null) {
+			productListPanel2.getChildren().clear();
+		}
+
+		if (productRows3 != null) {
+			productRows3.getChildren().clear();
+		}
+		if (productColRow3 != null) {
+			productColRow3.getChildren().clear();
+		}
+
+		if (ValueAdditionproductList != null && ValueAdditionproductList.size() > 0) {
+			productColRow3 = productRows3.newRow();
+			productColRow3.setStyle(
+					"background-color: #c6efeb;color:#800000; font-weight:bold;height:20px;border-bottom:none");
+
+			Label t = new Label("Select");
+			productColRow3.appendCellChild(t, 1);
+			t.setStyle("font-weight: bold;color:#666699");
+
+			t = new Label("Code");
+			productColRow3.appendCellChild(t, 2);
+			t.setStyle("font-weight: bold;color:#666699");
+
+			t = new Label("Name");
+			productColRow3.appendCellChild(t, 4);
+			t.setStyle("font-weight: bold;color:#666699");
+
+			t = new Label("UOM");
+			// productColRow1.appendCellChild(t, 2);
+			t.setStyle("font-weight: bold;color:#666699");
+
+			t = new Label("Amount");
+			productColRow3.appendCellChild(t, 2);
+			t.setStyle("font-weight: bold;color:#666699");
+
+			// ========for extra panel
+			HeaderPanel2.appendChild(entryPanelLayout2);
+			HeaderPanel2.setStyle("height:32px;width:99.5%;");
+			grpSelectProd2.appendChild(HeaderPanel2);
+			// end
+
+			grpSelectProd2.appendChild(productListPanel2);
+			productListPanel2.setStyle("height:68%; width:100%; overflow:auto");
+			productListPanel2.appendChild(productLayout2);
+
+			BigDecimal total_AvlQty = Env.ZERO;
+			for (int i = 0; i < ValueAdditionproductList.size(); i++) {
+				Vector productLine = (Vector) ValueAdditionproductList.get(i);
+				addProductValueAdditionLine(productLine, i);
+			}
+		}
+	} // addBOMLines
+
+	private void addProductValueAdditionLine(Vector productLine, int i) {
+
+		//
+		int M_Product_ID = (Integer) productLine.get(0);
+		MProduct mp = new MProduct(Env.getCtx(), M_Product_ID, null);
+		WNumberEditor ValueAdditionAmountPercentFieldline = (WNumberEditor) productLine.get(1);
+		WNumberEditor ValueAdditionPriceFieldline = (WNumberEditor) productLine.get(2);
+
+		productRow2 = productRows2.newRow();
+		if (i % 2 == 0)
+			productRow2.setStyle("border-width:0.1px;background:#F0F8FF");
+		else
+			productRow2.setStyle("border-width:0.1px;background: #F5F5F5");
+
+		// select
+		Checkbox cb = new Checkbox();
+		cb.setSelected(true);
+		cb.setEnabled(true);
+		cb.addActionListener(this);
+		m_selectionList1.add(cb);
+		productRow2.appendCellChild(cb, 1);
+
+		Label t = new Label(mp.getValue());
+		t.setTooltiptext(mp.getName());
+		productRow2.appendCellChild(t, 2);
+
+		// add product Name
+		t = new Label(mp.getName());
+		t.setTooltiptext(mp.getName());
+		productRow2.appendCellChild(t, 4);
+
+		t = new Label(mp.getUOMSymbol());
+		// productRow.appendCellChild(t, 2);
+
+		productRow2.appendCellChild(ValueAdditionPriceFieldline.getComponent(), 2);
+
+	}
+
+	public ArrayList getProductListWithAttribute(int AD_Org_ID, int M_Locator_ID) {
+
+		ArrayList data = new ArrayList();
+		StringBuffer sql = new StringBuffer("");
+		int AD_Client_ID = Env.getAD_Client_ID(Env.getCtx());
+		sql = new StringBuffer("");
+
+		sql.append(""
+				// -- Product
+				+ " SELECT s.M_Product_ID,p.Value,p.Name," // 1,2,3
+				// -- Locator
+				+ " s.M_Locator_ID, " // 4
+				// -- Storage
+				+ " (coalesce(s.qtyonhand,0)) AS QtyAvailable," // 5
+				// -- Instance
+				+ " s.M_AttributeSetInstance_ID, asi.M_AttributeSet_ID,asi.description" // 6,7,8
+				+ " FROM M_StorageOnhand s" + " INNER JOIN M_Locator l ON (s.M_Locator_ID=l.M_Locator_ID)"
+				+ " INNER JOIN M_Product p ON (s.M_Product_ID=p.M_Product_ID)"
+				+ " Left JOIN C_UOM u ON (u.C_UOM_ID=p.C_UOM_ID) "
+				+ " JOIN M_AttributeSetInstance asi ON (s.M_AttributeSetInstance_ID=asi.M_AttributeSetInstance_ID) " +
+				// get data by organization and location
+				" WHERE s.AD_Org_ID=" + AD_Org_ID + " AND s.M_Locator_ID=" + M_Locator_ID + " AND s.AD_Client_ID="
+				+ AD_Client_ID + " AND coalesce(p.m_attributeset_ID,0)>1 and s.M_AttributeSetInstance_ID > 0 "
+				+ " AND  (s.QtyOnHand) <> 0 " + " order by p.Value, s.M_AttributeSetInstance_ID desc" + "");
+
+		try {
+			PreparedStatement pstmt = DB.prepareStatement(sql.toString(), null);
+			ResultSet rs = pstmt.executeQuery();
+			int count = 0;
+			while (rs.next()) {
+
+				Vector<Object> line = new Vector<Object>();
+				line.add(new Boolean(false)); // line0-Selection===================0
+				KeyNamePair pp = new KeyNamePair(rs.getInt(1), rs.getString(2));// --product id,name
+				line.add(pp); // ===========line1[product key pair]
+				line.add(rs.getString(8)); // 2-attrib from //=================line2[attrib set from]
+				line.add(rs.getString(5)); // 3-Qty available //================line3[available qty]
+				line.add(rs.getString(6)); // =================line4[attrib set from id]
+				data.add(line);
+
+				count++;
+				// if(count==300)
+				// break;
+			}
+			rs.close();
+			pstmt.close();
+		} catch (SQLException e) {
+			log.log(Level.SEVERE, sql.toString(), e);
+		}
+		return data;
+	}
+
+	/**
+	 * Add ProductLine to this. Calls addProductLines if added product
+	 * 
+	 * @param i
+	 * 
+	 * @param Vector ProductLine
+	 * 
+	 */
+	private void addProductLine(Vector productLine, int i) {
+
+		int productId = 0;
+		String attributesetInstanceFrom = "";
+		String availableQty = "";
+		String attributesetInstanceFromId = "";
+		KeyNamePair pp = (KeyNamePair) productLine.get(1);
+		productId = pp.getKey();
+		MProduct product = new MProduct(Env.getCtx(), productId, null);
+
+		attributesetInstanceFrom = (String) productLine.get(2);
+		availableQty = (String) productLine.get(3);
+		attributesetInstanceFromId = (String) productLine.get(4);
+
+		MAttributeSet mAttributeSet = product.getAttributeSet();
+		if (mAttributeSet != null) {
+			mAttributeInstance = new MAttributeInstance(ctx, 0, null);
+			mAttributeInstance.setM_AttributeSetInstance_ID(product.getM_AttributeSetInstance_ID());
+		}
+
+		if (product == null)
+			return;
+
+		addDisplay(product, attributesetInstanceFrom, attributesetInstanceFromId, availableQty, mAttributeInstance, i);
+	} // addProductLine
+
+	/**
+	 * Add Line to Display
+	 * 
+	 * @param i
+	 * 
+	 * @param parentM_Product_ID parent product
+	 * @param M_Product_ID       product
+	 * @param bomType            bom type
+	 * @param name               name
+	 * @param lineQty            qty
+	 */
+
+	private void addDisplay(MProduct product, String attributesetInstanceFrom, String attributesetInstanceFromId,
+			String availableQty, MAttributeInstance mAttributeInstance, int i) {
+
+		productRow = productRows.newRow();
+		if (i % 2 == 0)
+			productRow.setStyle("border-width:0.1px;background:#F0F8FF");
+		else
+			productRow.setStyle("border-width:0.1px;background: #F5F5F5");
+
+		// select
+		boolean selected = true;
+		String title = "";
+		Checkbox cb = new Checkbox();
+		cb.setSelected(false);
+		cb.setEnabled(true);
+		cb.addActionListener(this);
+		m_selectionList.add(cb);
+		productRow.appendCellChild(cb, 1);
+
+		// Add to List & display
+		int M_Product_ID = product.get_ID();
+		String productName = product.getName();
+		m_productList.add(new Integer(M_Product_ID));
+
+		Label label = new Label(product.getValue());
+		label.setTooltiptext(product.getName());
+		productRow.appendCellChild(label, 2);
+
+		// add product Name
+		label = new Label(product.getName());
+		label.setTooltiptext(product.getName());
+		productRow.appendCellChild(label, 4);
+
+		Label label1 = new Label(product.getUOMSymbol());
+		productRow.appendCellChild(label1, 2);
+
+		Label labelAttributesetInstanceFrom = new Label(attributesetInstanceFrom);
+		productRow.appendCellChild(labelAttributesetInstanceFrom, 3);
+		labelAttributesetInstanceFrom.setTooltiptext("" + attributesetInstanceFromId); // 20 Apr 10
+		m_attributesetInsFromList.add(attributesetInstanceFromId);
+
+		Label labelAvailableQty = new Label(availableQty);
+		productRow.appendCellChild(labelAvailableQty, 2);
+		m_AvlQtyList.add(availableQty);
+
+		// add mov qty
+		Textbox movQty = new Textbox();
+		movQty.setValue("0");
+		movQty.setWidth("70px");
+		movQty.setEnabled(selected);
+		productRow.appendCellChild(movQty, 2);
+		m_MovQtyList.add(movQty);
+
+		BigDecimal a = new BigDecimal(availableQty);
+		if (a.signum() != 1) {
+			cb.setEnabled(false);
+			movQty.setEnabled(false);
+		}
+
+		// 14 Oct 09
+		Vector v = new Vector();
+		BigDecimal sumQty = Env.ZERO;
+		BigDecimal qty2 = new BigDecimal(availableQty);
+		if (summaryMap.containsKey("" + M_Product_ID)) {
+			v = (Vector) summaryMap.get("" + M_Product_ID);
+			BigDecimal qty1 = Env.ZERO;
+			qty1 = (BigDecimal) v.get(1);
+			sumQty = qty1.add(qty2);
+			v.set(1, sumQty);
+		} else {
+			sumQty = qty2;
+			v.add(0, product.getValue());
+			v.add(1, sumQty);
+			summaryMap.put("" + M_Product_ID, v);
+		}
+	} // addDisplay
+
+	/**************************************************************************
+	 * Action Listener
+	 * 
+	 * @param e event
+	 */
+	public void onEvent(Event e) throws Exception {
+		log.config(e.getName());
+		Object source = e.getTarget();
+		Object orgFieldValue = orgField.getValue();
+
+		if (source instanceof Checkbox) {
+			cmd_selection(source);
+			enableOK();
+		} else if (source == addConsumeBtn) {
+			// create ConsumedProductLines
+			addConsumedProductLinesinList();
+			addConsumedProductLines();
+			updateConsumeQtyandPrice();
+			enableOK();
+		} else if (source == addValueAdditionBtn) {
+			addValueAdditionproductLinesinList();
+			addValueAdditionproductLines();
+			updateValueAdditionQtyandPrice();
+			enableOK();
+		} else if (source == bomField) {
+			bom_ID = 0;
+			ListItem listitemLocator = bomField.getSelectedItem();
+			Object locatorFieldvalue = null;
+			KeyNamePair locatorFieldKeyNamePair = null;
+			if (listitemLocator != null) {
+				locatorFieldKeyNamePair = (KeyNamePair) listitemLocator.getValue();
+				locatorFieldvalue = locatorFieldKeyNamePair.getKey();
+				bom_ID = Integer.valueOf(locatorFieldvalue + "").intValue();
+			}
+			// check existing record in custom table
+			addConsumeAndValueExpensesFromBOM();
+			addConsumedProductLines();
+			updateConsumeQtyandPrice();
+			addValueAdditionproductLines();
+			updateValueAdditionQtyandPrice();
+			enableOK();
+		}
+		// OK
+		else if (confirmPanel.getButton("Ok").equals(e.getTarget())) {
+			if (isEntered) {
+				return;
+			} else {
+				isEntered = true;
+			}
+			isCheck();
+		} else if (confirmPanel.getButton("Cancel").equals(e.getTarget())) {
+			SessionManager.getAppDesktop().closeActiveWindow();
+		} else {
+			if ((orgFieldValue != null && orgFieldValue.toString().length() > 0)) {
+				createMainPanel();
+				enableOK();
+			}
+		}
+	} // actionPerformed
+
+	private void updateValueAdditionQtyandPrice() {
+
+		BigDecimal ValueAdditionPrice = Env.ZERO;
+
+		for (int i = 0; i < ValueAdditionproductList.size(); i++) {
+			Vector productLine = (Vector) ValueAdditionproductList.get(i);
+
+			WNumberEditor ValueAdditionAmountPercentFieldline = (WNumberEditor) productLine.get(1);
+			WNumberEditor ValueAdditionPriceFieldline = (WNumberEditor) productLine.get(2);
+			ValueAdditionPrice = (BigDecimal) ValueAdditionPriceFieldline.getValue();
+		}
+	}
+
+	private void addValueAdditionproductLinesinList() {
+		if (ValueAddition_M_Product_ID > 0) {
+			WNumberEditor ValueAdditionPriceFieldline = new WNumberEditor();
+			ValueAdditionPriceFieldline.setValue(ValueAdditionAmountField.getValue());
+
+			WNumberEditor ValueAdditionAmountPercentFieldline = new WNumberEditor();
+			ValueAdditionAmountPercentFieldline.setValue(ValueAdditionAmountPercentField.getValue());
+			
+			String sql = "select coalesce (mc.currentcostprice,0)+coalesce(mc.currentcostpricell ,0) from m_cost mc"
+					+ " where m_product_id = " + ValueAddition_M_Product_ID
+					+ " and m_costelement_id = 1000001 and mc.ad_client_id =  " + AD_Client_ID
+					+ " and mc.ad_org_id = " + AD_Org_ID;
+			BigDecimal erpPrice = DB.getSQLValueBD(null, sql, new Object[0]);
+
+			Vector line = new Vector();
+			line.add(ValueAddition_M_Product_ID);
+			line.add(ValueAdditionAmountPercentFieldline);
+			line.add(ValueAdditionPriceFieldline);
+			line.add(0); //lineID 3
+			line.add(erpPrice); //erpPrice 4
+			ValueAdditionproductList.add(line);
+		}
+		// clear
+		ValueAdditionproductSearch.setValue(null);
+		ValueAddition_M_Product_ID = 0;
+		ValueAdditionAmountPercentField.setValue(null);
+		ValueAdditionAmountField.setValue(null);
+	}
+
+	private void updateConsumeQtyandPrice() {
+		BigDecimal totalQty = Env.ZERO;
+		BigDecimal totalAmt = Env.ZERO;
+		BigDecimal ERPPrice = Env.ZERO;
+		BigDecimal UnitPrice = Env.ZERO;
+		BigDecimal ConsumptionQty = Env.ZERO;
+		BigDecimal WastageQty = Env.ZERO;
+
+		for (int i = 0; i < ConsumedproductList.size(); i++) {
+			Vector productLine = (Vector) ConsumedproductList.get(i);
+			WNumberEditor ERPPriceFieldline = (WNumberEditor) productLine.get(2);
+			WNumberEditor UnitPriceFieldline = (WNumberEditor) productLine.get(3);
+			WNumberEditor ConsumptionQtyFieldline = (WNumberEditor) productLine.get(4);
+			WNumberEditor WastageQtyFieldline = (WNumberEditor) productLine.get(5);
+			WNumberEditor totalQtyField = (WNumberEditor) productLine.get(6);
+			WNumberEditor totalAmtField = (WNumberEditor) productLine.get(7);
+
+			ERPPrice = (BigDecimal) ERPPriceFieldline.getValue();
+			UnitPrice = (BigDecimal) UnitPriceFieldline.getValue();
+			ConsumptionQty = (BigDecimal) ConsumptionQtyFieldline.getValue();
+			WastageQty = (BigDecimal) WastageQtyFieldline.getValue();
+
+			totalQty = ConsumptionQty.add(WastageQty);
+			totalAmt = totalQty.multiply(UnitPrice);
+
+			totalQtyField.setValue(totalQty);
+			totalAmtField.setValue(totalAmt);
+		}
+
+	}
+
+	private void addConsumedProductLinesinList() {
+
+		if (Consumed_M_Product_ID > 0) {
+			WNumberEditor ERPPriceFieldline = new WNumberEditor();
+			WNumberEditor UnitPriceFieldline = new WNumberEditor();
+			WNumberEditor ConsumptionQtyFieldline = new WNumberEditor();
+			WNumberEditor WastageQtyFieldline = new WNumberEditor();
+			WNumberEditor totalQtyField = new WNumberEditor();
+			WNumberEditor totalAmtField = new WNumberEditor();
+
+			ERPPriceFieldline.setValue(ERPPriceField.getValue());
+			UnitPriceFieldline.setValue(UnitPriceField.getValue());
+			ConsumptionQtyFieldline.setValue(ConsumptionQtyField.getValue());
+			WastageQtyFieldline.setValue(WastageQtyField.getValue());
+
+			Vector line = new Vector();
+			line.add(Consumed_M_Product_ID);
+			line.add(ConsumedC_UOM_ID);
+			line.add(ERPPriceFieldline);
+			line.add(UnitPriceFieldline);
+			line.add(ConsumptionQtyFieldline);
+			line.add(WastageQtyFieldline);
+			line.add(totalQtyField);
+			line.add(totalAmtField);
+			line.add(0); //lineID 8
+			ConsumedproductList.add(line);
+		}
+
+		// clear
+		ERPPriceField.setValue(null);
+		UnitPriceField.setValue(null);
+		ConsumptionQtyField.setValue(null);
+		WastageQtyField.setValue(null);
+		ConsumedproductSearch.setValue(null);
+		Consumed_M_Product_ID = 0;
+		lblConsumedProductUnitVal.setValue("");
+		ConsumedC_UOM_ID = 0;
+	}
+
+	private void isCheck() {
+
+		try {
+
+			String isPeriodOpen = isPeriodOpen();
+			if (isPeriodOpen != null && !isPeriodOpen.equals("")) {
+				isPeriodOpen = "Period is not opened yet,Can not continue. <br>" + isPeriodOpen;
+				// FDialog.error(m_WindowNo, form, "Error", isPeriodOpen);
+				// isEntered = false;
+				// return;
+			}
+
+			if (AD_Org_ID <= 0) {
+				FDialog.error(m_WindowNo, form, "FillMandatory", "Select BIN");
+				isEntered = false;
+				return;
+			}
+
+			if (Finished_M_Product_ID <= 0) {
+				FDialog.error(m_WindowNo, form, "FillMandatory", "Enter Finished Goods");
+				isEntered = false;
+				return;
+			}
+
+			if (ConsumedproductList.size() <= 0 && ValueAdditionproductList.size() <= 0) {
+				FDialog.error(m_WindowNo, form, "FillMandatory", "No entry found for Consumed/Value Addition ");
+				isEntered = false;
+				return;
+			}
+
+			BigDecimal TotalQty = Env.ZERO;
+			BigDecimal TotalMovementQty = Env.ZERO;
+			String productName = "";
+			MProduct product1 = null;
+			String givenMovementList_msg = "<b><font size=2>Confirm IOC.</font></b>";
+			
+			Timestamp DateTrx = (Timestamp) submissiondateField.getValue();
+			
+			if(DateTrx != null) {
+				givenMovementList_msg = givenMovementList_msg+"\n<font color=red size=3><b> Record can't be editable Next time For submission date</b> </font>";
+			}
+			/*
+			 * givenMovementList_msg = givenMovementList_msg + "<br>" + "<table border='1'>"
+			 * + "<tr>" + "<td BGCOLOR='#C0C0C0'><font size=1>Product</font></td>" +
+			 * "<td BGCOLOR='#87AFC7'><font size=1>Attribute Set Instance</font></td>" +
+			 * "<td BGCOLOR='#33ccff'><font size=1>AvlQty</font></td>" +
+			 * "<td BGCOLOR='#33FFCC'><font size=1>IssueQty</font></td>" + "</tr>";
+			 */
+			boolean isAtLeastOneSelected = false;
+			for (int i = 0; i < m_selectionList.size(); i++) {
+				if (isSelectionSelected(m_selectionList.get(i))) {
+					isAtLeastOneSelected = true;
+
+					/*
+					 * givenMovementList_msg = givenMovementList_msg + "" + "<tr>" +
+					 * "<td><font size=-2>" + productName + "[" + product1.getValue() + "]" +
+					 * "</font></td>" + "<td><font size=-2>" + mAttributeSetInstanceFromDesc +
+					 * "</font></td>" + "<td><font size=-2>" + m_AvlQty + "</font></td>" +
+					 * "<td><font size=-2>" + movementQty + "</font></td>" + "</tr>";
+					 */
+				}
+			}
+			for (int i = 0; i < m_selectionList1.size(); i++) {
+				if (isSelectionSelected(m_selectionList1.get(i))) {
+					isAtLeastOneSelected = true;
+
+					/*
+					 * givenMovementList_msg = givenMovementList_msg + "" + "<tr>" +
+					 * "<td><font size=-2>" + productName + "[" + product1.getValue() + "]" +
+					 * "</font></td>" + "<td><font size=-2>" + mAttributeSetInstanceFromDesc +
+					 * "</font></td>" + "<td><font size=-2>" + m_AvlQty + "</font></td>" +
+					 * "<td><font size=-2>" + movementQty + "</font></td>" + "</tr>";
+					 */
+				}
+			}
+			// if no row selected
+			if (!isAtLeastOneSelected) {
+				FDialog.error(m_WindowNo, form, "Error", "No record has been selected.Please click on Cancel to exit.");
+				isEntered = false;// 29 July 09
+				return;
+			}
+
+			givenMovementList_msg = givenMovementList_msg + "</table>";
+			givenMovementList_msg = givenMovementList_msg + "<table>";
+
+			try {
+				FDialog.ask(m_WindowNo, form, givenMovementList_msg, new Callback<Boolean>() {
+
+					@Override
+					public void onCallback(Boolean result) {
+						if (result) {
+							try {
+								if (!isSave) {
+									cmd_save();
+
+									if (isSave) {
+										if (info != null && !info.equals("")) {
+											FDialog.info(m_WindowNo, form, info);
+										}
+									} else {
+										if (info != null && !info.equals("")) {
+											FDialog.error(m_WindowNo, form, "Rollbacked:", errorMsg + info);
+											info = "";
+										}
+									}
+									///
+									try {
+										SessionManager.getAppDesktop().closeActiveWindow();
+									} catch (Exception e3) {
+										errorMsg = e3.getMessage();
+										System.out.println("Active Desktop closing exception e3:::" + e3.getMessage());
+									}
+								} else {
+									info = "Record Already Saved.";
+									FDialog.info(m_WindowNo, form, info);
+								}
+								isEntered = false;// 29 July 09
+
+							} catch (Exception e) {
+								// TODO: handle exception
+							}
+						} else {
+							isEntered = false;// 29 July 09
+							return;
+						}
+
+					}
+				});
+			} catch (Exception e2) {
+				// TODO: handle exception
+			}
+		} catch (Exception e1) {
+			// e1.printStackTrace();
+		}
+	}
+
+	/**
+	 * Enable/disable OK on selection
+	 * 
+	 */
+	private void enableOK() {
+		// Enable OK
+		boolean OK = false;
+		Object orgFieldValue = orgField.getValue();
+
+		if ((orgFieldValue != null && orgFieldValue.toString().length() > 0)) {
+			OK = true;
+		} else {
+			OK = false;
+		}
+		confirmPanel.setEnabled("Ok", OK);
+	}
+
+	/**
+	 * Enable/disable qty based on selection
+	 * 
+	 * @param source JCheckBox or JRadioButton
+	 */
+
+	private void cmd_selection(Object source) {
+		for (int i = 0; i < m_selectionList.size(); i++) {
+			if (source == m_selectionList.get(i)) {
+				boolean selected = isSelectionSelected(source);
+
+				Textbox movQty = (Textbox) m_MovQtyList.get(i);
+				movQty.setEnabled(selected);
+				return;
+			}
+		}
+		log.log(Level.SEVERE, "not found - " + source);
+	} // cmd_selection
+
+	/**
+	 * Is Selection Selected
+	 * 
+	 * @param source CheckBox or RadioButton
+	 * @return true if selected
+	 */
+
+	private boolean isSelectionSelected(Object source) {
+		boolean retValue = false;
+
+		if (source instanceof Checkbox)
+			retValue = ((Checkbox) source).isChecked();
+		else
+			log.log(Level.SEVERE, "Not valid - " + source);
+
+		return retValue;
+	} // isSelected
+
+	/**************************************************************************
+	 * Save Selection
+	 * 
+	 * @return true if saved
+	 * @throws Exception
+	 */
+
+	// private boolean isSave=false;
+	private void cmd_save() throws Exception {
+		save_Move();
+		// return isSave;
+	} // cmd_save
+
+	private void save_Move() throws Exception {
+
+		boolean isCommit = true;
+		Timestamp ValidFrom = (Timestamp) validFromdateField.getValue();
+		Timestamp submissiondate = (Timestamp) submissiondateField.getValue();
+
+		// start saving
+		try {
+
+			trx = null;
+			trx = Trx.get(Trx.createTrxName(trxName), true);
+			trx.start();
+			if (trx.isActive()) {
+				set_TrxName(trx.getTrxName());
+			} else { // Transaction is not active
+				info = info + "<font color=red>Error :Transaction: " + get_TrxName()
+						+ " is unable to Active.Please try again after 5 Minutes.</font>";
+				if (trx != null) {
+					trx.close();
+					set_TrxName(null);
+				}
+				FDialog.info(m_WindowNo, form, info + "<br>" + "Data Not Save");
+				return;
+			}
+
+			if (trx.isActive()) {
+
+				MProductExt produceProduct = new MProductExt(Env.getCtx(), Finished_M_Product_ID, get_TrxName());
+
+				// save FG
+				X_T_IOC ioc = new X_T_IOC(Env.getCtx(), T_IOC_ID, get_TrxName());
+				ioc.setAD_Org_ID(AD_Org_ID);
+				ioc.setM_Product_ID(Finished_M_Product_ID);
+				ioc.setC_UOM_ID(C_UOM_ID);
+				ioc.setValidFrom(ValidFrom);
+				ioc.setDateTrx(submissiondate); // submission date
+				ioc.setCustomsTariffNumber_ID(HS_Code_ID);
+				ioc.setPP_Product_BOM_ID(bom_ID);
+				if(!ioc.save()) {
+					isCommit = false;
+					info = info + "Finished Goods not saved. ";
+				}else {
+					T_IOC_ID = ioc.get_ID();
+				}
+				
+				// save consume
+				BigDecimal totalQty = Env.ZERO;
+				BigDecimal totalAmt = Env.ZERO;
+				BigDecimal ERPPrice = Env.ZERO;
+				BigDecimal UnitPrice = Env.ZERO;
+				BigDecimal ConsumptionQty = Env.ZERO;
+				BigDecimal WastageQty = Env.ZERO;
+
+				int T_IOCLine_ID = 0;
+				
+				for (int i = 0; i < ConsumedproductList.size() && isCommit; i++) {
+					Vector productLine = (Vector) ConsumedproductList.get(i);
+					int M_Product_ID = (Integer) productLine.get(0);
+					MProductExt mp = new MProductExt(Env.getCtx(), M_Product_ID, null);
+					int uom_ID = (Integer) productLine.get(1);
+					WNumberEditor ERPPriceFieldline = (WNumberEditor) productLine.get(2);
+					WNumberEditor UnitPriceFieldline = (WNumberEditor) productLine.get(3);
+					WNumberEditor ConsumptionQtyFieldline = (WNumberEditor) productLine.get(4);
+					WNumberEditor WastageQtyFieldline = (WNumberEditor) productLine.get(5);
+					WNumberEditor totalQtyField = (WNumberEditor) productLine.get(6);
+					WNumberEditor totalAmtField = (WNumberEditor) productLine.get(7);
+
+					ERPPrice = (BigDecimal) ERPPriceFieldline.getValue();
+					UnitPrice = (BigDecimal) UnitPriceFieldline.getValue();
+					ConsumptionQty = (BigDecimal) ConsumptionQtyFieldline.getValue();
+					WastageQty = (BigDecimal) WastageQtyFieldline.getValue();
+					totalQty = (BigDecimal) totalQtyField.getValue();
+					totalAmt = (BigDecimal) totalAmtField.getValue();
+					T_IOCLine_ID =  (Integer) productLine.get(8);
+					
+					X_T_IOCLine iocLine = new X_T_IOCLine(Env.getCtx(), T_IOCLine_ID, get_TrxName());
+					iocLine.setT_IOC_ID(T_IOC_ID);
+					iocLine.setAD_Org_ID(AD_Org_ID);
+					iocLine.setM_Product_ID(M_Product_ID);
+					iocLine.setC_UOM_ID(uom_ID);
+					iocLine.setPriceActual(ERPPrice);
+					iocLine.setPriceEntered(UnitPrice);
+					iocLine.setQty(ConsumptionQty);
+					iocLine.setQtyWastage(WastageQty);
+					iocLine.setTotalQty(totalQty);
+					iocLine.setTotalAmt(totalAmt);
+					iocLine.setCustomsTariffNumber_ID(mp.getCustomsTariffNumber_ID());
+					iocLine.setIOCLIneType("C");
+					if(!iocLine.save()) {
+						isCommit = false;
+						info = info + "Consumption not saved. ";
+					}
+				}
+				
+				//value addition 
+				BigDecimal ValueAdditionPrice = Env.ZERO;
+				ERPPrice = Env.ZERO;
+				for (int i = 0; i < ValueAdditionproductList.size(); i++) {
+					Vector productLine = (Vector) ValueAdditionproductList.get(i);
+					int M_Product_ID = (Integer) productLine.get(0);
+					MProductExt mp = new MProductExt(Env.getCtx(), M_Product_ID, null);
+					WNumberEditor ValueAdditionAmountPercentFieldline = (WNumberEditor) productLine.get(1);
+					WNumberEditor ValueAdditionPriceFieldline = (WNumberEditor) productLine.get(2);
+					ValueAdditionPrice = (BigDecimal) ValueAdditionPriceFieldline.getValue();
+					T_IOCLine_ID =  (Integer) productLine.get(3);
+					ERPPrice = (BigDecimal) productLine.get(4);
+					
+					X_T_IOCLine iocLine = new X_T_IOCLine(Env.getCtx(), T_IOCLine_ID, get_TrxName());
+					iocLine.setT_IOC_ID(T_IOC_ID);
+					iocLine.setAD_Org_ID(AD_Org_ID);
+					iocLine.setM_Product_ID(M_Product_ID);
+					iocLine.setC_UOM_ID(mp.getC_UOM_ID());
+					iocLine.setPriceActual(ERPPrice);
+					iocLine.setTotalAmt(ValueAdditionPrice);
+					iocLine.setCustomsTariffNumber_ID(mp.getCustomsTariffNumber_ID());
+					iocLine.setIOCLIneType("V");
+					if(!iocLine.save()) {
+						isCommit = false;
+						info = info + "Value Addition not saved. ";
+					}
+				}
+				
+				
+				// commit.........
+				if (isCommit) {
+					trx.commit();
+					isSave = true;
+				} else {
+					isSave = false;
+					try {
+						trx.rollback();
+					} catch (Exception e1) {
+						System.out.println("trx Rollback Excep" + e1.getMessage());
+					}
+					info = info + "<br><font color=red>Error: Document Not Saved. Please try again.</font>";
+				}
+
+			} else { // Transaction is not active
+				isSave = false;
+				info = info + "<font color=red>Error :Transaction: " + get_TrxName()
+						+ " is unable to Active.Please try again.</font>";
+			}
+		} catch (Exception e) {
+			isSave = false;
+			try {
+				trx.rollback();
+			} catch (Exception e1) {
+				errorMsg = e1.getMessage();
+				info = info + "<br><font color=red>Error: " + e1.getMessage() + "</font>";
+			}
+			System.out.println("Transaction has rollbacked");
+			info = info + "<br><font color=red>Error: Document Not Saved. Please try again.</font>";
+		} finally {
+			if (trx != null)
+				trx.close();
+			trx = null;
+		}
+
+	}
+
+	/**************************************************************************
+	 * Property Listener
+	 * 
+	 * @param e event
+	 */
+	public void valueChange(ValueChangeEvent e) {
+		String name = e.getPropertyName();
+		Object value = e.getNewValue();
+		Object source = e.getSource();
+
+		if (name.equals("M_Product_ID")) {
+
+			if (source == FinishedproductSearch) {
+				Finished_M_Product_ID = 0;
+				bom_ID = 0;
+				bomField.removeAllItems();
+				lblProductUnitVal.setValue("");
+				HS_Code_ID = 0;
+				lblHSCodeVal.setValue("");
+
+				if (value != null) {
+					Finished_M_Product_ID = ((Integer) value).intValue();
+
+					if (Finished_M_Product_ID > 0) {
+						MProductExt mp = new MProductExt(Env.getCtx(), Finished_M_Product_ID, null);
+
+						KeyNamePair[] bomKeyNamePair = getBOM(Finished_M_Product_ID);
+						for (int i = 0; i < bomKeyNamePair.length; i++) {
+							bomField.appendItem(bomKeyNamePair[i].getName(), bomKeyNamePair[i]);
+						}
+						lblProductUnitVal.setValue("" + mp.getUOMSymbol());
+						HS_Code_ID = mp.getCustomsTariffNumber_ID();
+						X_T_HSCode hscode = new X_T_HSCode(Env.getCtx(), mp.getCustomsTariffNumber_ID(), null);
+						lblHSCodeVal.setValue("" + hscode.getValue() + "_" + hscode.getName());
+					}
+				}
+			} else if (source == ConsumedproductSearch) {
+
+				Consumed_M_Product_ID = 0;
+				lblConsumedProductUnitVal.setValue("");
+				ERPPriceField.setValue(null);
+				UnitPriceField.setValue(null);
+
+				if (value != null) {
+					Consumed_M_Product_ID = ((Integer) value).intValue();
+					if (Consumed_M_Product_ID > 0) {
+						MProductExt mp = new MProductExt(Env.getCtx(), Consumed_M_Product_ID, null);
+						lblConsumedProductUnitVal.setValue("" + mp.getUOMSymbol());
+
+						String sql = "select coalesce (mc.currentcostprice,0)+coalesce(mc.currentcostpricell ,0) from m_cost mc"
+								+ " where m_product_id = " + Consumed_M_Product_ID
+								+ " and m_costelement_id = 1000001 and mc.ad_client_id =  " + AD_Client_ID
+								+ " and mc.ad_org_id = " + AD_Org_ID;
+						BigDecimal erpPrice = DB.getSQLValueBD(null, sql, new Object[0]);
+						ERPPriceField.setValue("" + erpPrice);
+						UnitPriceField.setValue("" + erpPrice);
+					}
+				}
+			} else if (source == ValueAdditionproductSearch) {
+				ValueAddition_M_Product_ID = 0;
+
+				if (value != null) {
+					ValueAddition_M_Product_ID = ((Integer) value).intValue();
+				}
+			}
+		}
+
+		if (((String) name).equals("AD_Org_ID")) {
+			AD_Org_ID = 0;
+			if (value != null) {
+				AD_Org_ID = Integer.parseInt(("" + value));
+			}
+		}
+
+		if (name.equals("Number")) {
+			updateConsumeQtyandPrice();
+			updateValueAdditionQtyandPrice();
+		}
+	} // vetoableChange
+
+	/**************************************************************************
+	 * Lock User Interface. Called from the Worker before processing
+	 * 
+	 * @param pi process info
+	 */
+	public void lockUI() {
+		Clients.showBusy("Processing...");
+	} // lockUI
+
+	/**
+	 * Unlock User Interface. Called from the Worker when processing is done
+	 * 
+	 * @param pi result of execute ASync call
+	 */
+	public void unlockUI() {
+		Clients.showBusy(null);
+	} // unlockUI
+
+	/**
+	 * Check if the accounting period is opened/closed
+	 * 
+	 * @author Muntasim
+	 * @date 23 May 09
+	 */
+	private String isPeriodOpen() throws Exception {
+		// Muntasim 20 May
+		String isPeriodOpen = "";
+
+		Timestamp DateTrx = (Timestamp) submissiondateField.getValue();
+		if (!MPeriod.isOpen(Env.getCtx(), DateTrx, MDocType.DOCBASETYPE_MaterialMovement)) {
+			isPeriodOpen = "Error : PeriodClosed ";
+
+		}
+		return isPeriodOpen;
+	}
+
+	/*
+	 * @date 17 June 09
+	 */
+	public int getStatusID() {
+		return statusID;
+	}
+
+	/*
+	 * @date 17 June 09
+	 */
+	public void setStatusID(int status_id) {
+		statusID = status_id;
+	}
+
+	/*
+	 * 19 Aug 09 get all products with attribute set instance id and qty with zeros
+	 */
+
+	public ArrayList getProductList1(int AD_Org_ID, int M_Locator_ID) {
+		ArrayList data = new ArrayList();
+		StringBuffer sql = new StringBuffer("");
+		int AD_Client_ID = Env.getAD_Client_ID(Env.getCtx());
+		sql = new StringBuffer("");
+
+		sql.append("SELECT" +
+		// -- Product
+				" s.M_Product_ID,p.Value,p.Name," + // 1,2,3
+				// -- Locator
+				" s.M_Locator_ID, " + // 4
+				// -- Storage
+				" (coalesce(s.qtyonhand ,0)) AS QtyAvailable," + // 5 19 Nov 09
+				// -- Instance
+				" s.M_AttributeSetInstance_ID, asi.M_AttributeSet_ID,asi.description" + // 6,7,8
+				" FROM M_StorageOnhand s" + " INNER JOIN M_Locator l ON (s.M_Locator_ID=l.M_Locator_ID)"
+				+ " JOIN M_Product p ON (s.M_Product_ID=p.M_Product_ID)"
+				+ " JOIN M_AttributeSetInstance asi ON (s.M_AttributeSetInstance_ID=asi.M_AttributeSetInstance_ID) "
+				+ " WHERE " + "s.AD_Org_ID=" + AD_Org_ID + " AND s.M_Locator_ID=" + M_Locator_ID
+				+ " AND s.AD_Client_ID=" + AD_Client_ID + " and s.M_AttributeSetInstance_ID > 0 " + " order by p.Value"
+				+ "");
+
+		log.fine("InvSQL=" + sql.toString());
+		try {
+			PreparedStatement pstmt = DB.prepareStatement(sql.toString(), null);
+			ResultSet rs = pstmt.executeQuery();
+			while (rs.next()) {
+				Vector<Object> line = new Vector<Object>();
+				line.add(new Boolean(false)); // line0-Selection===================0
+				KeyNamePair pp = new KeyNamePair(rs.getInt(1), rs.getString(2));// --product id,name
+				line.add(pp); // ===========line1[product key pair]
+				line.add(rs.getString(8)); // 2-attrib from //=================line2[attrib set from]
+				line.add(rs.getString(5)); // 3-Qty available //================line3[available qty]
+				line.add(rs.getString(6)); // =================line4[attrib set from id]
+				data.add(line);
+			}
+			rs.close();
+			pstmt.close();
+		} catch (SQLException e) {
+			log.log(Level.SEVERE, sql.toString(), e);
+		}
+		return data;
+	}
+
+	/*
+	 * 19 Aug 09
+	 * 
+	 */
+	private String isAvailableCurrentProducts() throws Exception {
+		HashMap hm = new HashMap();
+		for (int i = 0; i < m_selectionList.size(); i++) {
+			if (isSelectionSelected(m_selectionList.get(i))) {
+				int M_Product_ID1 = ((Integer) m_productList.get(i)).intValue();
+				MProduct product1 = new MProduct(Env.getCtx(), M_Product_ID1, null);
+				String productName = product1.getValue();
+				String m_attributesetInsFromId_str = (String) m_attributesetInsFromList.get(i);
+				int m_attributesetInsFromId = Integer.parseInt(m_attributesetInsFromId_str);
+				BigDecimal birdQty = Env.ZERO;
+				String m_AvlQty_str = (String) m_AvlQtyList.get(i);
+				BigDecimal m_AvlQty = m_AvlQty = new BigDecimal(m_AvlQty_str);
+				birdQty = m_AvlQty;
+				String key = M_Product_ID1 + "-" + m_attributesetInsFromId;
+				hm.put(key, birdQty);
+			}
+		}
+
+		String shortage_msg = "";
+		int productId = 0;
+		String attributesetInstanceFrom = "";
+		String availableQty_str = "";
+		String attributesetInstanceFromId = "";
+		BigDecimal availableQty = Env.ZERO;
+		ArrayList productList = this.getProductList1(AD_Org_ID, M_Locator_ID);
+		for (int i = 0; i < productList.size(); i++) {
+			Vector productLine = (Vector) productList.get(i);
+			String key1 = "";
+			for (int k = 0; k < productLine.size(); k++) {
+				KeyNamePair pp = (KeyNamePair) productLine.get(1);
+				productId = pp.getKey();
+				attributesetInstanceFromId = (String) productLine.get(4);
+				availableQty_str = (String) productLine.get(3);
+				availableQty = new BigDecimal(availableQty_str);
+				key1 = productId + "-" + attributesetInstanceFromId;
+			}
+			if (hm.containsKey(key1)) {
+				BigDecimal availableQty1 = (BigDecimal) hm.get(key1);
+				if (availableQty.compareTo(availableQty1) < 0) {
+					shortage_msg = "<font color='red'>Insufficient inventory,Can not continue.<br>Please Try Later.</font>";
+					break;
+				}
+			}
+		}
+		return shortage_msg;
+	}
+
+	/**
+	 * Set Trx
+	 * 
+	 * @param trxName transaction
+	 */
+	public void set_TrxName(String trxName) {
+		m_trxName = trxName;
+	} // setTrx
+
+	/**
+	 * Get Trx
+	 * 
+	 * @return transaction
+	 */
+	public String get_TrxName() {
+		return m_trxName;
+	} // getTrx
+
+	/**
+	 * Called by org.adempiere.webui.panel.ADForm.openForm(int)
+	 * 
+	 * @return
+	 */
+	public ADForm getForm() {
+		return form;
+	}
+
+	private void addConsumeAndValueExpensesFromBOM() {
+		dispose();
+		BOMproductList.clear();
+		// pick from BOM
+		String sql = "select" + "	ppb2.m_product_id consume_ID"
+				+ "	,coalesce((select coalesce (mc.currentcostprice,0)+coalesce(mc.currentcostpricell ,0) from m_cost mc"
+				+ "		where m_product_id = ppb2.m_product_id and m_costelement_id = 1000001 and mc.ad_client_id =  "
+				+ AD_Client_ID + "		and mc.ad_org_id = " + AD_Org_ID + "),0) ucost, ppb2.qtybom " + " from"
+				+ "	pp_product_bom ppb"
+				+ "	join pp_product_bomline ppb2 on (ppb2.pp_product_bom_id = ppb.pp_product_bom_id )" + " where"
+				+ "	ppb.pp_product_bom_ID = " + bom_ID;
+
+		PreparedStatement pstmt = null;
+		ResultSet rs = null;
+		try {
+			pstmt = DB.prepareStatement(sql, get_TrxName());
+			rs = pstmt.executeQuery();
+			while (rs.next()) {
+				Vector bline = new Vector();
+				bline.add(rs.getInt(1));
+				bline.add(rs.getBigDecimal(2));
+				bline.add(rs.getBigDecimal(3));
+				BOMproductList.add(bline);
+			}
+		} // try
+		catch (SQLException ex) {
+			throw new DBException(ex);
+		} finally {
+			DB.close(rs, pstmt);
+			rs = null;
+			pstmt = null;
+		}
+
+		// filter & create data list
+		int material_M_Product_ID = 0;
+		MProduct mp = null;
+		BigDecimal pcost = Env.ZERO;
+		BigDecimal pQty = Env.ZERO;
+		for (int i = 0; i < BOMproductList.size(); i++) {
+			Vector bomline = (Vector) BOMproductList.get(i);
+			material_M_Product_ID = (Integer) bomline.get(0);
+			mp = new MProduct(Env.getCtx(), material_M_Product_ID, null);
+			pcost = (BigDecimal) bomline.get(1);
+			pQty = (BigDecimal) bomline.get(2);
+
+			if (mp.getName().toLowerCase().contains("factory overhead")) {
+
+				WNumberEditor ValueAdditionPriceFieldline = new WNumberEditor();
+				ValueAdditionPriceFieldline.setValue(pcost.multiply(pQty));
+
+				WNumberEditor ValueAdditionAmountPercentFieldline = new WNumberEditor();
+				ValueAdditionAmountPercentFieldline.setValue(ValueAdditionAmountPercentField.getValue());
+
+				Vector line = new Vector();
+				line.add(material_M_Product_ID);
+				line.add(ValueAdditionAmountPercentFieldline);
+				line.add(ValueAdditionPriceFieldline);
+				line.add(0); //lineID 3
+				line.add(pcost); //pcost 4
+				ValueAdditionproductList.add(line);
+
+			} else {
+
+				WNumberEditor ERPPriceFieldline = new WNumberEditor();
+				WNumberEditor UnitPriceFieldline = new WNumberEditor();
+				WNumberEditor ConsumptionQtyFieldline = new WNumberEditor();
+				WNumberEditor WastageQtyFieldline = new WNumberEditor();
+				WNumberEditor totalQtyField = new WNumberEditor();
+				WNumberEditor totalAmtField = new WNumberEditor();
+
+				ERPPriceFieldline.setValue(pcost);
+				UnitPriceFieldline.setValue(pcost);
+				ConsumptionQtyFieldline.setValue(pQty);
+				WastageQtyFieldline.setValue(Env.ZERO);
+
+				Vector line = new Vector();
+				line.add(material_M_Product_ID);
+				line.add(mp.getC_UOM_ID());
+				line.add(ERPPriceFieldline);
+				line.add(UnitPriceFieldline);
+				line.add(ConsumptionQtyFieldline);
+				line.add(WastageQtyFieldline);
+				line.add(totalQtyField);
+				line.add(totalAmtField);
+				line.add(0); //lineID 8
+				ConsumedproductList.add(line);
+			}
+		}
+	}
+
+}

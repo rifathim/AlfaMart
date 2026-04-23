@@ -1,0 +1,112 @@
+*** 2026-04-16 00:38:36.647 idempiere Log (CLogFile) ***
+00:38:36.647-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [357]
+00:38:36.650-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [357]
+00:38:36.652-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [357]
+00:38:36.655-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [357]
+00:38:36.658-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [357]
+00:38:36.660-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [357]
+00:38:36.663-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [357]
+00:38:36.668-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [357]
+00:38:36.668-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [357]
+00:38:36.671-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [357]
+00:38:36.674-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [357]
+00:38:36.676-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Treasury Payment [357]
+00:38:36.679-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Multiple Bill Payment [357]
+00:38:36.682-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Inventory Movement Form [357]
+00:38:36.685-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment And Transfer [357]
+00:38:36.688-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bank Statement Form [357]
+00:38:36.690-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form PO Advance Payment Bill Submission [357]
+00:38:36.693-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bank Statement Form (ALL Bank) [357]
+00:38:36.695-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [357]
+00:38:36.698-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Product Receive Form [357]
+00:38:36.701-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [357]
+00:38:36.704-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form AssetAssi22 [357]
+00:38:36.707-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Purchase Return Form [357]
+00:38:36.709-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Inventory Adjustment Form [357]
+00:38:36.712-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Approve/ Reject Purchase Return Form [357]
+00:38:36.715-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [357]
+00:38:36.718-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [357]
+00:38:36.721-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [357]
+00:38:36.724-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [357]
+00:38:36.727-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form GSD Form [357]
+00:38:36.984-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [357]
+00:38:36.985-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [357]
+00:38:36.985-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [357]
+00:38:36.985-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [357]
+00:38:36.985-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [357]
+00:38:36.985-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [357]
+00:38:36.985-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [357]
+00:38:36.985-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [357]
+00:38:36.985-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [357]
+00:38:36.985-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [357]
+00:38:36.986-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Fixed Assets schedule for the period [357]
+00:38:36.986-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [357]
+00:38:36.986-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [357]
+00:38:36.986-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [357]
+00:38:36.986-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Cost Transaction Ledger (Cost Details) [357]
+00:38:36.986-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report [357]
+00:38:36.986-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Approval Status_Bill Approval Status [357]
+00:38:36.986-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [357]
+00:38:36.986-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report For Bill Checker [357]
+00:38:36.986-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Register [357]
+00:47:47.220-----------> Fact.isSourceBalanced: NO - Diff=-88.235294 - Fact[MInvoice[1000773-1000064,GrandTotal=3000.000000 (#1)],AcctSchema[1000001-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [1600]
+00:51:45.588-----------> Fact.isSourceBalanced: NO - Diff=-88.235294 - Fact[MInvoice[1000773-1000064,GrandTotal=3000.000000 (#1)],AcctSchema[1000001-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [418]
+00:58:05.866===========> GridFieldVO.loadLookupInfo: No LookupInfo for T_Nationality_ID [360]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:444)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+00:58:05.895===========> GridFieldVO.loadLookupInfo: No LookupInfo for T_BusinessUnit_ID [360]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:444)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+01:01:43.978-----------> AbstractADWindowContent.onNewCallback: Insert Record disabled for Tab [411]
+02:31:10.008-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1811]
+02:31:11.010-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1742]
+02:31:12.011-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1926]
+10:25:27.041-----------> Login.getClients: No Apps Password [3034]

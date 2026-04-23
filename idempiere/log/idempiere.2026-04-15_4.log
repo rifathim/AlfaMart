@@ -1,0 +1,314 @@
+*** 2026-04-15 15:17:54.753 idempiere Log (CLogFile) ***
+15:17:54.753 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+15:17:54.754 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+15:17:54.756-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+15:17:56.724-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+15:17:56.754-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+15:17:56.755-----------> EMail.isValid: From is invalid=null [35]
+15:17:56.755-----------> EMail.isValid: From is invalid=null [35]
+15:17:56.757-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+15:17:57.453           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+15:17:58.239-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+15:17:58.529-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+15:17:58.697-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+15:17:59.668-----------> Sysnova_Validator.initialize:  [35]
+15:19:59.774-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [471]
+15:33:58.692-----------> Msg.translate: NOT found: TDS Not Selected [407]
+15:33:58.692===========> MOrderLineExt.saveError:  - TDS Not Selected [407]
+15:33:58.692-----------> MOrderLineExt.save: beforeSave failed - MOrderLine[0, Line=10, Ordered=3, Delivered=0, Invoiced=0, Reserved=0, LineNet=3000.00] [407]
+15:33:58.696-----------> GridTable.saveWarning:  - TDS Not Selected [407]
+15:34:27.704-----------> Msg.translate: NOT found: VDS Not Selected [462]
+15:34:27.704===========> MOrderLineExt.saveError:  - VDS Not Selected [462]
+15:34:27.704-----------> MOrderLineExt.save: beforeSave failed - MOrderLine[0, Line=10, Ordered=3, Delivered=0, Invoiced=0, Reserved=0, LineNet=3000.00] [462]
+15:34:27.707-----------> GridTable.saveWarning:  - VDS Not Selected [462]
+15:34:36.919-----------> Msg.translate: NOT found: VAT Rate Not Selected [462]
+15:34:36.919===========> MOrderLineExt.saveError:  - VAT Rate Not Selected [462]
+15:34:36.919-----------> MOrderLineExt.save: beforeSave failed - MOrderLine[0, Line=10, Ordered=3, Delivered=0, Invoiced=0, Reserved=0, LineNet=3000.00] [462]
+15:34:36.925-----------> GridTable.saveWarning:  - VAT Rate Not Selected [462]
+15:50:59.837-----------> Msg.translate: NOT found: VAT Rate Not Selected [462]
+15:50:59.838===========> MOrderLineExt.saveError:  - VAT Rate Not Selected [462]
+15:50:59.838-----------> MOrderLineExt.save: beforeSave failed - MOrderLine[0, Line=10, Ordered=6, Delivered=0, Invoiced=0, Reserved=0, LineNet=6000.00] [462]
+15:50:59.841-----------> GridTable.saveWarning:  - VAT Rate Not Selected [462]
+15:55:42.409-----------> MWFActivity.run: MWFNode[189-(DocPrepare),Action=DocumentAction=PR] [598]
+java.lang.Exception: @NoLines@
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1212)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+15:55:42.424===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_082bd857-731d-423a-b114-ed583698260f] - AD_WF_Activity.AD_WF_Activity_ID=1002825 [598]
+15:55:42.427===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_082bd857-731d-423a-b114-ed583698260f] - AD_WF_Activity.AD_WF_Activity_ID=1002825 [598]
+15:55:42.534===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_082bd857-731d-423a-b114-ed583698260f] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1002918 [598]
+15:55:42.534===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_082bd857-731d-423a-b114-ed583698260f] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1002918 [598]
+16:09:47.806-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [457]
+16:09:47.862-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm Material Receive to Complete</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Material Code</font></td><td BGCOLOR='#33ccff'><font size=3>Order Quantity</font></td><td BGCOLOR='#33ccff'><font size=3>Received Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>1000003</font></td><td BGCOLOR='#87AFC7'><font size=3>6.000000</font></td><td BGCOLOR='#87AFC7'><font size=3>6</font></td></tr></table><table> [457]
+16:10:18.726-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [409]
+16:10:19.090-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [409]
+16:10:19.450-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [409]
+16:10:19.744-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [409]
+16:10:20.314-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [409]
+16:10:20.899-----------> Msg.getMsg: NOT found: CreatedFromInvoiceLine [409]
+16:10:22.535-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Make sure your printer is ready.</font><br><font size=2 face=verdana></n><font color=blue face=verdana> GRN Number: 1000026</n> [409]
+16:12:26.455-----------> MMatchInv.saveFinish: afterSave [699]
+java.lang.IllegalStateException: Total matched qty > movement qty. MatchedQty=12.000000, MovementQty=6.000000, Line=MInOutLine[1002746,M_Product_ID=1003635,QtyEntered=6.000000,MovementQty=6.000000,M_AttributeSetInstance_ID=0]
+	at org.compiere.model.MMatchInv.afterSave(MMatchInv.java:294)
+	at org.compiere.model.PO.saveFinish(PO.java:2720)
+	at org.compiere.model.PO.saveNew(PO.java:3547)
+	at org.compiere.model.PO.save(PO.java:2523)
+	at org.compiere.model.PO.save(PO.java:2889)
+	at org.compiere.model.MInvoice.completeIt(MInvoice.java:2095)
+	at org.compiere.process.DocumentEngine.completeIt(DocumentEngine.java:560)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:329)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MInvoice.processIt(MInvoice.java:1673)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:12:26.455===========> MMatchInv.saveError: Error - Total matched qty > movement qty. MatchedQty=12.000000, MovementQty=6.000000, Line=MInOutLine[1002746,M_Product_ID=1003635,QtyEntered=6.000000,MovementQty=6.000000,M_AttributeSetInstance_ID=0] [699]
+16:12:26.518-----------> MWFActivity.run: MWFNode[194-(DocComplete),Action=DocumentAction=CO] [699]
+java.lang.Exception: Total matched qty > movement qty. MatchedQty=12.000000, MovementQty=6.000000, Line=MInOutLine[1002746,M_Product_ID=1003635,QtyEntered=6.000000,MovementQty=6.000000,M_AttributeSetInstance_ID=0]
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1212)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:12:26.526===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_a7d5711b-464f-461b-9478-52c24f5edaa5] - AD_WF_Activity.AD_WF_Activity_ID=1002840 [699]
+16:12:26.526===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_a7d5711b-464f-461b-9478-52c24f5edaa5] - AD_WF_Activity.AD_WF_Activity_ID=1002840 [699]
+16:12:26.569===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_a7d5711b-464f-461b-9478-52c24f5edaa5] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1002933 [699]
+16:12:26.570===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_a7d5711b-464f-461b-9478-52c24f5edaa5] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1002933 [699]
+16:13:43.721===========> Doc_AssetAddition.post:  [409]
+org.adempiere.exceptions.AdempiereException: No account defined for this organization / currency 
+
+Create an account on the bank account window for the organization / currency, the POS payments will be created on the defined account
+	at org.compiere.model.MAssetAcct.forA_Asset_ID(MAssetAcct.java:180)
+	at org.compiere.acct.Doc_AssetAddition.getA_Asset_Acct(Doc_AssetAddition.java:176)
+	at org.compiere.acct.Doc_AssetAddition.createFacts(Doc_AssetAddition.java:74)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:339)
+	at org.compiere.acct.Doc.postImmediate(Doc.java:249)
+	at org.compiere.acct.Doc.manualPosting(Doc.java:286)
+	at org.adempiere.webui.apps.AEnv.postImmediate(AEnv.java:387)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$48.onCallback(AbstractADWindowContent.java:3879)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$48.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.window.Dialog$1.onCallback(Dialog.java:342)
+	at org.adempiere.webui.window.Dialog$1.onCallback(Dialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+
+16:15:37.502-----------> GridTable.saveWarning: FillMandatory - Organization, Depreciation, Depreciation (fiscal), Asset Acct, Accumulated Depreciation Account, Depreciation Account, Disposal Revenue Acct, Disposal Loss Acct
+ [409]
+16:16:04.785-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [397]
+16:16:04.789-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [397]
+16:16:04.793-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [397]
+16:16:04.797-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [397]
+16:16:04.800-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [397]
+16:16:04.805-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [397]
+16:16:04.808-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [397]
+16:16:04.814-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [397]
+16:16:04.814-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [397]
+16:16:04.818-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [397]
+16:16:04.820-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [397]
+16:16:04.823-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Treasury Payment [397]
+16:16:04.827-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Multiple Bill Payment [397]
+16:16:04.831-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Inventory Movement Form [397]
+16:16:04.834-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment And Transfer [397]
+16:16:04.838-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bank Statement Form [397]
+16:16:04.843-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form PO Advance Payment Bill Submission [397]
+16:16:04.848-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bank Statement Form (ALL Bank) [397]
+16:16:04.853-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [397]
+16:16:04.858-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Product Receive Form [397]
+16:16:04.862-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [397]
+16:16:04.865-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form AssetAssi22 [397]
+16:16:04.869-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Purchase Return Form [397]
+16:16:04.871-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Inventory Adjustment Form [397]
+16:16:04.875-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Approve/ Reject Purchase Return Form [397]
+16:16:04.878-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [397]
+16:16:04.881-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [397]
+16:16:04.883-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [397]
+16:16:04.887-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [397]
+16:16:04.890-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form GSD Form [397]
+16:16:05.193-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [397]
+16:16:05.193-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Fixed Assets schedule for the period [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Cost Transaction Ledger (Cost Details) [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Approval Status_Bill Approval Status [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report For Bill Checker [397]
+16:16:05.194-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Register [397]
+16:18:53.422-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [386]
+16:18:54.450-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [397]
+16:18:55.451-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [864]
+16:54:53.197===========> UiEngineImpl.handleError:  [705]
+java.lang.NumberFormatException: For input string: "null"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:668)
+	at java.base/java.lang.Integer.parseInt(Integer.java:786)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.valueChange(WApproveRejectPOReturn.java:2288)
+	at org.adempiere.webui.editor.WEditor.fireValueChange(WEditor.java:489)
+	at org.adempiere.webui.editor.WTableDirEditor.onEvent(WTableDirEditor.java:617)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+
+17:10:48.399-----------> Msg.getMsg: NOT found: Save Confirmation [397]
+17:11:06.397-----------> Msg.translate: NOT found: WarehouseLocatorConflict [462]
+17:11:06.439-----------> Msg.translate: NOT found: WarehouseLocatorConflict [462]
+17:11:06.384-----------> MInOutLineExt.save: beforeSave - MInOutLine[0,M_Product_ID=1003642,QtyEntered=10.000000,MovementQty=10.000000,M_AttributeSetInstance_ID=0] [462]
+org.adempiere.exceptions.WarehouseLocatorConflictException: WarehouseLocatorConflict Warehouse: null Locator: L-A001 Line No: 10
+	at org.compiere.model.MInOutLine.beforeSave(MInOutLine.java:659)
+	at org.compiere.model.PO.save(PO.java:2433)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.shipment_Save(WApproveRejectPOReturn.java:4393)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.payment_Save(WApproveRejectPOReturn.java:2107)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:2013)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:1)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:337)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+	at org.zkoss.zk.ui.AbstractComponent.setPage0(AbstractComponent.java:524)
+	at org.zkoss.zk.ui.AbstractComponent.setPageBefore(AbstractComponent.java:438)
+	at org.zkoss.zk.ui.AbstractComponent.setPage(AbstractComponent.java:401)
+	at org.zkoss.zk.ui.AbstractComponent.detach(AbstractComponent.java:1966)
+	at org.adempiere.webui.component.Messagebox.close(Messagebox.java:573)
+	at org.adempiere.webui.component.Messagebox.validateOnClose(Messagebox.java:553)
+	at org.adempiere.webui.component.Messagebox.onEvent(Messagebox.java:528)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+
+17:11:06.449-----------> Msg.translate: NOT found: WarehouseLocatorConflict [462]
+17:11:18.602-----------> Msg.getMsg: NOT found: Document not saved.Please try Again. <br>
+<font color=red size=3>Error : SalesOrder :590006(Line Not Saved) Not Completed.
+The reason May be:null
+ Please Contact System Admin
+ [462]
+17:11:56.127-----------> Msg.getMsg: NOT found: Save Confirmation [705]
+17:11:57.173-----------> Msg.translate: NOT found: WarehouseLocatorConflict [407]
+17:11:57.174-----------> Msg.translate: NOT found: WarehouseLocatorConflict [407]
+17:11:57.173-----------> MInOutLineExt.save: beforeSave - MInOutLine[0,M_Product_ID=1003642,QtyEntered=10.000000,MovementQty=10.000000,M_AttributeSetInstance_ID=0] [407]
+org.adempiere.exceptions.WarehouseLocatorConflictException: WarehouseLocatorConflict Warehouse: null Locator: L-A001 Line No: 10
+	at org.compiere.model.MInOutLine.beforeSave(MInOutLine.java:659)
+	at org.compiere.model.PO.save(PO.java:2433)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.shipment_Save(WApproveRejectPOReturn.java:4393)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.payment_Save(WApproveRejectPOReturn.java:2107)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:2013)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:1)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:337)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+	at org.zkoss.zk.ui.AbstractComponent.setPage0(AbstractComponent.java:524)
+	at org.zkoss.zk.ui.AbstractComponent.setPageBefore(AbstractComponent.java:438)
+	at org.zkoss.zk.ui.AbstractComponent.setPage(AbstractComponent.java:401)
+	at org.zkoss.zk.ui.AbstractComponent.detach(AbstractComponent.java:1966)
+	at org.adempiere.webui.component.Messagebox.close(Messagebox.java:573)
+	at org.adempiere.webui.component.Messagebox.validateOnClose(Messagebox.java:553)
+	at org.adempiere.webui.component.Messagebox.onEvent(Messagebox.java:528)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+
+17:11:57.174-----------> Msg.translate: NOT found: WarehouseLocatorConflict [407]
+17:11:57.177-----------> Msg.getMsg: NOT found: Document not saved.Please try Again. <br><br><font color=red> @ERROR@ <br>WarehouseLocatorConflict Warehouse: null Locator: L-A001 Line No: 10</font>
+ [407]
+17:14:26.398-----------> Msg.getMsg: NOT found: Save Confirmation [977]
+17:14:29.970-----------> Msg.translate: NOT found: WarehouseLocatorConflict [407]
+17:14:29.981-----------> Msg.translate: NOT found: WarehouseLocatorConflict [407]
+17:14:29.968-----------> MInOutLineExt.save: beforeSave - MInOutLine[0,M_Product_ID=1003642,QtyEntered=10.000000,MovementQty=10.000000,M_AttributeSetInstance_ID=0] [407]
+org.adempiere.exceptions.WarehouseLocatorConflictException: WarehouseLocatorConflict Warehouse: null Locator: L-A001 Line No: 10
+	at org.compiere.model.MInOutLine.beforeSave(MInOutLine.java:659)
+	at org.compiere.model.PO.save(PO.java:2433)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.shipment_Save(WApproveRejectPOReturn.java:4394)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.payment_Save(WApproveRejectPOReturn.java:2107)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:2013)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:1)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:337)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+	at org.zkoss.zk.ui.AbstractComponent.setPage0(AbstractComponent.java:524)
+	at org.zkoss.zk.ui.AbstractComponent.setPageBefore(AbstractComponent.java:438)
+	at org.zkoss.zk.ui.AbstractComponent.setPage(AbstractComponent.java:401)
+	at org.zkoss.zk.ui.AbstractComponent.detach(AbstractComponent.java:1966)
+	at org.adempiere.webui.component.Messagebox.close(Messagebox.java:573)
+	at org.adempiere.webui.component.Messagebox.validateOnClose(Messagebox.java:553)
+	at org.adempiere.webui.component.Messagebox.onEvent(Messagebox.java:528)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+
+17:14:29.990-----------> Msg.translate: NOT found: WarehouseLocatorConflict [407]
+17:14:36.621-----------> Msg.getMsg: NOT found: Document not saved.Please try Again. <br><br><font color=red> @ERROR@ <br>WarehouseLocatorConflict Warehouse: null Locator: L-A001 Line No: 10</font>
+ [407]

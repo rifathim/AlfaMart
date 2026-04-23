@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<dirs>
+    <entry loc="/usr/lib/jvm/java-17-openjdk-amd64" stamp="1764991328679"/>
+    <entry loc="/usr/lib/jvm/jdk-11.0.25-oracle-x64" stamp="1740368438022"/>
+    <entry loc="/u01/eclipse-24/eclipse/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.10.v20240120-1143/jre" stamp="1709828694000"/>
+    <entry loc="/usr/lib/jvm/java-8-openjdk-amd64" stamp="1764991329049"/>
+    <entry loc="/usr/lib/jvm/java-21-openjdk-amd64" stamp="1732182185555"/>
+    <entry loc="/u01/eclipse-24/eclipse/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.10.v20240120-1143" stamp="1709828694000"/>
+    <entry loc="/usr/lib/jvm/java-11-openjdk-amd64" stamp="1764991327431"/>
+    <entry loc="/usr/lib/jvm/jdk1.8.0_74" stamp="1454124843000"/>
+</dirs>

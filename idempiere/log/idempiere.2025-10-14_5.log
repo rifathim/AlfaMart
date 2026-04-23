@@ -1,0 +1,47 @@
+*** 2025-10-14 16:18:33.097 idempiere Log (CLogFile) ***
+16:18:33.096 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+16:18:33.098 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+16:18:33.104-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+16:18:38.921-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:18:38.928-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:18:38.929-----------> EMail.isValid: From is invalid=null [26]
+16:18:38.929-----------> EMail.isValid: From is invalid=null [26]
+16:18:38.935-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+16:18:40.407           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+16:18:41.794-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+16:18:42.430-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+16:18:42.806-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+16:18:42.869-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Could not resolve module: org.idempiere.test [312]
+  Unresolved requirement: Import-Package: org.assertj.core.api; version="3.22.0"
+ [24]
+16:18:45.449-----------> Sysnova_Validator.initialize:  [26]
+16:18:45.572-----------> Sysnova_Validator.initialize:  [26]
+16:20:45.705-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [252]
+16:27:25.464===========> WCreateRFQFromPR.cmd_Selection: not found - <Checkbox uKRFua> [189]
+16:27:39.065-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm RFQ</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Product</font></td><td BGCOLOR='#33ccff'><font size=3>RFQ Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>1281_Folio Book</font></td><td BGCOLOR='#87AFC7'><font size=3>1000</font></td></tr></table><table> [193]
+16:27:42.893-----------> MRfQExt.set_Value: paymentTerm_Description - Value too long - truncated to length=22 [189]
+16:28:04.189-----------> Msg.getMsg: NOT found:  RFQ Document No: RFQ-1000006<br><font color=red>Error: Document Not Saved. Please try again.</font>Cannot invoke "org.compiere.model.MPInstance.getAD_PInstance_ID()" because "instance" is null [189]
+16:28:06.686===========> UiEngineImpl.handleError:  [189]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MPInstance.getAD_PInstance_ID()" because "instance" is null
+	at org.sysnova.webui.apps.form.WCreateRFQFromPR.createAndInvideToSuplier(WCreateRFQFromPR.java:2508)
+	at org.sysnova.webui.apps.form.WCreateRFQFromPR.complete_PO_save(WCreateRFQFromPR.java:1474)
+	at org.sysnova.webui.apps.form.WCreateRFQFromPR$2.onCallback(WCreateRFQFromPR.java:1209)
+	at org.sysnova.webui.apps.form.WCreateRFQFromPR$2.onCallback(WCreateRFQFromPR.java:1)
+	at org.adempiere.webui.window.FDialog$7.onCallback(FDialog.java:515)
+	at org.adempiere.webui.window.FDialog$7.onCallback(FDialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+	at org.zkoss.zk.ui.AbstractComponent.setPage0(AbstractComponent.java:524)
+	at org.zkoss.zk.ui.AbstractComponent.setPageBefore(AbstractComponent.java:438)
+	at org.zkoss.zk.ui.AbstractComponent.setPage(AbstractComponent.java:401)
+	at org.zkoss.zk.ui.AbstractComponent.detach(AbstractComponent.java:1966)
+	at org.adempiere.webui.component.Messagebox.close(Messagebox.java:573)
+	at org.adempiere.webui.component.Messagebox.validateOnClose(Messagebox.java:553)
+	at org.adempiere.webui.component.Messagebox.onEvent(Messagebox.java:528)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+

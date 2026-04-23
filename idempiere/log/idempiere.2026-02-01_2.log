@@ -1,0 +1,13 @@
+*** 2026-02-01 14:57:34.076 idempiere Log (CLogFile) ***
+14:57:34.075 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+14:57:34.076 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+14:57:34.079-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+14:57:35.994-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+14:57:36.013-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+14:57:36.013-----------> EMail.isValid: From is invalid=null [35]
+14:57:36.013-----------> EMail.isValid: From is invalid=null [35]
+14:57:36.016-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+14:57:36.567           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+14:57:37.322-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+14:57:37.629-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfatest_28jan2026/172.16.253.22:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+14:57:37.830-----------> Node: [172.16.9.212]:5701 [adempiere.alfatest_28jan2026/172.16.253.22:7562] [5.3.7] No join method is enabled! Starting standalone. [35]

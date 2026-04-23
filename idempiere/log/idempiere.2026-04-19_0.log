@@ -1,0 +1,89 @@
+*** 2026-04-19 09:17:54.805 idempiere Log (CLogFile) ***
+09:17:54.805-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@4317bd30 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [699]
+09:17:54.806-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@3b388878 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [699]
+09:17:54.806-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@6fa4872a (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [699]
+09:17:54.807-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@11a449d3 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [699]
+09:17:54.807-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@5f38ea0a (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [699]
+09:17:54.807-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@203cc2dd (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [699]
+09:17:54.807-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@6bea9c27 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [699]
+09:18:54.809===========> DB.getSQLValueTS: SELECT CURRENT_TIMESTAMP FROM DUAL [699]
+java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.compiere.util.DB.getSQLValueTSEx(DB.java:1633)
+	at org.compiere.util.DB.getSQLValueTS(DB.java:1702)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:139)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+09:18:54.966===========> DB.getSQLValueTS: SELECT CURRENT_TIMESTAMP FROM DUAL [603]
+java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.compiere.util.DB.getSQLValueTSEx(DB.java:1633)
+	at org.compiere.util.DB.getSQLValueTS(DB.java:1702)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:139)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+09:19:45.378===========> DB.getSQLValueTS: SELECT CURRENT_TIMESTAMP FROM DUAL [660]
+java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.compiere.util.DB.getSQLValueTSEx(DB.java:1633)
+	at org.compiere.util.DB.getSQLValueTS(DB.java:1702)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:139)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+09:25:56.346===========> PreparedStatementProxy.init: SELECT * FROM R_Request WHERE AD_Client_ID=? AND SalesRep_ID=0 AND Processed='N' [737]
+java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.server.RequestProcessor.findSalesRep(RequestProcessor.java:574)
+	at org.compiere.server.RequestProcessor.doWork(RequestProcessor.java:74)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+09:25:56.467===========> PreparedStatementProxy.init: SELECT * FROM R_Request WHERE AD_Client_ID=? AND SalesRep_ID=0 AND Processed='N' [561]
+java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.server.RequestProcessor.findSalesRep(RequestProcessor.java:574)
+	at org.compiere.server.RequestProcessor.doWork(RequestProcessor.java:74)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+

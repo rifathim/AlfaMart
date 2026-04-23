@@ -1,0 +1,17 @@
+*** 2026-04-17 03:23:26.267 idempiere Log (CLogFile) ***
+03:23:26.267 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+03:23:26.268 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+03:23:26.270-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+03:23:28.183-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+03:23:28.200-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+03:23:28.200-----------> EMail.isValid: From is invalid=null [35]
+03:23:28.200-----------> EMail.isValid: From is invalid=null [35]
+03:23:28.204-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+03:23:28.844           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+03:23:29.565-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+03:23:29.814-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+03:23:29.961-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+03:23:30.908-----------> Sysnova_Validator.initialize:  [35]
+03:25:31.005-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [499]
+
+*** 2026-04-18 11:59:57.108 idempiere Log (CLogFile) ***

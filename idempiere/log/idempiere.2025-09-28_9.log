@@ -1,0 +1,11 @@
+*** 2025-09-28 15:40:38.15 idempiere Log (CLogFile) ***
+15:40:38.150 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+15:40:38.153 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+15:40:38.245-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+15:40:39.682-----------> EE8Activator.addingService: Failed to start server oejs.Server@47c43e1e{FAILED}[12.0.24,sto=5000] [26]
+15:40:40.168-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+15:40:40.814-----------> CPSubsystem: [172.16.9.76]:5702 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+15:40:41.182-----------> Node: [172.16.9.76]:5702 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+15:40:41.183-----------> Node: [172.16.9.76]:5702 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] Config seed port is 5701 and cluster size is 1. Some of the ports seem occupied! [26]
+15:40:41.379-----------> Sysnova_Validator.initialize:  [26]
+15:42:41.520-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [223]

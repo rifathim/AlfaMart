@@ -1,0 +1,100 @@
+*** 2025-10-07 10:12:27.211 idempiere Log (CLogFile) ***
+10:12:27.210 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+10:12:27.212 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+10:12:27.217-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+10:12:32.556-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:12:32.563-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:12:32.564-----------> EMail.isValid: From is invalid=null [26]
+10:12:32.564-----------> EMail.isValid: From is invalid=null [26]
+10:12:32.569-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+10:12:33.631           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+10:12:35.117-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+10:12:35.673-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+10:12:35.974-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+10:12:38.260-----------> Sysnova_Validator.initialize:  [26]
+10:14:38.454-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [252]
+10:15:43.040-----------> GenericPO.checkCrossTenant: Table=T_DocWiseSupervisor Record_ID=1000000 Env.AD_Client_ID=11 PO.AD_Client_ID=1000000 writing=false Session=1000227 [245]
+10:15:43.063===========> UiEngineImpl.handleError:  [245]
+org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000227 for table T_DocWiseSupervisor Record_ID=1000000
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.adempiere.model.GenericPO.<init>(GenericPO.java:85)
+	at org.compiere.model.MTable.getPO(MTable.java:641)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:371)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+	at fi.jawsy.jawwa.zk.atmosphere.AtmosphereServerPush$EventListenerWrapper.onEvent(AtmosphereServerPush.java:219)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleInfo.invoke(DesktopImpl.java:1828)
+
+10:26:26.445-----------> ADTabpanel.navigateTo: Tab does not have ID with Node_ID=1000004 [195]
+10:26:26.445===========> UiEngineImpl.handleError:  [195]
+org.adempiere.exceptions.AdempiereException: Record is not in current search
+	at org.adempiere.webui.adwindow.ADTabpanel.navigateTo(ADTabpanel.java:1686)
+	at org.adempiere.webui.adwindow.ADTabpanel.onEvent(ADTabpanel.java:1516)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+
+10:30:45.132-----------> GenericPO.checkCrossTenant: Table=T_DocWiseSupervisor Record_ID=1000000 Env.AD_Client_ID=11 PO.AD_Client_ID=1000000 writing=false Session=1000227 [195]
+10:30:45.133===========> UiEngineImpl.handleError:  [195]
+org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000227 for table T_DocWiseSupervisor Record_ID=1000000
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.adempiere.model.GenericPO.<init>(GenericPO.java:85)
+	at org.compiere.model.MTable.getPO(MTable.java:641)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:371)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+	at fi.jawsy.jawwa.zk.atmosphere.AtmosphereServerPush$EventListenerWrapper.onEvent(AtmosphereServerPush.java:219)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleInfo.invoke(DesktopImpl.java:1828)
+
+10:30:58.703-----------> GenericPO.checkCrossTenant: Table=T_DocWiseSupervisor Record_ID=1000000 Env.AD_Client_ID=11 PO.AD_Client_ID=1000000 writing=false Session=1000227 [195]
+10:30:58.704===========> UiEngineImpl.handleError:  [195]
+org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000227 for table T_DocWiseSupervisor Record_ID=1000000
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.adempiere.model.GenericPO.<init>(GenericPO.java:85)
+	at org.compiere.model.MTable.getPO(MTable.java:641)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:371)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+	at fi.jawsy.jawwa.zk.atmosphere.AtmosphereServerPush$EventListenerWrapper.onEvent(AtmosphereServerPush.java:219)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleInfo.invoke(DesktopImpl.java:1828)
+
+10:31:05.173-----------> GenericPO.checkCrossTenant: Table=T_DocWiseSupervisor Record_ID=1000000 Env.AD_Client_ID=11 PO.AD_Client_ID=1000000 writing=false Session=1000227 [195]
+10:31:05.174===========> UiEngineImpl.handleError:  [195]
+org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000227 for table T_DocWiseSupervisor Record_ID=1000000
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.adempiere.model.GenericPO.<init>(GenericPO.java:85)
+	at org.compiere.model.MTable.getPO(MTable.java:641)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:371)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+	at fi.jawsy.jawwa.zk.atmosphere.AtmosphereServerPush$EventListenerWrapper.onEvent(AtmosphereServerPush.java:219)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleInfo.invoke(DesktopImpl.java:1828)
+

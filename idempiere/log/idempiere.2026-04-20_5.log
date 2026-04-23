@@ -1,0 +1,467 @@
+*** 2026-04-20 10:11:41.47 idempiere Log (CLogFile) ***
+10:11:41.469 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+10:11:41.470 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+10:11:41.473-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+10:11:43.431-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+10:11:43.449-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+10:11:43.449-----------> EMail.isValid: From is invalid=null [35]
+10:11:43.449-----------> EMail.isValid: From is invalid=null [35]
+10:11:43.452-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+10:11:44.100           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+10:11:44.823-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+10:11:45.146-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+10:11:45.314-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+10:11:46.392-----------> Sysnova_Validator.initialize:  [35]
+10:12:16.307===========> DB.executeUpdate: INSERT INTO A_Asset_Transfer (A_Asset_Acct_ID,A_Asset_Transfer_ID,AD_Client_ID,AD_Org_ID,A_Accumdepreciation_Acct,A_Depreciation_Acct,A_Depreciation_Acct_Str,UpdatedBy,Updated,Processing,Processed,PostingType,IsActive,DateAcct,CreatedBy,Created,C_Period_ID,C_AcctSchema_ID,A_Asset_ID,A_Asset_Acct_Str,A_Accumdepreciation_Acct_Str,A_Asset_Acct,A_Accumdepreciation_New_Acct,A_Depreciation_New_Acct,A_Disposal_Loss_Acct,A_Disposal_Revenue_New_Acct,A_Disposal_Revenue_Acct,A_Disposal_Loss_New_Acct,A_Asset_New_Acct,DocAction,DocStatus,Posted,DocumentNo,DateDoc,A_Asset_Transfer_UU) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,trunc(cast(? as date)),?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,trunc(cast(? as date)),?) [AssetTransfer_316a34fc-277b-4670-8a22-ed42fb938cc1] [377]
+org.postgresql.util.PSQLException: ERROR: null value in column "a_transfer_balance_is" of relation "a_asset_transfer" violates not-null constraint
+  Detail: Failing row contains (1000116, 1000056, 1000001, 1000086, 1000967, null, 1000966, Z001-987456-_-_-_-_, null, null, Y, 1, null, null, null, null, null, null, 1000042, 2026-04-20 10:12:16.011, N, N, A, Y, 2026-04-20 00:00:00, 1000042, 2026-04-20 10:12:16.011, 1000051, 1000001, null, null, 1000117, Z001-987456-_-_-_-_, null, Z001-987456-_-_-_-_, 1000965, c397ff22-2753-4251-a3f7-7d30aab912e3, 1000967, 1000966, 1000968, 1000968, 1000968, 1000968, 1000965, CO, DR, N, Cap, null, 1000040, 2026-04-20 00:00:00, null).; State=23502; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3572)
+	at org.compiere.model.PO.saveNew(PO.java:3546)
+	at org.compiere.model.PO.save(PO.java:2523)
+	at org.sysnova.fixedasset.webui.apps.form.WAssetAssigment1.processAssetTransfer(WAssetAssigment1.java:1663)
+
+10:12:16.317===========> DB.saveError: DBExecuteError - ERROR: null value in column "a_transfer_balance_is" of relation "a_asset_transfer" violates not-null constraint
+  Detail: Failing row contains (1000116, 1000056, 1000001, 1000086, 1000967, null, 1000966, Z001-987456-_-_-_-_, null, null, Y, 1, null, null, null, null, null, null, 1000042, 2026-04-20 10:12:16.011, N, N, A, Y, 2026-04-20 00:00:00, 1000042, 2026-04-20 10:12:16.011, 1000051, 1000001, null, null, 1000117, Z001-987456-_-_-_-_, null, Z001-987456-_-_-_-_, 1000965, c397ff22-2753-4251-a3f7-7d30aab912e3, 1000967, 1000966, 1000968, 1000968, 1000968, 1000968, 1000965, CO, DR, N, Cap, null, 1000040, 2026-04-20 00:00:00, null). [377]
+10:12:16.317-----------> MAssetTransferEXT.doInsert: [AssetTransfer_316a34fc-277b-4670-8a22-ed42fb938cc1]Not inserted - A_Asset_Transfer [377]
+10:12:16.317===========> MAssetTransferEXT.saveError: DBExecuteError - DBExecuteError:ERROR: null value in column "a_transfer_balance_is" of relation "a_asset_transfer" violates not-null constraint
+  Detail: Failing row contains (1000116, 1000056, 1000001, 1000086, 1000967, null, 1000966, Z001-987456-_-_-_-_, null, null, Y, 1, null, null, null, null, null, null, 1000042, 2026-04-20 10:12:16.011, N, N, A, Y, 2026-04-20 00:00:00, 1000042, 2026-04-20 10:12:16.011, 1000051, 1000001, null, null, 1000117, Z001-987456-_-_-_-_, null, Z001-987456-_-_-_-_, 1000965, c397ff22-2753-4251-a3f7-7d30aab912e3, 1000967, 1000966, 1000968, 1000968, 1000968, 1000968, 1000965, CO, DR, N, Cap, null, 1000040, 2026-04-20 00:00:00, null). [377]
+10:12:16.338-----------> Msg.getMsg: NOT found: Transfer Failed [377]
+10:13:29.395===========> DB.executeUpdate: INSERT INTO A_Asset_Transfer (A_Asset_Acct_ID,A_Asset_Transfer_ID,AD_Client_ID,AD_Org_ID,A_Accumdepreciation_Acct,A_Depreciation_Acct,A_Depreciation_Acct_Str,UpdatedBy,Updated,Processing,Processed,PostingType,IsActive,DateAcct,CreatedBy,Created,C_Period_ID,C_AcctSchema_ID,A_Asset_ID,A_Asset_Acct_Str,A_Accumdepreciation_Acct_Str,A_Asset_Acct,A_Accumdepreciation_New_Acct,A_Depreciation_New_Acct,A_Disposal_Loss_Acct,A_Disposal_Revenue_New_Acct,A_Disposal_Revenue_Acct,A_Disposal_Loss_New_Acct,A_Asset_New_Acct,DocAction,DocStatus,Posted,DocumentNo,DateDoc,A_Asset_Transfer_UU) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,trunc(cast(? as date)),?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,trunc(cast(? as date)),?) [AssetTransfer_bb90ae11-dea1-46c2-b52a-1706cdbc00b1] [359]
+org.postgresql.util.PSQLException: ERROR: null value in column "a_transfer_balance_is" of relation "a_asset_transfer" violates not-null constraint
+  Detail: Failing row contains (1000116, 1000057, 1000001, 1000086, 1000967, null, 1000966, Z001-987456-_-_-_-_, null, null, Y, 1, null, null, null, null, null, null, 1000042, 2026-04-20 10:13:29.243, N, N, A, Y, 2026-04-20 00:00:00, 1000042, 2026-04-20 10:13:29.243, 1000051, 1000001, null, null, 1000117, Z001-987456-_-_-_-_, null, Z001-987456-_-_-_-_, 1000965, b7c53b8b-6755-425a-9c47-93ecb0efcb9c, 1000967, 1000966, 1000968, 1000968, 1000968, 1000968, 1000965, CO, DR, N, Cap, null, 1000040, 2026-04-20 00:00:00, null).; State=23502; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor98.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3572)
+	at org.compiere.model.PO.saveNew(PO.java:3546)
+	at org.compiere.model.PO.save(PO.java:2523)
+	at org.sysnova.fixedasset.webui.apps.form.WAssetAssigment1.processAssetTransfer(WAssetAssigment1.java:1663)
+	at org.sysnova.fixedasset.webui.apps.form.WAssetAssigment1$3.onEvent(WAssetAssigment1.java:1435)
+
+10:13:29.402===========> DB.saveError: DBExecuteError - ERROR: null value in column "a_transfer_balance_is" of relation "a_asset_transfer" violates not-null constraint
+  Detail: Failing row contains (1000116, 1000057, 1000001, 1000086, 1000967, null, 1000966, Z001-987456-_-_-_-_, null, null, Y, 1, null, null, null, null, null, null, 1000042, 2026-04-20 10:13:29.243, N, N, A, Y, 2026-04-20 00:00:00, 1000042, 2026-04-20 10:13:29.243, 1000051, 1000001, null, null, 1000117, Z001-987456-_-_-_-_, null, Z001-987456-_-_-_-_, 1000965, b7c53b8b-6755-425a-9c47-93ecb0efcb9c, 1000967, 1000966, 1000968, 1000968, 1000968, 1000968, 1000965, CO, DR, N, Cap, null, 1000040, 2026-04-20 00:00:00, null). [359]
+10:13:29.402-----------> MAssetTransferEXT.doInsert: [AssetTransfer_bb90ae11-dea1-46c2-b52a-1706cdbc00b1]Not inserted - A_Asset_Transfer [359]
+10:13:29.403===========> MAssetTransferEXT.saveError: DBExecuteError - DBExecuteError:ERROR: null value in column "a_transfer_balance_is" of relation "a_asset_transfer" violates not-null constraint
+  Detail: Failing row contains (1000116, 1000057, 1000001, 1000086, 1000967, null, 1000966, Z001-987456-_-_-_-_, null, null, Y, 1, null, null, null, null, null, null, 1000042, 2026-04-20 10:13:29.243, N, N, A, Y, 2026-04-20 00:00:00, 1000042, 2026-04-20 10:13:29.243, 1000051, 1000001, null, null, 1000117, Z001-987456-_-_-_-_, null, Z001-987456-_-_-_-_, 1000965, b7c53b8b-6755-425a-9c47-93ecb0efcb9c, 1000967, 1000966, 1000968, 1000968, 1000968, 1000968, 1000965, CO, DR, N, Cap, null, 1000040, 2026-04-20 00:00:00, null). [359]
+10:13:29.421-----------> Msg.getMsg: NOT found: Transfer Failed [359]
+10:13:46.511-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [443]
+10:15:58.229-----------> MWFActivity.run: MWFNode[50110-(DocPrepare),Action=DocumentAction=PR] [469]
+java.lang.NullPointerException: Cannot invoke "java.sql.Timestamp.equals(java.sql.Timestamp)" because the return value of "org.compiere.model.MDepreciationWorkfile.getDateAcct()" is null
+	at org.compiere.model.MAssetTransfer.prepareIt(MAssetTransfer.java:203)
+	at org.compiere.process.DocumentEngine.prepareIt(DocumentEngine.java:491)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:315)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MAssetTransfer.processIt(MAssetTransfer.java:267)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:15:58.242===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_0c84635e-bc3c-41da-ab17-2e09dd2fa4a7] - AD_WF_Activity.AD_WF_Activity_ID=1003120 [469]
+10:15:58.242===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_0c84635e-bc3c-41da-ab17-2e09dd2fa4a7] - AD_WF_Activity.AD_WF_Activity_ID=1003120 [469]
+10:15:58.289===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_0c84635e-bc3c-41da-ab17-2e09dd2fa4a7] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003246 [469]
+10:15:58.289===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_0c84635e-bc3c-41da-ab17-2e09dd2fa4a7] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003246 [469]
+10:16:25.460-----------> MWFActivity.run: MWFNode[50110-(DocPrepare),Action=DocumentAction=PR] [503]
+java.lang.NullPointerException: Cannot invoke "java.sql.Timestamp.equals(java.sql.Timestamp)" because the return value of "org.compiere.model.MDepreciationWorkfile.getDateAcct()" is null
+	at org.compiere.model.MAssetTransfer.prepareIt(MAssetTransfer.java:203)
+	at org.compiere.process.DocumentEngine.prepareIt(DocumentEngine.java:491)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:315)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MAssetTransfer.processIt(MAssetTransfer.java:267)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:16:25.470===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_1e1d4b02-aa5b-4a39-b97c-d62a59cfdefb] - AD_WF_Activity.AD_WF_Activity_ID=1003123 [503]
+10:16:25.470===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_1e1d4b02-aa5b-4a39-b97c-d62a59cfdefb] - AD_WF_Activity.AD_WF_Activity_ID=1003123 [503]
+10:16:25.511===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_1e1d4b02-aa5b-4a39-b97c-d62a59cfdefb] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003249 [503]
+10:16:25.511===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_1e1d4b02-aa5b-4a39-b97c-d62a59cfdefb] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1003249 [503]
+11:16:51.751-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@3bbea64d (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [438]
+11:17:06.626-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [821]
+11:17:07.132-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [700]
+11:17:07.636-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [438]
+12:18:59.343-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@7d8645b5 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [462]
+13:18:59.425-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1181]
+13:19:00.426-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [367]
+13:19:01.428-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [368]
+15:57:45.815-----------> FactLine.setAmtSource: Source DR Precision 45.219999999999773900000 -> 45.220000 [589]
+15:57:45.815-----------> FactLine.setAmtSource: Source DR Precision 45.219999999999773900000 -> 45.220000 [589]
+15:57:45.835-----------> FactLine.setAmtSource: Source DR Precision -45.219999999999773900000 -> -45.220000 [589]
+15:57:45.836-----------> FactLine.setAmtSource: Source DR Precision -45.219999999999773900000 -> -45.220000 [589]
+15:57:48.014-----------> FactLine.setAmtSource: Source DR Precision 994.840000000000226100000 -> 994.840000 [589]
+15:57:48.015-----------> FactLine.setAmtSource: Source DR Precision 994.840000000000226100000 -> 994.840000 [589]
+15:57:48.022-----------> FactLine.setAmtSource: Source CR Precision 994.840000000000226100000 -> 994.840000 [589]
+21:37:10.717-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [2380]
+21:37:11.223-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [2266]
+21:37:11.728-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [2433]
+23:04:39.155===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [2433]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:444)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+23:07:13.300===========> UiEngineImpl.handleError:  [2394]
+org.zkoss.zk.ui.UiException: Out of bound: 2 while size=0
+	at org.zkoss.zul.Listbox.setSelectedIndex(Listbox.java:917)
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:1776)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+
+23:07:35.991===========> UiEngineImpl.handleError:  [2394]
+org.zkoss.zk.ui.UiException: Out of bound: 2 while size=0
+	at org.zkoss.zul.Listbox.setSelectedIndex(Listbox.java:917)
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:1776)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+
+23:10:24.901===========> UiEngineImpl.handleError:  [2525]
+org.zkoss.zk.ui.UiException: Out of bound: 2 while size=0
+	at org.zkoss.zul.Listbox.setSelectedIndex(Listbox.java:917)
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:1776)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+
+23:17:06.850-----------> Msg.getMsg: NOT found: Credit Memo List [2524]
+23:17:06.878-----------> Msg.getMsg: NOT found: Advance Payment List [2524]
+23:17:22.192===========> UiEngineImpl.handleError:  [2431]
+java.lang.NullPointerException: Cannot invoke "String.contains(java.lang.CharSequence)" because the return value of "org.sysnova.model.MBillChecking.getbillType()" is null
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:3393)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+
+23:18:28.817===========> WInvWiseTAXVATDeduction.getAllInvoiceLine:  Select C_InvoiceLine_ID  from C_InvoiceLine  where isActive='Y' and C_Invoice_ID in () [2431]
+org.postgresql.util.PSQLException: ERROR: syntax error at or near ")"
+  Position: 87; State=42601; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.getAllInvoiceLine(WInvWiseTAXVATDeduction.java:338)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.initForm(WInvWiseTAXVATDeduction.java:286)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.<init>(WInvWiseTAXVATDeduction.java:254)
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:2566)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+
+23:21:12.537-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Save successfully. <br> Make sure your printer is ready.</font><br><font size=2 face=verdana> Bill No : 1776705565813 is saved.</n> [2524]
+23:24:13.674-----------> Msg.getMsg: NOT found: Bill To Be Assigned [2715]
+23:24:49.779-----------> Msg.getMsg: NOT found: Bill To Be Assigned [2524]
+23:25:10.075-----------> Msg.getMsg: NOT found: Bill To Be Assigned [2715]
+23:25:10.914-----------> Msg.getMsg: NOT found: Assignement Saved Successfully. [2715]
+23:25:52.207===========> UiEngineImpl.handleError:  [2715]
+org.zkoss.zk.ui.UiException: Out of bound: 2 while size=0
+	at org.zkoss.zul.Listbox.setSelectedIndex(Listbox.java:917)
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:1776)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+
+23:26:29.573===========> UiEngineImpl.handleError:  [2523]
+org.zkoss.zk.ui.UiException: Out of bound: 2 while size=0
+	at org.zkoss.zul.Listbox.setSelectedIndex(Listbox.java:917)
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:1776)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+	at org.eclipse.jetty.ee8.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:175)
+
+23:29:16.807===========> WInvWiseTAXVATDeduction.getAllInvoiceLine:  Select C_InvoiceLine_ID  from C_InvoiceLine  where isActive='Y' and C_Invoice_ID in () [2715]
+org.postgresql.util.PSQLException: ERROR: syntax error at or near ")"
+  Position: 87; State=42601; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.getAllInvoiceLine(WInvWiseTAXVATDeduction.java:338)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.initForm(WInvWiseTAXVATDeduction.java:286)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.<init>(WInvWiseTAXVATDeduction.java:254)
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:2566)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+
+23:29:59.950-----------> Msg.getMsg: NOT found: Credit Memo List [2715]
+23:29:59.975-----------> Msg.getMsg: NOT found: Advance Payment List [2715]
+23:32:41.328===========> WInvWiseTAXVATDeduction.getAllInvoiceLine:  Select C_InvoiceLine_ID  from C_InvoiceLine  where isActive='Y' and C_Invoice_ID in () [2715]
+org.postgresql.util.PSQLException: ERROR: syntax error at or near ")"
+  Position: 87; State=42601; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.getAllInvoiceLine(WInvWiseTAXVATDeduction.java:338)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.initForm(WInvWiseTAXVATDeduction.java:286)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.<init>(WInvWiseTAXVATDeduction.java:254)
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:2566)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+
+23:36:25.736===========> WInvWiseTAXVATDeduction.getAllInvoiceLine:  Select C_InvoiceLine_ID  from C_InvoiceLine  where isActive='Y' and C_Invoice_ID in () [2523]
+org.postgresql.util.PSQLException: ERROR: syntax error at or near ")"
+  Position: 87; State=42601; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.getAllInvoiceLine(WInvWiseTAXVATDeduction.java:338)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.initForm(WInvWiseTAXVATDeduction.java:286)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.<init>(WInvWiseTAXVATDeduction.java:254)
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:2566)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+
+23:39:16.959===========> WInvWiseTAXVATDeduction.getAllInvoiceLine:  Select C_InvoiceLine_ID  from C_InvoiceLine  where isActive='Y' and C_Invoice_ID in () [2715]
+org.postgresql.util.PSQLException: ERROR: syntax error at or near ")"
+  Position: 87; State=42601; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.getAllInvoiceLine(WInvWiseTAXVATDeduction.java:338)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.initForm(WInvWiseTAXVATDeduction.java:286)
+	at org.sysnova.webui.apps.form.WInvWiseTAXVATDeduction.<init>(WInvWiseTAXVATDeduction.java:254)
+	at org.sysnova.webui.apps.form.WBillChecking.onEvent(WBillChecking.java:2566)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+
+23:42:06.571-----------> Msg.getMsg: NOT found: info [1184]
+23:43:11.281-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>   [1184]
+23:43:13.369-----------> Msg.getMsg: NOT found: info [2523]
+23:43:37.160-----------> Msg.getMsg: NOT found: Select Approve Yes/No [2712]
+23:43:51.394-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>  <font color=red size=3><b> N.B. This Document will be Completed. There will be no further way to forward. </b> </font> [2712]
+23:43:53.868-----------> Msg.getMsg: NOT found: info [2763]
+23:45:46.975-----------> Msg.getMsg: NOT found: Bill To Be Assigned [2712]
+23:46:03.484-----------> Msg.getMsg: NOT found: Bill To Be Assigned [2715]
+23:46:03.636-----------> Msg.getMsg: NOT found: Bill Received Successfully. [2715]
+23:46:14.060-----------> Msg.getMsg: NOT found: Bill To Be Assigned [2712]
+23:47:17.868-----------> Msg.getMsg: NOT found: Bill To Be Assigned [2431]
+
+*** 2026-04-21 00:48:07.857 idempiere Log (CLogFile) ***

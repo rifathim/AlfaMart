@@ -1,0 +1,3 @@
+*** 2026-03-21 03:01:09.236 idempiere Log (CLogFile) ***
+03:01:09.235-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@74eb00b4 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [549]
+03:01:09.713-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@d556385 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [426]

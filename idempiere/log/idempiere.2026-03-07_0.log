@@ -1,0 +1,31 @@
+*** 2026-03-07 12:14:46.532 idempiere Log (CLogFile) ***
+12:14:46.526===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment for Checking, Bill Checking Form, Bill Receive By Treasury] [471]
+12:15:10.202===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment for Checking, Bill Checking Form, Bill Receive By Treasury] [471]
+12:15:18.477===========> UiEngineImpl.handleError:  [470]
+org.adempiere.exceptions.AdempiereException: Foreign ID 969004 not found in M_InOut
+	at org.compiere.model.PO.checkRecordIDCrossTenant(PO.java:6217)
+	at org.compiere.model.PO.save(PO.java:2388)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.onEvent(WQCGoodsRcvMR.java:852)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+
+12:15:32.269===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment for Checking, Bill Checking Form, Bill Receive By Treasury] [470]
+13:16:12.753-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [7834]
+13:16:13.788-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [530]
+13:16:14.809-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [7833]

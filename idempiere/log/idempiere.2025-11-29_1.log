@@ -1,0 +1,128 @@
+*** 2025-11-29 12:16:08.048 idempiere Log (CLogFile) ***
+12:16:08.048 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+12:16:08.049 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+12:16:08.058-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+12:16:11.054-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:16:11.072-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:16:11.072-----------> EMail.isValid: From is invalid=null [26]
+12:16:11.073-----------> EMail.isValid: From is invalid=null [26]
+12:16:11.079-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+12:16:12.902           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+12:16:14.513-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+12:16:15.161-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+12:16:15.505-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+12:16:18.158-----------> Sysnova_Validator.initialize:  [26]
+12:16:18.244-----------> Sysnova_Validator.initialize:  [26]
+12:17:00.533-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [241]
+12:17:00.536-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [241]
+12:17:00.538-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [241]
+12:17:00.545-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [241]
+12:17:00.548-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [241]
+12:17:00.550-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [241]
+12:17:00.552-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [241]
+12:17:00.554-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [241]
+12:17:00.557-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [241]
+12:17:00.559-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [241]
+12:17:00.562-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [241]
+12:17:00.565-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [241]
+12:17:00.567-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [241]
+12:17:00.570-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [241]
+12:17:00.572-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [241]
+12:17:00.575-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [241]
+12:17:00.577-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [241]
+12:17:00.581-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [241]
+12:17:00.583-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [241]
+12:17:00.589-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [241]
+12:17:00.591-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [241]
+12:17:00.593-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [241]
+12:17:00.597-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [241]
+12:17:00.792-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [241]
+12:18:18.350-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [248]
+12:18:40.567-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Exception in org.apache.felix.scr.impl.manager.SingleComponentManager.getService() [24]
+12:21:13.810-----------> GridTable.saveWarning: SaveErrorDataChanged - Name= t_tds(java.lang.String) != DB: T_TDS(java.lang.String) -> New: T_TDS_ID(java.lang.String) [269]
+12:27:04.772-----------> GridTable.saveWarning: FillMandatory - System Element
+ [241]
+12:27:06.050-----------> GridTable.saveWarning: FillMandatory - System Element
+ [269]
+12:27:07.545-----------> GridTable.saveWarning: FillMandatory - System Element
+ [241]
+12:29:03.789===========> DB.executeUpdate: INSERT INTO t_alter_column values('T_TDS','invoicefinancingamt','NUMERIC',null,'N') [SvrProcess_0824eeab-627e-47a7-8616-0637dccb5366] [316]
+org.postgresql.util.PSQLException: ERROR: invalid input syntax for type numeric: "N"
+  Where: SQL statement "alter table t_tds alter column invoicefinancingamt set default 'N'"
+PL/pgSQL function altercolumn(name,name,name,character varying,character varying) line 125 at EXECUTE; State=22P02; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor98.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:944)
+	at org.compiere.util.DB.executeUpdate(DB.java:929)
+	at org.compiere.process.ColumnSync.doIt(ColumnSync.java:191)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+12:29:03.800===========> DB.saveError: DBExecuteError - ERROR: invalid input syntax for type numeric: "N"
+  Where: SQL statement "alter table t_tds alter column invoicefinancingamt set default 'N'"
+PL/pgSQL function altercolumn(name,name,name,character varying,character varying) line 125 at EXECUTE [316]
+12:29:03.800===========> ColumnSync.process: ERROR: invalid input syntax for type numeric: "N"
+  Where: SQL statement "alter table t_tds alter column invoicefinancingamt set default 'N'"
+PL/pgSQL function altercolumn(name,name,name,character varying,character varying) line 125 at EXECUTE - INSERT INTO t_alter_column values('T_TDS','invoicefinancingamt','NUMERIC',null,'N') [316]
+UserError: ERROR: invalid input syntax for type numeric: "N"
+  Where: SQL statement "alter table t_tds alter column invoicefinancingamt set default 'N'"
+PL/pgSQL function altercolumn(name,name,name,character varying,character varying) line 125 at EXECUTE - INSERT INTO t_alter_column values('T_TDS','invoicefinancingamt','NUMERIC',null,'N')
+	at org.compiere.process.ColumnSync.doIt(ColumnSync.java:212)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+
+15:42:03.629-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [193]
+15:42:04.183-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [269]
+15:42:04.698-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [192]
+16:06:25.564-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [192]
+16:06:25.565-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [192]
+16:06:25.565-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [192]
+16:06:25.569-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [192]
+16:06:25.569-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [192]
+16:06:25.569-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [192]
+16:06:25.570-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [192]
+16:06:25.571-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [192]
+16:06:25.571-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [192]
+16:06:25.571-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [192]
+16:06:25.571-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [192]
+16:06:25.571-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [192]
+16:06:25.574-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [192]
+16:06:25.577-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [192]
+16:06:25.579-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [192]
+16:06:25.580-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [192]
+16:06:25.583-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [192]
+16:06:25.584-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [192]
+16:06:25.584-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [192]
+16:06:25.585-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [192]
+16:06:25.586-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [192]
+16:06:25.588-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [192]
+16:06:25.588-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [192]
+16:06:25.622-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [192]

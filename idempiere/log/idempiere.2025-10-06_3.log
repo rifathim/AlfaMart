@@ -1,0 +1,53 @@
+*** 2025-10-06 12:15:50.372 idempiere Log (CLogFile) ***
+12:15:50.371 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+12:15:50.373 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+12:15:50.381-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+12:15:56.857-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:15:56.863-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:15:56.864-----------> EMail.isValid: From is invalid=null [26]
+12:15:56.864-----------> EMail.isValid: From is invalid=null [26]
+12:15:56.869-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+12:15:58.477           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+12:16:00.022-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+12:16:00.560-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+12:16:01.000-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+12:16:03.909-----------> Sysnova_Validator.initialize:  [26]
+12:16:12.188-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [195]
+12:16:12.702-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [190]
+12:16:19.717===========> MOrder.loadPO: C_Order_UU='1db7e7e5-0bab-41df-9e19-2fa011d9df51', SQL=SELECT C_Order_ID,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,DocumentNo,DocStatus,DocAction,C_DocType_ID,C_DocTypeTarget_ID,Description,IsApproved,IsCreditApproved,IsDelivered,IsInvoiced,IsPrinted,IsTransferred,DateOrdered,DatePromised,DateAcct,SalesRep_ID,C_PaymentTerm_ID,C_Currency_ID,InvoiceRule,FreightAmt,DeliveryViaRule,M_Shipper_ID,PriorityRule,TotalLines,GrandTotal,M_Warehouse_ID,M_PriceList_ID,Processing,C_Campaign_ID,C_BPartner_ID,AD_User_ID,POReference,C_Charge_ID,ChargeAmt,Processed,C_BPartner_Location_ID,C_Project_ID,C_Activity_ID,IsSOTrx,DatePrinted,DeliveryRule,FreightCostRule,PaymentRule,IsDiscountPrinted,Posted,IsTaxIncluded,IsSelected,C_Payment_ID,C_CashLine_ID,SendEMail,Bill_User_ID,Bill_BPartner_ID,CopyFrom,Bill_Location_ID,IsSelfService,AD_OrgTrx_ID,User2_ID,User1_ID,C_ConversionType_ID,Pay_Location_ID,Pay_BPartner_ID,Ref_Order_ID,IsDropShip,Volume,Weight,AmountTendered,AmountRefunded,C_POS_ID,DropShip_BPartner_ID,DropShip_Location_ID,DropShip_User_ID,Link_Order_ID,M_FreightCategory_ID,PromotionCode,C_OrderSource_ID,ProcessedOn,IsPayScheduleValid,C_CashPlanLine_ID,C_Order_UU,C_Opportunity_ID,QuotationOrder_ID,ShippingRateInquiry,IsPriviledgedRate,Supplier_Status FROM C_Order WHERE C_Order_UU=? [242]
+org.postgresql.util.PSQLException: ERROR: column "supplier_status" does not exist
+  Position: 1211; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.PO.loadPO(PO.java:1588)
+	at org.compiere.model.PO.loadByUU(PO.java:1500)
+	at org.compiere.model.MTable.getPOByUU(MTable.java:742)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:369)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+
+12:17:09.561-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [242]
+12:17:09.564-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [242]
+12:17:09.571-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [242]
+12:17:09.577-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [242]
+12:17:09.588-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [242]
+12:17:09.601-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [242]
+12:17:09.615-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [242]
+12:17:09.617-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [242]
+12:17:09.618-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [242]
+12:17:09.619-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [242]
+12:17:09.767-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [242]
+12:18:04.058-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [250]

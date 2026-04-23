@@ -1,0 +1,139 @@
+*** 2025-10-07 15:01:11.565 idempiere Log (CLogFile) ***
+15:01:11.563 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+15:01:11.566 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+15:01:11.575-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+15:01:17.398-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+15:01:17.404-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+15:01:17.405-----------> EMail.isValid: From is invalid=null [26]
+15:01:17.405-----------> EMail.isValid: From is invalid=null [26]
+15:01:17.413-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+15:01:18.882           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+15:01:20.279-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+15:01:20.914-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+15:01:21.272-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+15:01:23.714-----------> Sysnova_Validator.initialize:  [26]
+15:03:23.850-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [252]
+15:05:10.541-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000000-Local Purchase Requisition,DocNoSequence_ID=0] [274]
+15:05:10.569===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.C_Activity_ID [274]
+15:05:10.572===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.C_Activity_ID [274]
+15:05:10.573===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.DateRequired [274]
+15:05:10.575===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.DateRequired [274]
+15:05:10.577===========> MRequisitionLineExt.set_Value: Column not found - M_RequisitionLine.A_QTY_Original [274]
+15:05:10.582===========> MRequisitionLineExt.saveError: ColumnNotFound - M_RequisitionLine.A_QTY_Original [274]
+15:06:20.313-----------> MWFActivity.run: MWFNode[1000022-Manager1Approval,Action=UserChoice:AD_Column_ID=11476] [274]
+org.adempiere.exceptions.AdempiereException: Cannot Approve - No Approver
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1309)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:941)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:436)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:291)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:958)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:436)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:291)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:958)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:598)
+
+15:06:31.768===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WRequisitionForm_0ae65e47-6bf1-4646-8f00-5eb3c9a1b395] - AD_WF_Activity.AD_WF_Activity_ID=1000034 [274]
+15:06:31.770===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WRequisitionForm_0ae65e47-6bf1-4646-8f00-5eb3c9a1b395] - AD_WF_Activity.AD_WF_Activity_ID=1000034 [274]
+15:06:31.831===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WRequisitionForm_0ae65e47-6bf1-4646-8f00-5eb3c9a1b395] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1000034 [274]
+15:06:31.833===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WRequisitionForm_0ae65e47-6bf1-4646-8f00-5eb3c9a1b395] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1000034 [274]
+15:16:52.306-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [195]
+15:16:52.308-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [195]
+15:16:52.309-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [195]
+15:16:52.310-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [195]
+15:16:52.311-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [195]
+15:16:52.313-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [195]
+15:16:52.314-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [195]
+15:16:52.317-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [195]
+15:16:52.317-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [195]
+15:16:52.319-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [195]
+15:16:52.465-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [195]
+15:33:14.674===========> DB.executeUpdate: INSERT INTO AD_Workflow_Access (AD_Workflow_ID,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,IsReadWrite,AD_Role_ID,AD_Workflow_Access_UU) VALUES (?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Workflow_Acces_c3448c9d-a55e-436e-9b2b-9bcb7bd5c970] [275]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_workflow_access_pkey"
+  Detail: Key (ad_workflow_id, ad_role_id)=(1000004, 0) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor179.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2763)
+
+15:33:14.680===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_workflow_access_pkey"
+  Detail: Key (ad_workflow_id, ad_role_id)=(1000004, 0) already exists. [275]
+15:33:14.681-----------> MWorkflowAccess.doInsert: [POSaveAD_Workflow_Acces_c3448c9d-a55e-436e-9b2b-9bcb7bd5c970]Not inserted - AD_Workflow_Access [275]
+15:33:14.721===========> MWorkflowAccess.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_workflow_access_pkey"
+  Detail: Key (ad_workflow_id, ad_role_id)=(1000004, 0) already exists. [275]
+15:33:14.723-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_workflow_access_pkey"
+  Detail: Key (ad_workflow_id, ad_role_id)=(1000004, 0) already exists. [275]
+15:33:34.898===========> DB.executeUpdate: INSERT INTO AD_Workflow_Access (AD_Workflow_ID,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,IsReadWrite,AD_Role_ID,AD_Workflow_Access_UU) VALUES (?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Workflow_Acces_d5d3b733-342e-43a6-ac05-238f8bc92e01] [275]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_workflow_access_pkey"
+  Detail: Key (ad_workflow_id, ad_role_id)=(1000004, 0) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor179.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.saveAndNavigate(AbstractADWindowContent.java:1675)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onPrevious(AbstractADWindowContent.java:1131)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:340)
+
+15:33:34.905===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_workflow_access_pkey"
+  Detail: Key (ad_workflow_id, ad_role_id)=(1000004, 0) already exists. [275]
+15:33:34.905-----------> MWorkflowAccess.doInsert: [POSaveAD_Workflow_Acces_d5d3b733-342e-43a6-ac05-238f8bc92e01]Not inserted - AD_Workflow_Access [275]
+15:33:34.922===========> MWorkflowAccess.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_workflow_access_pkey"
+  Detail: Key (ad_workflow_id, ad_role_id)=(1000004, 0) already exists. [275]
+15:33:34.924-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_workflow_access_pkey"
+  Detail: Key (ad_workflow_id, ad_role_id)=(1000004, 0) already exists. [275]

@@ -1,0 +1,545 @@
+*** 2025-11-06 09:49:44.534 idempiere Log (CLogFile) ***
+09:49:44.534 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+09:49:44.536 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+09:49:44.546-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+09:49:50.123-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:49:50.130-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:49:50.130-----------> EMail.isValid: From is invalid=null [26]
+09:49:50.131-----------> EMail.isValid: From is invalid=null [26]
+09:49:50.136-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+09:49:51.657           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+09:49:53.242-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+09:49:54.404-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+09:49:54.810-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+09:49:54.876-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Could not resolve module: org.idempiere.test [312]
+  Unresolved requirement: Import-Package: org.assertj.core.api; version="3.22.0"
+ [24]
+09:49:58.316-----------> Sysnova_Validator.initialize:  [26]
+09:49:58.402-----------> Sysnova_Validator.initialize:  [26]
+09:49:58.416-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Exception in org.apache.felix.scr.impl.manager.SingleComponentManager.getService() [24]
+09:50:00.767-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [197]
+09:50:00.769-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [197]
+09:50:00.771-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [197]
+09:50:00.782-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [197]
+09:50:00.786-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [197]
+09:50:00.791-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [197]
+09:50:00.794-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [197]
+09:50:00.798-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [197]
+09:50:00.803-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [197]
+09:50:00.805-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [197]
+09:50:00.807-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [197]
+09:50:00.809-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [197]
+09:50:00.812-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [197]
+09:50:00.815-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [197]
+09:50:00.817-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [197]
+09:50:00.820-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [197]
+09:50:00.823-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [197]
+09:50:00.828-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [197]
+09:50:00.830-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [197]
+09:50:00.833-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [197]
+09:50:00.836-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [197]
+09:50:00.838-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [197]
+09:50:01.082-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [197]
+09:51:58.534-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [258]
+10:01:50.306===========> MColumn.saveError: FillMandatory - Length [228]
+10:01:50.308-----------> MColumn.save: beforeSave failed - MColumn[0-IsStimulas] [228]
+10:01:50.308-----------> GridTable.saveWarning: FillMandatory - Length [228]
+10:08:06.318-----------> MPInstance.set_Value: ErrorMsg - Value too long - truncated to length=2000 [280]
+10:09:49.696-----------> AbstractWebApp.sessionDestroyed: Failed to cleanup session [199]
+java.lang.NullPointerException: Cannot invoke "javax.servlet.http.HttpSession.removeAttribute(String)" because the return value of "org.zkoss.zk.ui.Session.getNativeSession()" is null
+	at org.zkoss.zk.ui.http.SessionAgent.remove(SessionAgent.java:43)
+	at org.zkoss.zk.ui.http.SimpleSessionCache.remove(SimpleSessionCache.java:45)
+	at org.zkoss.zk.ui.impl.AbstractWebApp.sessionDestroyed(AbstractWebApp.java:379)
+	at org.zkoss.zk.ui.http.WebManager.sessionDestroyed(WebManager.java:527)
+	at org.zkoss.zk.ui.http.HttpSessionListener23.sessionDestroyed(HttpSessionListener23.java:55)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.lambda$onSessionDestroyed$1(SessionHandler.java:708)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1524)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1511)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.onSessionDestroyed(SessionHandler.java:711)
+	at org.eclipse.jetty.session.AbstractSessionManager.invalidate(AbstractSessionManager.java:816)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.expireAll(DefaultSessionIdManager.java:417)
+	at org.eclipse.jetty.session.AbstractSessionManager.scavenge(AbstractSessionManager.java:1146)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.scavenge(DefaultSessionIdManager.java:452)
+	at org.eclipse.jetty.session.HouseKeeper.scavenge(HouseKeeper.java:237)
+	at org.eclipse.jetty.session.HouseKeeper$Runner.run(HouseKeeper.java:53)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:09:49.747-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [188]
+10:09:50.255-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [188]
+10:09:50.781-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [193]
+10:11:35.192-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [196]
+10:11:35.192-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [196]
+10:11:35.192-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [196]
+10:11:35.195-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [196]
+10:11:35.195-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [196]
+10:11:35.195-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [196]
+10:11:35.196-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [196]
+10:11:35.196-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [196]
+10:11:35.196-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [196]
+10:11:35.196-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [196]
+10:11:35.196-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [196]
+10:11:35.197-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [196]
+10:11:35.198-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [196]
+10:11:35.199-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [196]
+10:11:35.201-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [196]
+10:11:35.202-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [196]
+10:11:35.204-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [196]
+10:11:35.206-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [196]
+10:11:35.206-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [196]
+10:11:35.206-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [196]
+10:11:35.207-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [196]
+10:11:35.209-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [196]
+10:11:35.239-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [196]
+10:32:14.517===========> DB.executeUpdate: INSERT INTO AD_Column (AD_Column_ID,Version,Name,Description,Help,AD_Table_ID,ColumnName,FieldLength,IsKey,IsParent,IsMandatory,IsTranslated,IsIdentifier,SeqNo,IsEncrypted,AD_Reference_ID,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,AD_Element_ID,IsUpdateable,IsSelectionColumn,EntityType,IsSyncDatabase,IsAlwaysUpdateable,IsAutocomplete,IsAllowLogging,AD_Column_UU,IsAllowCopy,SeqNoSelection,IsToolbarButton,IsSecure,IsHtml,IsPartitionKey) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Column_548fcf8f-9d07-4dbf-979f-34830aaec227] [188]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(1000154, AD_USER_ID) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor107.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2763)
+
+10:32:14.522===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(1000154, AD_USER_ID) already exists. [188]
+10:32:14.522-----------> MColumn.doInsert: [POSaveAD_Column_548fcf8f-9d07-4dbf-979f-34830aaec227]Not inserted - AD_Column [188]
+10:32:14.551===========> MColumn.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(1000154, AD_USER_ID) already exists. [188]
+10:32:14.553-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(1000154, AD_USER_ID) already exists. [188]
+10:32:23.985===========> DB.executeUpdate: INSERT INTO AD_Column (AD_Column_ID,Version,Name,Description,Help,AD_Table_ID,ColumnName,FieldLength,IsKey,IsParent,IsMandatory,IsTranslated,IsIdentifier,SeqNo,IsEncrypted,AD_Reference_ID,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,AD_Element_ID,IsUpdateable,IsSelectionColumn,EntityType,IsSyncDatabase,IsAlwaysUpdateable,IsAutocomplete,IsAllowLogging,AD_Column_UU,IsAllowCopy,SeqNoSelection,IsToolbarButton,IsSecure,IsHtml,IsPartitionKey) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Column_3ddd5f05-3ed0-4d01-b707-780a35a034d4] [196]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(1000154, AD_USER_ID) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor107.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2763)
+
+10:32:23.989===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(1000154, AD_USER_ID) already exists. [196]
+10:32:23.989-----------> MColumn.doInsert: [POSaveAD_Column_3ddd5f05-3ed0-4d01-b707-780a35a034d4]Not inserted - AD_Column [196]
+10:32:23.998===========> MColumn.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(1000154, AD_USER_ID) already exists. [196]
+10:32:24.006-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_column_name"
+  Detail: Key (ad_table_id, upper(columnname::text))=(1000154, AD_USER_ID) already exists. [196]
+11:56:26.689===========> M_Element.saveError: SaveErrorNotUnique - DB Column Name [228]
+11:56:26.691-----------> M_Element.save: beforeSave failed - M_Element[0-AmountType] [228]
+11:56:26.692-----------> GridTable.saveWarning: SaveErrorNotUnique - DB Column Name [228]
+11:56:54.130===========> M_Element.saveError: SaveErrorNotUnique - DB Column Name [196]
+11:56:54.131-----------> M_Element.save: beforeSave failed - M_Element[0-AmountType] [196]
+11:56:54.132-----------> GridTable.saveWarning: SaveErrorNotUnique - DB Column Name [196]
+12:27:00.794===========> MColumn.saveError: FillMandatory - Length [196]
+12:27:00.795-----------> MColumn.save: beforeSave failed - MColumn[0-Bill_Tax_Deduction] [196]
+12:27:00.795-----------> GridTable.saveWarning: FillMandatory - Length [196]
+12:27:43.518-----------> GridTable.createSelectSql: Failed to parse where clause. whereClause=(AD_Column.AD_Reference_Value_ID=@AD_Reference_ID@) AND  2=3 [228]
+12:27:43.949-----------> GridTable.createSelectSql: Failed to parse where clause. whereClause=(AD_Column.AD_Reference_Value_ID=@AD_Reference_ID@) AND  2=3 [188]
+12:28:03.236-----------> AbstractADWindowContent.onNewCallback: Insert Record disabled for Tab [196]
+12:31:27.401===========> MColumn.saveError: FillMandatory - Length [188]
+12:31:27.402-----------> MColumn.save: beforeSave failed - MColumn[0-billType] [188]
+12:31:27.402-----------> GridTable.saveWarning: FillMandatory - Length [188]
+12:35:26.439===========> MColumn.saveError: FillMandatory - Length [188]
+12:35:26.439-----------> MColumn.save: beforeSave failed - MColumn[0-Bill_Vat_Deduction] [188]
+12:35:26.439-----------> GridTable.saveWarning: FillMandatory - Length [188]
+14:01:57.180-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [196]
+14:02:03.584-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [228]
+14:02:10.139-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [228]
+14:29:03.310-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [188]
+14:29:03.311-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [188]
+14:29:03.311-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [188]
+14:29:03.316-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [188]
+14:29:03.316-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [188]
+14:29:03.316-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [188]
+14:29:03.316-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [188]
+14:29:03.316-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [188]
+14:29:03.316-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [188]
+14:29:03.316-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [188]
+14:29:03.316-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [188]
+14:29:03.317-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [188]
+14:29:03.318-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [188]
+14:29:03.320-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [188]
+14:29:03.321-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [188]
+14:29:03.323-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [188]
+14:29:03.325-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [188]
+14:29:03.326-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [188]
+14:29:03.326-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [188]
+14:29:03.327-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [188]
+14:29:03.328-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [188]
+14:29:03.330-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [188]
+14:29:03.361-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [188]
+15:01:41.556===========> M_Element.saveError: SaveErrorNotUnique - DB Column Name [188]
+15:01:41.556-----------> M_Element.save: beforeSave failed - M_Element[0-Qty] [188]
+15:01:41.557-----------> GridTable.saveWarning: SaveErrorNotUnique - DB Column Name [188]
+15:01:56.762===========> M_Element.saveError: SaveErrorNotUnique - DB Column Name [228]
+15:01:56.763-----------> M_Element.save: beforeSave failed - M_Element[0-Qty] [228]
+15:01:56.767-----------> GridTable.saveWarning: SaveErrorNotUnique - DB Column Name [228]
+15:23:52.125-----------> GridTable.createSelectSql: Failed to parse where clause. whereClause=(AD_Column.AD_Reference_Value_ID=@AD_Reference_ID@) AND  2=3 [196]
+15:23:52.548-----------> GridTable.createSelectSql: Failed to parse where clause. whereClause=(AD_Column.AD_Reference_Value_ID=@AD_Reference_ID@) AND  2=3 [228]
+15:23:58.276-----------> GridTable.saveWarning: FillMandatory - Validation type
+ [196]
+15:32:50.014===========> MColumn.saveError: Error - Invalid identifier: first character must be alphabetic [FKConstraintName] [196]
+15:32:50.014-----------> MColumn.save: beforeSave failed - MColumn[0-Submitted_By_ID] [196]
+15:32:50.014-----------> GridTable.saveWarning: Error - Invalid identifier: first character must be alphabetic [FKConstraintName] [196]
+15:33:23.554===========> MColumn.saveError: Error - Invalid identifier: first character must be alphabetic [FKConstraintName] [196]
+15:33:23.554-----------> MColumn.save: beforeSave failed - MColumn[0-Submitted_By_ID] [196]
+15:33:23.555-----------> GridTable.saveWarning: Error - Invalid identifier: first character must be alphabetic [FKConstraintName] [196]
+15:36:09.846===========> MColumn.saveError: Error - Invalid identifier: first character must be alphabetic [FKConstraintName] [228]
+15:36:09.846-----------> MColumn.save: beforeSave failed - MColumn[1008386-Submitted_By_ID] [228]
+15:36:09.846-----------> GridTable.saveWarning: Error - Invalid identifier: first character must be alphabetic [FKConstraintName] [228]
+15:36:32.396-----------> MPInstance.set_Value: ErrorMsg - Value too long - truncated to length=2000 [257]
+15:40:12.746-----------> GridTable.saveWarning: FillMandatory - Validation type
+ [188]
+15:48:05.311-----------> GridTable.saveWarning: FillMandatory - Reference
+ [196]
+15:59:58.136-----------> GridTable.createSelectSql: Failed to parse where clause. whereClause=(AD_Column.AD_Reference_Value_ID=@AD_Reference_ID@) AND  2=3 [228]
+15:59:58.492-----------> GridTable.createSelectSql: Failed to parse where clause. whereClause=(AD_Column.AD_Reference_Value_ID=@AD_Reference_ID@) AND  2=3 [188]
+16:00:06.199-----------> GridTable.saveWarning: FillMandatory - Validation type
+ [228]
+16:00:11.194===========> DB.executeUpdate: INSERT INTO AD_Reference (AD_Reference_ID,Name,Description,ValidationType,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,EntityType,IsOrderByValue,AD_Reference_UU,ShowInactive) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Reference_802c9b93-aefa-4923-ab75-acc864595c03] [228]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_reference_name"
+  Detail: Key (name)=(DeductionChecklist) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor107.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2763)
+
+16:00:11.197===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_reference_name"
+  Detail: Key (name)=(DeductionChecklist) already exists. [228]
+16:00:11.198-----------> MReference.doInsert: [POSaveAD_Reference_802c9b93-aefa-4923-ab75-acc864595c03]Not inserted - AD_Reference [228]
+16:00:11.212===========> MReference.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_reference_name"
+  Detail: Key (name)=(DeductionChecklist) already exists. [228]
+16:00:11.214-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_reference_name"
+  Detail: Key (name)=(DeductionChecklist) already exists. [228]
+16:00:33.846===========> DB.executeUpdate: INSERT INTO AD_Reference (AD_Reference_ID,Name,Description,ValidationType,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,EntityType,IsOrderByValue,AD_Reference_UU,ShowInactive) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Reference_5128f08d-f9e0-4504-9a2d-a0c2f0d318ee] [228]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_reference_name"
+  Detail: Key (name)=(DeductionChecklist) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor107.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.saveAndNavigate(AbstractADWindowContent.java:1675)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onPrevious(AbstractADWindowContent.java:1131)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:340)
+
+16:00:33.849===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_reference_name"
+  Detail: Key (name)=(DeductionChecklist) already exists. [228]
+16:00:33.849-----------> MReference.doInsert: [POSaveAD_Reference_5128f08d-f9e0-4504-9a2d-a0c2f0d318ee]Not inserted - AD_Reference [228]
+16:00:33.856===========> MReference.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_reference_name"
+  Detail: Key (name)=(DeductionChecklist) already exists. [228]
+16:00:33.857-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_reference_name"
+  Detail: Key (name)=(DeductionChecklist) already exists. [228]
+16:01:14.296===========> DB.executeUpdate: INSERT INTO AD_Reference (AD_Reference_ID,Name,Description,ValidationType,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,EntityType,IsOrderByValue,AD_Reference_UU,ShowInactive) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Reference_454660a7-8850-4cba-83fb-4a5abc9e2961] [196]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_reference_name"
+  Detail: Key (name)=(DeductionChecklist) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor107.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.saveAndNavigate(AbstractADWindowContent.java:1675)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onPrevious(AbstractADWindowContent.java:1131)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:340)
+
+16:01:14.298===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_reference_name"
+  Detail: Key (name)=(DeductionChecklist) already exists. [196]
+16:01:14.298-----------> MReference.doInsert: [POSaveAD_Reference_454660a7-8850-4cba-83fb-4a5abc9e2961]Not inserted - AD_Reference [196]
+16:01:14.314===========> MReference.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_reference_name"
+  Detail: Key (name)=(DeductionChecklist) already exists. [196]
+16:01:14.316-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_reference_name"
+  Detail: Key (name)=(DeductionChecklist) already exists. [196]
+16:44:56.323-----------> MPInstance.set_Value: ErrorMsg - Value too long - truncated to length=2000 [268]
+16:45:47.327===========> M_Element.saveError: SaveErrorNotUnique - DB Column Name [309]
+16:45:47.327-----------> M_Element.save: beforeSave failed - M_Element[0-T_Bill_Checking_ID] [309]
+16:45:47.334===========> PackIn.importXML: importXML: [309]
+org.adempiere.pipo2.exception.POSaveFailedException: Failed to save Element T_Bill_Checking
+	at org.adempiere.pipo2.handler.AdElementHandler.startElement(AdElementHandler.java:92)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:237)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:253)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:253)
+	at org.adempiere.pipo2.PackInHandler.endElement(PackInHandler.java:325)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.endElement(AbstractSAXParser.java:618)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanEndElement(XMLDocumentFragmentScannerImpl.java:1728)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:2899)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:542)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:889)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:825)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1224)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:637)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl.parse(SAXParserImpl.java:326)
+	at java.xml/javax.xml.parsers.SAXParser.parse(SAXParser.java:197)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:172)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:45:47.336===========> PackIn.importXML: importXML: [309]
+java.lang.RuntimeException: Failed to save Element T_Bill_Checking
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:187)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: org.adempiere.pipo2.exception.POSaveFailedException: Failed to save Element T_Bill_Checking
+	at org.adempiere.pipo2.handler.AdElementHandler.startElement(AdElementHandler.java:92)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:237)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:253)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:253)
+	at org.adempiere.pipo2.PackInHandler.endElement(PackInHandler.java:325)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.endElement(AbstractSAXParser.java:618)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanEndElement(XMLDocumentFragmentScannerImpl.java:1728)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:2899)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:542)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:889)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:825)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1224)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:637)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl.parse(SAXParserImpl.java:326)
+	at java.xml/javax.xml.parsers.SAXParser.parse(SAXParser.java:197)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:172)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:45:47.339===========> PackInProcess.doIt: importXML: [309]
+java.lang.RuntimeException: Failed to save Element T_Bill_Checking
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:187)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: org.adempiere.pipo2.exception.POSaveFailedException: Failed to save Element T_Bill_Checking
+	at org.adempiere.pipo2.handler.AdElementHandler.startElement(AdElementHandler.java:92)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:237)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:253)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:253)
+	at org.adempiere.pipo2.PackInHandler.endElement(PackInHandler.java:325)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.endElement(AbstractSAXParser.java:618)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanEndElement(XMLDocumentFragmentScannerImpl.java:1728)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:2899)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:542)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:889)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:825)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1224)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:637)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl.parse(SAXParserImpl.java:326)
+	at java.xml/javax.xml.parsers.SAXParser.parse(SAXParser.java:197)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:172)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:45:47.371===========> PackInProcess.process: Failed to save Element T_Bill_Checking [309]
+org.adempiere.pipo2.exception.POSaveFailedException: Failed to save Element T_Bill_Checking
+	at org.adempiere.pipo2.handler.AdElementHandler.startElement(AdElementHandler.java:92)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:237)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:253)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:253)
+	at org.adempiere.pipo2.PackInHandler.endElement(PackInHandler.java:325)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.endElement(AbstractSAXParser.java:618)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanEndElement(XMLDocumentFragmentScannerImpl.java:1728)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:2899)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:542)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:889)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:825)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1224)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:637)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl.parse(SAXParserImpl.java:326)
+	at java.xml/javax.xml.parsers.SAXParser.parse(SAXParser.java:197)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:172)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+

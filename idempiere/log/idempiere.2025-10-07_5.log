@@ -1,0 +1,259 @@
+*** 2025-10-07 11:47:43.202 idempiere Log (CLogFile) ***
+11:47:43.200 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+11:47:43.203 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+11:47:43.212-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+11:47:49.142-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+11:47:49.153-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+11:47:49.153-----------> EMail.isValid: From is invalid=null [26]
+11:47:49.154-----------> EMail.isValid: From is invalid=null [26]
+11:47:49.159-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+11:47:50.600           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+11:47:52.086-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+11:47:52.673-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+11:47:52.986-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+11:47:55.372-----------> Sysnova_Validator.initialize:  [26]
+11:48:52.414-----------> GenericPO.checkCrossTenant: Table=T_DocWiseSupervisor Record_ID=1000000 Env.AD_Client_ID=11 PO.AD_Client_ID=1000000 writing=false Session=1000239 [284]
+11:48:52.429===========> UiEngineImpl.handleError:  [284]
+org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000239 for table T_DocWiseSupervisor Record_ID=1000000
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.adempiere.model.GenericPO.<init>(GenericPO.java:85)
+	at org.compiere.model.MTable.getPO(MTable.java:641)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:371)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+	at fi.jawsy.jawwa.zk.atmosphere.AtmosphereServerPush$EventListenerWrapper.onEvent(AtmosphereServerPush.java:219)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleInfo.invoke(DesktopImpl.java:1828)
+
+11:49:55.524-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [254]
+11:52:41.403===========> WApprovalWorkflow.getUserActivities: Select AD_WF_Activity_ID,docType_ID,documentno,C_BPartner_ID,preparedby_ID,amount,activityCreatedDate  ,(Select name from C_DocType where C_DocType_ID=docType_ID) as docTypeName ,(Select name from C_BPartner bp where bp.C_BPartner_ID=main.C_BPartner_ID) as bpname ,(Select case when pu.C_BPartner_ID > 0 then (Select name from C_BPartner bp where bp.C_BPartner_ID=pu.C_BPartner_ID) else pu.name end from ad_user pu where pu.AD_User_ID=main.preparedby_ID ) as preparedBy_name ,ad_org_ID  From ( SELECT 	AD_WF_Activity_ID,a.updated as activityCreatedDate ,(case 	when tb.tablename = 'C_Order' then ordr.C_DocType_ID when tb.tablename = 'M_Requisition' then rq.C_DocType_ID    when tb.tablename = 'C_Payment' then pay.C_DocType_ID     when tb.tablename = 'C_RfQ' then rf.C_DocType_ID    when tb.tablename = 'C_Invoice' then inv.C_DocType_ID     end) as docType_ID ,(case 	when tb.tablename = 'C_Order' then ordr.documentno when tb.tablename = 'M_Requisition' then rq.documentno  when tb.tablename = 'C_Payment' then pay.documentno  when tb.tablename = 'C_RfQ' then rf.documentno  when tb.tablename = 'C_Invoice' then inv.documentno  end) as documentno ,(case 	when tb.tablename = 'C_Order' then ordr.C_BPartner_ID   when tb.tablename = 'M_Requisition' then (Select C_BPartner_ID from ad_user usr where usr.ad_user_ID=rq.AD_User_ID) when tb.tablename = 'C_Payment' then pay.C_BPartner_ID  when tb.tablename = 'C_RfQ' then rf.C_BPartner_ID  when tb.tablename = 'C_Invoice' then inv.C_BPartner_ID  end) as C_BPartner_ID ,(case 	when tb.tablename = 'C_Order' then ordr.grandtotal when tb.tablename = 'M_Requisition' then rq.totallines when tb.tablename = 'C_Payment' then pay.payamt  when tb.tablename = 'C_Invoice' then inv.grandtotal  end) as amount ,(case 	when tb.tablename = 'C_Order' then ordr.createdby  when tb.tablename = 'M_Requisition' then rq.createdby when tb.tablename = 'C_Payment' then pay.createdby  when tb.tablename = 'C_RfQ' then rf.createdby  when tb.tablename = 'C_Invoice' then inv.createdby  end) as preparedby_ID  ,(case 	when tb.tablename = 'C_Order' then ordr.ad_org_ID  when tb.tablename = 'M_Requisition' then rq.ad_org_ID when tb.tablename = 'C_Invoice' then inv.ad_org_ID  when tb.tablename = 'C_RfQ' then rf.ad_org_ID   end) as ad_org_ID FROM 	AD_WF_Activity a  Join ad_table tb on (tb.AD_Table_ID = a.AD_Table_ID) Left Join C_Order ordr on (tb.tablename = 'C_Order' and ordr.C_Order_ID = a.record_ID) Left Join M_Requisition rq on (tb.tablename = 'M_Requisition' and rq.M_Requisition_ID = a.record_ID) Left Join C_Payment pay on (tb.tablename = 'C_Payment' and pay.C_Payment_ID = a.record_ID) Left Join C_RFQ rf on (tb.tablename = 'C_RfQ' and rf.C_RFQ_ID = a.record_ID) Left Join C_Invoice inv on (tb.tablename = 'C_Invoice' and inv.C_Invoice_ID = a.record_ID) WHERE 	a.Processed='N' AND a.WFState='OS' AND a.AD_Client_ID=1000000 AND (a.AD_User_ID=?)  AND (case when tb.tablename = 'C_Order' then ordr.C_Order_ID  when tb.tablename = 'M_Requisition' then rq.M_Requisition_ID when tb.tablename = 'C_Payment' then pay.C_Payment_ID  	when tb.tablename = 'C_RfQ' then rf.C_RfQ_ID when tb.tablename = 'C_Invoice' then inv.C_Invoice_ID   end) is not null AND a.AD_Client_ID IN(0,1000000) AND (a.AD_Org_ID IN (0,1000003,1000000,1000001,1000002)) AND  (a.AD_WF_Activity_ID IS NULL OR a.AD_WF_Activity_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=644 AND AD_User_ID<>1000001 AND IsActive='Y'))  ORDER BY a.Created ) main where 1=1  order by  activityCreatedDate  [198]
+org.postgresql.util.PSQLException: ERROR: column rf.c_doctype_id does not exist
+  Hint: Perhaps you meant to reference the column "rq.c_doctype_id".
+  Position: 766; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.getUserActivities(WApprovalWorkflow.java:1189)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.addReceiveLines(WApprovalWorkflow.java:1309)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.<init>(WApprovalWorkflow.java:307)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+
+11:53:00.325-----------> GridTable.saveWarning: FillMandatory - GL Category
+ [280]
+11:53:00.583-----------> GridTable.saveWarning: FillMandatory - GL Category
+ [191]
+11:53:00.869-----------> GridTable.saveWarning: FillMandatory - GL Category
+ [280]
+11:59:02.319===========> FindWindow.parseValue: Object=false [363]
+java.lang.NumberFormatException: For input string: "false"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:668)
+	at java.base/java.lang.Integer.parseInt(Integer.java:786)
+	at org.adempiere.webui.window.FindWindow.parseValue(FindWindow.java:3332)
+	at org.adempiere.webui.window.FindWindow.cmd_saveAdvanced(FindWindow.java:2389)
+	at org.adempiere.webui.window.FindWindow.cmd_ok_Advanced(FindWindow.java:3107)
+	at org.adempiere.webui.window.FindWindow.onEvent(FindWindow.java:1925)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+
+12:01:28.057===========> DB.executeUpdate: INSERT INTO AD_Sequence (Name,CurrentNext,IsAudited,Prefix,StartNewYear,Description,IsActive,IsTableID,AD_Client_ID,AD_Org_ID,Created,CreatedBy,Updated,UpdatedBy,AD_Sequence_ID,IsAutoSequence,StartNo,IncrementNo,CurrentNextSys,AD_Sequence_UU,StartNewMonth,IsOrgLevelSequence) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Sequence_10504ef2-8779-4a99-aa79-59a746045f30] [368]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_sequence_name"
+  Detail: Key (ad_client_id, name)=(1000000, Local Purchase Requisition) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor107.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2868)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2763)
+
+12:01:28.059===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_sequence_name"
+  Detail: Key (ad_client_id, name)=(1000000, Local Purchase Requisition) already exists. [368]
+12:01:28.060-----------> MSequence.doInsert: [POSaveAD_Sequence_10504ef2-8779-4a99-aa79-59a746045f30]Not inserted - AD_Sequence [368]
+12:01:28.083===========> MSequence.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_sequence_name"
+  Detail: Key (ad_client_id, name)=(1000000, Local Purchase Requisition) already exists. [368]
+12:01:28.084-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_sequence_name"
+  Detail: Key (ad_client_id, name)=(1000000, Local Purchase Requisition) already exists. [368]
+12:02:01.468-----------> MPreference.checkCrossTenant: Table=AD_Preference Record_ID=1000000 Env.AD_Client_ID=1000000 PO.AD_Client_ID=11 writing=false Session=1000238 [284]
+12:02:01.469===========> AbstractModelFactory.getPO: (rs) - Table=AD_Preference,Class=class org.compiere.model.MPreference [284]
+java.lang.reflect.InvocationTargetException
+	at jdk.internal.reflect.GeneratedConstructorAccessor62.newInstance(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:242)
+	at org.adempiere.base.AnnotationBasedModelFactory.getPO(AnnotationBasedModelFactory.java:230)
+	at org.compiere.model.MTable.getPO(MTable.java:701)
+	at org.compiere.model.Query.getPO(Query.java:400)
+	at org.compiere.model.Query.firstOnly(Query.java:431)
+	at org.adempiere.webui.util.UserPreference.loadPreference(UserPreference.java:157)
+	at org.adempiere.webui.window.WRecordInfo.dynInit(WRecordInfo.java:312)
+	at org.adempiere.webui.window.WRecordInfo.<init>(WRecordInfo.java:134)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:329)
+caused by: org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000238 for table AD_Preference Record_ID=1000000
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.compiere.model.PO.<init>(PO.java:212)
+	at org.compiere.model.X_AD_Preference.<init>(X_AD_Preference.java:95)
+	at org.compiere.model.MPreference.<init>(MPreference.java:65)
+	at jdk.internal.reflect.GeneratedConstructorAccessor62.newInstance(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:242)
+	at org.adempiere.base.AnnotationBasedModelFactory.getPO(AnnotationBasedModelFactory.java:230)
+	at org.compiere.model.MTable.getPO(MTable.java:701)
+	at org.compiere.model.Query.getPO(Query.java:400)
+	at org.compiere.model.Query.firstOnly(Query.java:431)
+	at org.adempiere.webui.util.UserPreference.loadPreference(UserPreference.java:157)
+	at org.adempiere.webui.window.WRecordInfo.dynInit(WRecordInfo.java:312)
+	at org.adempiere.webui.window.WRecordInfo.<init>(WRecordInfo.java:134)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:329)
+
+12:02:01.475===========> AbstractModelFactory.saveError: Error - Table=AD_Preference,Class=class org.compiere.model.MPreference [284]
+12:02:01.476-----------> MPreference.checkCrossTenant: Table=AD_Preference Record_ID=1000000 Env.AD_Client_ID=1000000 PO.AD_Client_ID=11 writing=false Session=1000238 [284]
+12:02:01.478===========> AbstractModelFactory.getPO: (rs) - Table=AD_Preference,Class=class org.compiere.model.MPreference [284]
+java.lang.reflect.InvocationTargetException
+	at jdk.internal.reflect.GeneratedConstructorAccessor62.newInstance(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:242)
+	at org.adempiere.base.AnnotationBasedModelFactory.getPO(AnnotationBasedModelFactory.java:230)
+	at org.compiere.model.MTable.getPO(MTable.java:714)
+	at org.compiere.model.Query.getPO(Query.java:400)
+	at org.compiere.model.Query.firstOnly(Query.java:431)
+	at org.adempiere.webui.util.UserPreference.loadPreference(UserPreference.java:157)
+	at org.adempiere.webui.window.WRecordInfo.dynInit(WRecordInfo.java:312)
+	at org.adempiere.webui.window.WRecordInfo.<init>(WRecordInfo.java:134)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:329)
+caused by: org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000238 for table AD_Preference Record_ID=1000000
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.compiere.model.PO.<init>(PO.java:212)
+	at org.compiere.model.X_AD_Preference.<init>(X_AD_Preference.java:95)
+	at org.compiere.model.MPreference.<init>(MPreference.java:65)
+	at jdk.internal.reflect.GeneratedConstructorAccessor62.newInstance(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:242)
+	at org.adempiere.base.AnnotationBasedModelFactory.getPO(AnnotationBasedModelFactory.java:230)
+	at org.compiere.model.MTable.getPO(MTable.java:714)
+	at org.compiere.model.Query.getPO(Query.java:400)
+	at org.compiere.model.Query.firstOnly(Query.java:431)
+	at org.adempiere.webui.util.UserPreference.loadPreference(UserPreference.java:157)
+	at org.adempiere.webui.window.WRecordInfo.dynInit(WRecordInfo.java:312)
+	at org.adempiere.webui.window.WRecordInfo.<init>(WRecordInfo.java:134)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:329)
+
+12:02:01.484===========> AbstractModelFactory.saveError: Error - Table=AD_Preference,Class=class org.compiere.model.MPreference [284]
+12:02:01.486-----------> MPreference.checkCrossTenant: Table=AD_Preference Record_ID=1000000 Env.AD_Client_ID=1000000 PO.AD_Client_ID=11 writing=false Session=1000238 [284]
+12:02:01.487===========> AbstractModelFactory.getPO: (rs) - Table=AD_Preference,Class=class org.compiere.model.MPreference [284]
+java.lang.reflect.InvocationTargetException
+	at jdk.internal.reflect.GeneratedConstructorAccessor62.newInstance(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:242)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:222)
+	at org.compiere.model.MTable.getPO(MTable.java:714)
+	at org.compiere.model.Query.getPO(Query.java:400)
+	at org.compiere.model.Query.firstOnly(Query.java:431)
+	at org.adempiere.webui.util.UserPreference.loadPreference(UserPreference.java:157)
+	at org.adempiere.webui.window.WRecordInfo.dynInit(WRecordInfo.java:312)
+	at org.adempiere.webui.window.WRecordInfo.<init>(WRecordInfo.java:134)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:329)
+caused by: org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000238 for table AD_Preference Record_ID=1000000
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.compiere.model.PO.<init>(PO.java:212)
+	at org.compiere.model.X_AD_Preference.<init>(X_AD_Preference.java:95)
+	at org.compiere.model.MPreference.<init>(MPreference.java:65)
+	at jdk.internal.reflect.GeneratedConstructorAccessor62.newInstance(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:242)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:222)
+	at org.compiere.model.MTable.getPO(MTable.java:714)
+	at org.compiere.model.Query.getPO(Query.java:400)
+	at org.compiere.model.Query.firstOnly(Query.java:431)
+	at org.adempiere.webui.util.UserPreference.loadPreference(UserPreference.java:157)
+	at org.adempiere.webui.window.WRecordInfo.dynInit(WRecordInfo.java:312)
+	at org.adempiere.webui.window.WRecordInfo.<init>(WRecordInfo.java:134)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:329)
+
+12:02:01.494===========> AbstractModelFactory.saveError: Error - Table=AD_Preference,Class=class org.compiere.model.MPreference [284]
+12:02:01.495-----------> GenericPO.checkCrossTenant: Table=AD_Preference Record_ID=1000000 Env.AD_Client_ID=1000000 PO.AD_Client_ID=11 writing=false Session=1000238 [284]
+12:02:01.496===========> WRecordInfo.<init>:  [284]
+org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000238 for table AD_Preference Record_ID=1000000
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.adempiere.model.GenericPO.<init>(GenericPO.java:105)
+	at org.compiere.model.MTable.getPO(MTable.java:726)
+	at org.compiere.model.Query.getPO(Query.java:400)
+	at org.compiere.model.Query.firstOnly(Query.java:431)
+	at org.adempiere.webui.util.UserPreference.loadPreference(UserPreference.java:157)
+	at org.adempiere.webui.window.WRecordInfo.dynInit(WRecordInfo.java:312)
+	at org.adempiere.webui.window.WRecordInfo.<init>(WRecordInfo.java:134)
+	at org.adempiere.webui.adwindow.BreadCrumb.onEvent(BreadCrumb.java:329)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+
+12:04:51.170-----------> GridTable.saveWarning: FillMandatory - Document Type
+ [284]
+12:06:30.972-----------> GridTable.saveWarning: FillMandatory - Document Type
+ [382]

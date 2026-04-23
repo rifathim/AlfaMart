@@ -1,0 +1,155 @@
+*** 2025-12-10 11:55:32.626 idempiere Log (CLogFile) ***
+11:55:32.622 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+11:55:32.627 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+11:55:32.642-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+11:55:38.638-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+11:55:38.665-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+11:55:38.666-----------> EMail.isValid: From is invalid=null [26]
+11:55:38.666-----------> EMail.isValid: From is invalid=null [26]
+11:55:38.676-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+11:55:40.662           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+11:55:42.020-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+11:55:42.529-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+11:55:42.818-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+11:55:45.312-----------> Sysnova_Validator.initialize:  [26]
+11:55:45.378-----------> Sysnova_Validator.initialize:  [26]
+11:57:45.576-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [229]
+12:11:41.764===========> MLookupFactory.getLookup_Table: getLookup_Table - T_Bill_Checking: ORDER BY must fully qualified: Bill_Number [166]
+12:11:49.698===========> MLookupFactory.getLookup_TableDirEmbed: No Identifier records found: Checked_By_ID [281]
+12:12:27.631===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [308]
+12:12:43.202-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [309]
+12:12:43.207-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [309]
+12:12:43.211-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [309]
+12:12:43.216-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [309]
+12:12:43.220-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [309]
+12:12:43.233-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [309]
+12:12:43.233-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [309]
+12:12:43.234-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [309]
+12:12:43.239-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [309]
+12:12:43.241-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [309]
+12:12:43.241-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [309]
+12:12:43.241-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [309]
+12:12:43.242-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [309]
+12:12:43.242-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [309]
+12:12:43.242-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [309]
+12:12:43.242-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [309]
+12:12:43.243-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [309]
+12:12:43.248-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [309]
+12:12:43.252-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [309]
+12:12:43.258-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [309]
+12:12:43.263-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [309]
+12:12:43.267-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [309]
+12:12:43.272-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [309]
+12:12:43.272-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [309]
+12:12:43.273-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [309]
+12:12:43.277-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [309]
+12:12:43.282-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [309]
+12:12:43.282-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [309]
+12:12:43.287-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [309]
+12:12:43.291-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [309]
+12:12:43.292-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [309]
+12:12:43.766-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [309]
+12:20:39.500-----------> DefaultProcessFactory.newProcessInstance: /u01/adempiereReports/Acknowledgement_Receipt_Bill_Submission.jasper [304]
+java.lang.ClassNotFoundException: /u01/adempiereReports/Acknowledgement_Receipt_Bill_Submission.jasper cannot be found by org.adempiere.base_12.0.0.qualifier
+	at org.eclipse.osgi.internal.loader.BundleLoader.generateException(BundleLoader.java:541)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass0(BundleLoader.java:536)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass(BundleLoader.java:416)
+	at org.eclipse.osgi.internal.loader.ModuleClassLoader.loadClass(ModuleClassLoader.java:168)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	at org.adempiere.base.DefaultProcessFactory.newProcessInstance(DefaultProcessFactory.java:65)
+	at org.adempiere.base.Core.getProcess(Core.java:197)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:162)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+12:25:27.235-----------> DefaultProcessFactory.newProcessInstance: /u01/adempiereReports/Acknowledgement_Receipt_Bill_Submission.jasper [321]
+java.lang.ClassNotFoundException: /u01/adempiereReports/Acknowledgement_Receipt_Bill_Submission.jasper cannot be found by org.adempiere.base_12.0.0.qualifier
+	at org.eclipse.osgi.internal.loader.BundleLoader.generateException(BundleLoader.java:541)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass0(BundleLoader.java:536)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass(BundleLoader.java:416)
+	at org.eclipse.osgi.internal.loader.ModuleClassLoader.loadClass(ModuleClassLoader.java:168)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	at org.adempiere.base.DefaultProcessFactory.newProcessInstance(DefaultProcessFactory.java:65)
+	at org.adempiere.base.Core.getProcess(Core.java:197)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:162)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+12:27:02.440===========> UiEngineImpl.handleError:  [281]
+java.lang.NullPointerException: Cannot invoke "org.adempiere.webui.component.Combobox.getSelectedItem()" because "this.freportType" is null
+	at org.adempiere.webui.apps.AbstractProcessDialog.saveReportOption(AbstractProcessDialog.java:783)
+	at org.adempiere.webui.apps.AbstractProcessDialog.onEvent(AbstractProcessDialog.java:843)
+	at org.adempiere.webui.apps.ProcessDialog.onEvent(ProcessDialog.java:224)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder.handle(ServletHolder.java:649)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1374)
+	at org.adempiere.webui.sso.filter.SSOWebUIFilter.doFilter(SSOWebUIFilter.java:173)
+	at org.eclipse.jetty.ee8.servlet.FilterHolder.doFilter(FilterHolder.java:171)
+	at org.eclipse.jetty.ee8.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1348)
+
+12:36:48.185-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Exception in org.apache.felix.scr.impl.manager.SingleComponentManager.getService() [24]
+12:42:01.801-----------> GridTable.createSelectSql: Failed to parse where clause. whereClause=(AD_Column.AD_Reference_Value_ID=@AD_Reference_ID@) AND  2=3 [282]
+12:42:02.352-----------> GridTable.createSelectSql: Failed to parse where clause. whereClause=(AD_Column.AD_Reference_Value_ID=@AD_Reference_ID@) AND  2=3 [310]
+12:52:08.765-----------> GridTable.createSelectSql: Failed to parse where clause. whereClause=(AD_Column.AD_Reference_Value_ID=@AD_Reference_ID@) AND  2=3 [393]
+12:52:09.381-----------> GridTable.createSelectSql: Failed to parse where clause. whereClause=(AD_Column.AD_Reference_Value_ID=@AD_Reference_ID@) AND  2=3 [281]
+13:27:42.284-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [548]
+13:27:43.286-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [547]
+13:27:44.290-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [222]
+13:42:44.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [222]
+13:42:45.217-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [222]
+13:42:46.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [522]
+14:11:42.251-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [573]
+14:11:43.215-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [281]
+14:11:44.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [586]
+14:43:50.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [281]
+14:43:51.212-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [665]
+14:43:52.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [281]
+15:44:43.212-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [281]
+15:44:44.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [747]
+15:44:45.215-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [281]
+16:46:42.235-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [281]
+16:46:43.215-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [573]
+16:46:44.215-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [281]
+17:47:43.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [573]
+17:47:44.217-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [281]
+17:47:45.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [747]
+18:48:43.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [665]
+18:48:44.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1198]
+18:48:45.213-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [281]
+19:49:43.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [281]
+19:49:44.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1198]
+19:49:45.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [665]
+20:50:43.214-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [281]
+20:50:44.217-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1494]
+20:50:45.215-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [665]
+21:52:42.233-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [573]
+21:52:43.214-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [665]
+21:52:44.212-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [573]
+22:54:42.233-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [665]
+22:54:43.215-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [281]
+22:54:44.212-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [665]
+23:55:48.215-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [665]
+23:55:49.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [573]
+23:55:50.217-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1648]
+
+*** 2025-12-11 00:56:43.216 idempiere Log (CLogFile) ***

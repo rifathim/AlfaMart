@@ -1,0 +1,22 @@
+*** 2026-04-13 09:52:46.492 idempiere Log (CLogFile) ***
+09:52:46.491-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [3174]
+09:52:47.524-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [366]
+09:52:48.530-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [2988]
+10:32:57.807===========> Doc_AssetTransfer.post:  [886]
+java.lang.IllegalStateException: No DateDoc
+	at org.compiere.acct.Doc.getDateDoc(Doc.java:1821)
+	at org.compiere.acct.FactLine.setDocumentInfo(FactLine.java:360)
+	at org.compiere.acct.Fact.createLine(Fact.java:128)
+	at org.compiere.acct.FactUtil.createSimpleOperation(FactUtil.java:59)
+	at org.compiere.acct.Doc_AssetTransfer.createFacts(Doc_AssetTransfer.java:58)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+11:46:58.791-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@49fccbf5 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [892]

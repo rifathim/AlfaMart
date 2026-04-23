@@ -1,0 +1,222 @@
+*** 2025-10-05 15:09:53.279 idempiere Log (CLogFile) ***
+15:09:53.275 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+15:09:53.282 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+15:09:53.294-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+15:09:59.456-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+15:09:59.464-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+15:09:59.464-----------> EMail.isValid: From is invalid=null [26]
+15:09:59.465-----------> EMail.isValid: From is invalid=null [26]
+15:09:59.473-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+15:10:00.788           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+15:10:02.167-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+15:10:02.950-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+15:10:03.233-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+15:10:05.613-----------> Sysnova_Validator.initialize:  [26]
+15:12:05.774-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [254]
+15:14:09.002===========> MLookup.logLookup: M_Requisition.M_Requisition_ID: Loader - ERROR: column orln.m_requisitionline_id does not exist
+  Hint: Perhaps you meant to reference the column "ln.m_requisitionline_id".
+  Position: 1375, Column=M_Requisition_ID, Table=M_Requisition [262]
+15:14:09.022===========> MLookup.logLookup: M_Requisition.M_Requisition_ID: Loader - ERROR: column orln.m_requisitionline_id does not exist
+  Hint: Perhaps you meant to reference the column "ln.m_requisitionline_id".
+  Position: 1375, Column=M_Requisition_ID, Table=M_Requisition [292]
+15:16:30.622-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [244]
+15:16:30.624-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [244]
+15:16:30.631-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [244]
+15:16:30.632-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [244]
+15:16:30.634-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [244]
+15:16:30.636-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [244]
+15:16:30.637-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [244]
+15:16:30.639-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [244]
+15:16:30.640-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [244]
+15:16:30.642-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [244]
+15:16:30.791-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [244]
+15:18:11.686===========> MLookup.logLookup: M_Requisition.M_Requisition_ID: Loader - ERROR: column rq.ad_userto_id does not exist
+  Hint: Perhaps you meant to reference the column "rq.ad_user_id".
+  Position: 1527, Column=M_Requisition_ID, Table=M_Requisition [352]
+15:18:11.697===========> MLookup.logLookup: M_Requisition.M_Requisition_ID: Loader - ERROR: column rq.ad_userto_id does not exist
+  Hint: Perhaps you meant to reference the column "rq.ad_user_id".
+  Position: 1527, Column=M_Requisition_ID, Table=M_Requisition [344]
+15:23:47.602===========> DB.getKeyNamePairs: SELECT cr.c_rfq_id,cr.documentno  FROM c_rfq cr  WHERE cr.ad_client_id=11  and cr.docstatus in('CO', 'CL')  and cr.isActive='Y'  and exists (  
+select 1
+  from  
+ (
+ select 
+ 	coalesce((select coalesce(sum(col.qtyordered),0) from c_orderline col where col.m_product_ID = rfqData.m_product_ID
+ 		and  col.c_rfqresponse_id  = rfqData.c_rfqresponse_id and col.line < 9000000 and col.isactive ='Y' ),0) orderQty
+ 		,coalesce( max(finalQty),0) rfqQty, rfqData.c_rfq_id
+ from 
+ (
+ select  coalesce(acrlq.quotationqty,rfql.qty ) finalQty
+ , (select crfql.c_rfq_id from c_rfqline crfql where crfql.c_rfqline_id  = acrl.c_rfqline_id fetch first row only  ) c_rfq_id
+ , (select crfql.m_product_ID from c_rfqline crfql where crfql.c_rfqline_id  = acrl.c_rfqline_id fetch first row only  ) m_product_ID
+ , acr.c_rfqresponse_id, rfql.c_rfqline_id
+    from c_rfqresponse acr   
+    join c_rfqresponseline acrl on (acr.c_rfqresponse_ID = acrl.c_rfqresponse_ID) 
+    join C_RfQLineQty rfql on (rfql.c_rfqline_id  = acrl.c_rfqline_id ) 
+    join c_rfqresponselineqty acrlq  on (acrlq.c_rfqresponseline_ID = acrl.c_rfqresponseline_ID) 
+ where acr.c_rfq_id  = cr.c_rfq_id  
+    ) rfqData
+ group by rfqData.c_rfqresponse_id, rfqData.c_rfqline_id, rfqData.m_product_ID,rfqData.c_rfq_id
+ )rfqData1
+ where coalesce(rfqqty,0) - coalesce(orderQty,0) > 0 )  order by documentno  [189]
+org.postgresql.util.PSQLException: ERROR: column cr.docstatus does not exist
+  Position: 80; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.util.DB.getKeyNamePairsEx(DB.java:1825)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1784)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1758)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1735)
+	at org.sysnova.webui.apps.form.WCreatePOFromRFQ.getRFQList(WCreatePOFromRFQ.java:804)
+	at org.sysnova.webui.apps.form.WCreatePOFromRFQ.createSelectionPanel(WCreatePOFromRFQ.java:251)
+	at org.sysnova.webui.apps.form.WCreatePOFromRFQ.<init>(WCreatePOFromRFQ.java:188)
+
+15:24:52.289===========> MLookup.logLookup: M_Requisition.M_Requisition_ID: Loader - ERROR: column rfql.m_requisitionline_id does not exist
+  Hint: Perhaps you meant to reference the column "reql.m_requisitionline_id".
+  Position: 887, Column=M_Requisition_ID, Table=M_Requisition [351]
+15:24:52.308===========> MLookup.logLookup: M_Requisition.M_Requisition_ID: Loader - ERROR: column rfql.m_requisitionline_id does not exist
+  Hint: Perhaps you meant to reference the column "reql.m_requisitionline_id".
+  Position: 887, Column=M_Requisition_ID, Table=M_Requisition [332]
+15:29:47.972===========> DB.getKeyNamePairs: SELECT c_rfq_id,documentno FROM c_rfq  WHERE ad_client_id=11 and isActive='Y' and AD_Org_ID = 50006 and docstatus in ('DR','NA')  [188]
+org.postgresql.util.PSQLException: ERROR: column "docstatus" does not exist
+  Position: 105; State=42703; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.util.DB.getKeyNamePairsEx(DB.java:1825)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1784)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1758)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1735)
+	at org.sysnova.webui.apps.form.WRFQResponseEntry.getRFQList(WRFQResponseEntry.java:673)
+	at org.sysnova.webui.apps.form.WRFQResponseEntry.createSelectionPanel(WRFQResponseEntry.java:254)
+	at org.sysnova.webui.apps.form.WRFQResponseEntry.<init>(WRFQResponseEntry.java:191)
+
+15:37:44.858===========> MLookupFactory.getLookup_Table: No Table Reference Table ID=1000017 [244]
+15:37:44.863===========> MLookupFactory.getLookupInfo: No SQL - M_Product_ID [244]
+15:37:44.866===========> WRequisitionForm.<init>:  [244]
+java.lang.Exception: MLookup.create - no LookupInfo
+	at org.compiere.model.MLookupFactory.get(MLookupFactory.java:85)
+	at org.sysnova.webui.apps.form.WSelfRequisitionAssignment.dynParameter(WSelfRequisitionAssignment.java:425)
+	at org.sysnova.webui.apps.form.WSelfRequisitionAssignment.<init>(WSelfRequisitionAssignment.java:293)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.sysnova.factories.FormFactory.newFormInstance(FormFactory.java:29)
+	at org.adempiere.webui.Extensions.getForm(Extensions.java:92)
+	at org.adempiere.webui.panel.ADForm.openForm(ADForm.java:220)
+	at org.adempiere.webui.desktop.TabbedDesktop.openForm(TabbedDesktop.java:97)
+	at org.adempiere.webui.desktop.DefaultDesktop.openForm(DefaultDesktop.java:1088)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:99)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+15:54:34.363===========> DB.executeUpdate: INSERT INTO AD_Sequence (Name,CurrentNext,IsAudited,StartNewYear,IsActive,IsTableID,AD_Client_ID,AD_Org_ID,Created,CreatedBy,Updated,UpdatedBy,AD_Sequence_ID,IsAutoSequence,StartNo,IncrementNo,CurrentNextSys,AD_Sequence_UU,StartNewMonth,IsOrgLevelSequence) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Sequence_9f17f13a-866f-419f-bc33-1a9eaa04e510] [244]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_sequence_name"
+  Detail: Key (ad_client_id, name)=(11, Purchase Order) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor173.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2763)
+
+15:54:34.373===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_sequence_name"
+  Detail: Key (ad_client_id, name)=(11, Purchase Order) already exists. [244]
+15:54:34.374-----------> MSequence.doInsert: [POSaveAD_Sequence_9f17f13a-866f-419f-bc33-1a9eaa04e510]Not inserted - AD_Sequence [244]
+15:54:34.411===========> MSequence.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_sequence_name"
+  Detail: Key (ad_client_id, name)=(11, Purchase Order) already exists. [244]
+15:54:34.415-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_sequence_name"
+  Detail: Key (ad_client_id, name)=(11, Purchase Order) already exists. [244]
+16:25:41.429-----------> GridTable.saveWarning: FillMandatory - Data Access Level
+ [244]
+16:25:47.439-----------> GridTable.saveWarning: FillMandatory - Data Access Level
+ [188]
+16:25:55.008-----------> GridTable.saveWarning: FillMandatory - Data Access Level
+ [244]
+16:25:59.255-----------> GridTable.saveWarning: FillMandatory - Data Access Level
+ [244]
+16:26:00.252-----------> GridTable.saveWarning: FillMandatory - Data Access Level
+ [244]
+16:26:01.014-----------> GridTable.saveWarning: FillMandatory - Data Access Level
+ [188]
+16:26:01.991-----------> GridTable.saveWarning: FillMandatory - Data Access Level
+ [188]
+16:26:02.244-----------> GridTable.saveWarning: FillMandatory - Data Access Level
+ [188]
+18:02:25.245-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+18:02:26.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [188]
+18:02:27.220-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [188]
+18:33:24.465-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [585]
+18:33:24.977-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [618]
+18:33:25.488-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [618]
+19:04:16.221-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [576]
+19:04:17.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [189]
+19:04:18.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [576]
+20:06:16.222-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+20:06:17.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [618]
+20:06:18.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+21:08:16.221-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [576]
+21:08:17.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [585]
+21:08:18.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [576]
+22:10:16.225-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+22:10:17.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1232]
+22:10:18.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [404]
+23:12:16.224-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [576]
+23:12:17.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1232]
+23:12:18.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1137]
+
+*** 2025-10-06 00:14:16.225 idempiere Log (CLogFile) ***

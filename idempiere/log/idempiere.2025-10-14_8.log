@@ -1,0 +1,24 @@
+*** 2025-10-14 17:02:38.48 idempiere Log (CLogFile) ***
+17:02:38.480 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+17:02:38.481 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+17:02:38.487-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+17:02:44.361-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+17:02:44.368-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+17:02:44.369-----------> EMail.isValid: From is invalid=null [26]
+17:02:44.369-----------> EMail.isValid: From is invalid=null [26]
+17:02:44.382-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+17:02:45.700           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+17:02:47.156-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+17:02:47.764-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+17:02:48.114-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+17:02:48.166-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Could not resolve module: org.idempiere.test [312]
+  Unresolved requirement: Import-Package: org.assertj.core.api; version="3.22.0"
+ [24]
+17:02:50.710-----------> Sysnova_Validator.initialize:  [26]
+17:02:50.795-----------> Sysnova_Validator.initialize:  [26]
+17:04:50.920-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [254]
+18:26:45.796-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [190]
+18:26:46.313-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [191]
+18:26:46.823-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [354]
+
+*** 2025-10-15 02:21:27.662 idempiere Log (CLogFile) ***

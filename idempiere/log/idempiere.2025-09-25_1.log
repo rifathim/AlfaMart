@@ -1,0 +1,31 @@
+*** 2025-09-25 14:18:58.208 idempiere Log (CLogFile) ***
+14:18:58.208 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+14:18:58.209 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+14:18:58.215-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+14:18:58.701-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+14:18:59.298-----------> CPSubsystem: [172.16.9.76]:5702 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+14:18:59.616-----------> Node: [172.16.9.76]:5702 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+14:18:59.619-----------> Node: [172.16.9.76]:5702 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] Config seed port is 5701 and cluster size is 1. Some of the ports seem occupied! [26]
+14:19:05.269-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+14:19:05.277-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+14:19:05.278-----------> EMail.isValid: From is invalid=null [26]
+14:19:05.278-----------> EMail.isValid: From is invalid=null [26]
+14:19:05.284-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+14:19:06.930           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+14:19:10.418-----------> Sysnova_Validator.initialize:  [26]
+14:19:10.671-----------> Incremental2PackActivator.packIn: Installing org.idempiere.tms /META-INF/2Pack_2.2.0_TMSModule.zip ... [167]
+14:20:54.598-----------> Incremental2PackActivator.packIn: org.idempiere.tms /META-INF/2Pack_2.2.0_TMSModule.zip installed [167]
+14:21:10.473-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [235]
+14:31:28.190===========> MLookup.logLookup: M_Requisition.M_Requisition_ID: Loader - ERROR: column orln.m_requisitionline_id does not exist
+  Hint: Perhaps you meant to reference the column "ln.m_requisitionline_id".
+  Position: 1375, Column=M_Requisition_ID, Table=M_Requisition [322]
+14:31:28.206===========> MLookup.logLookup: M_Requisition.M_Requisition_ID: Loader - ERROR: column orln.m_requisitionline_id does not exist
+  Hint: Perhaps you meant to reference the column "ln.m_requisitionline_id".
+  Position: 1375, Column=M_Requisition_ID, Table=M_Requisition [285]
+14:31:28.229-----------> Msg.getMsg: NOT found: Don't Login with * Organization [217]
+14:31:50.534===========> MLookup.logLookup: M_Requisition.M_Requisition_ID: Loader - ERROR: column orln.m_requisitionline_id does not exist
+  Hint: Perhaps you meant to reference the column "ln.m_requisitionline_id".
+  Position: 1375, Column=M_Requisition_ID, Table=M_Requisition [257]
+14:31:50.551===========> MLookup.logLookup: M_Requisition.M_Requisition_ID: Loader - ERROR: column orln.m_requisitionline_id does not exist
+  Hint: Perhaps you meant to reference the column "ln.m_requisitionline_id".
+  Position: 1375, Column=M_Requisition_ID, Table=M_Requisition [269]

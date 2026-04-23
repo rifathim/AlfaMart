@@ -1,0 +1,41 @@
+*** 2026-03-03 10:35:29.291 idempiere Log (CLogFile) ***
+10:35:29.291 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+10:35:29.291 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+10:35:29.294-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+10:35:31.210-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+10:35:31.235-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+10:35:31.236-----------> EMail.isValid: From is invalid=null [35]
+10:35:31.236-----------> EMail.isValid: From is invalid=null [35]
+10:35:31.238-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+10:35:31.897           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+10:35:32.629-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+10:35:32.900-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfatest/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+10:35:33.058-----------> Node: [172.16.9.212]:5701 [adempiere.alfatest/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+10:35:33.949-----------> Sysnova_Validator.initialize:  [35]
+10:35:53.705===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment for Checking, Bill Checking Form, Bill Receive By Treasury] [527]
+10:36:19.496-----------> MProductExt.get_Value: Column not found - M_Product.LT_Labtest_ID [523]
+10:36:19.529-----------> Msg.getMsg: NOT found: <br><br><br><b><font size=3>Confirm Material Receive to Complete</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Material Code</font></td><td BGCOLOR='#33ccff'><font size=3>Order Quantity</font></td><td BGCOLOR='#33ccff'><font size=3>Received Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>101</font></td><td BGCOLOR='#87AFC7'><font size=3>100</font></td><td BGCOLOR='#87AFC7'><font size=3>100</font></td></tr></table><table> [523]
+10:37:34.044-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [535]
+10:41:20.567-----------> ProxyLeakTask.run: Connection leak detection triggered for org.postgresql.jdbc.PgConnection@759831e4 on thread qtp1017973444-459, stack trace follows [442]
+java.lang.Exception: Apparent connection leak detected
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:99)
+	at org.compiere.db.DB_PostgreSQL.getCachedConnection(DB_PostgreSQL.java:633)
+	at org.compiere.db.CConnection.getConnection(CConnection.java:1146)
+	at org.compiere.util.DB.createConnection(DB.java:451)
+	at org.compiere.util.Trx.getConnection(Trx.java:232)
+	at org.compiere.util.Trx.getConnection(Trx.java:211)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:89)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.model.PO.loadPO(PO.java:1568)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.compiere.model.X_C_OrderLine.<init>(X_C_OrderLine.java:84)
+	at org.compiere.model.MOrderLine.<init>(MOrderLine.java:151)
+	at org.compiere.model.MOrderLine.<init>(MOrderLine.java:141)
+
+10:52:22.743-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Make sure your printer is ready.</font><br><font size=2 face=verdana></n><font color=blue face=verdana> GRN Number: 1000011</n> [459]

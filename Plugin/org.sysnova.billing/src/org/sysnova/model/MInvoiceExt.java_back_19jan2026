@@ -1,0 +1,121 @@
+package org.sysnova.model;
+
+import java.sql.ResultSet;
+import java.util.Properties;
+
+import org.compiere.model.MInvoice;
+
+public class MInvoiceExt extends MInvoice{
+
+	private static final long serialVersionUID = 1L;
+
+	public MInvoiceExt(Properties ctx, int C_Invoice_ID, String trxName) {
+		super(ctx, C_Invoice_ID, trxName);
+		// TODO Auto-generated constructor stub
+	}
+
+	public MInvoiceExt(Properties ctx, ResultSet rs, String trxName) {
+		super(ctx, rs, trxName);
+		// TODO Auto-generated constructor stub
+	}
+	
+	//
+
+	public static final String COLUMNNAME_T_LetterOfCredit_ID = "T_LetterOfCredit_ID";
+
+	public void setT_LetterOfCredit_ID(int T_LetterOfCredit_ID) {
+		if (T_LetterOfCredit_ID < 1)
+			set_Value(COLUMNNAME_T_LetterOfCredit_ID, null);
+		else
+			set_Value(COLUMNNAME_T_LetterOfCredit_ID, Integer.valueOf(T_LetterOfCredit_ID));
+	}
+
+	/**
+	 * Get Letter Of Credit.
+	 * 
+	 * @return Letter Of Credit
+	 */
+	public int getT_LetterOfCredit_ID() {
+		Integer ii = (Integer) get_Value(COLUMNNAME_T_LetterOfCredit_ID);
+		if (ii == null)
+			return 0;
+		return ii.intValue();
+	}
+
+	public static final String COLUMNNAME_T_ProformaInvoice_ID = "T_ProformaInvoice_ID";
+
+	public void setT_ProformaInvoice_ID(int T_ProformaInvoice_ID) {
+		if (T_ProformaInvoice_ID < 1)
+			set_Value(COLUMNNAME_T_ProformaInvoice_ID, null);
+		else
+			set_Value(COLUMNNAME_T_ProformaInvoice_ID, Integer.valueOf(T_ProformaInvoice_ID));
+	}
+
+	/**
+	 * Get Proforma Invoice.
+	 * 
+	 * @return Proforma Invoice
+	 */
+	public int getT_ProformaInvoice_ID() {
+		Integer ii = (Integer) get_Value(COLUMNNAME_T_ProformaInvoice_ID);
+		if (ii == null)
+			return 0;
+		return ii.intValue();
+	}
+	
+	public static final String SUPPLIER_STATUS_Manufacturer = "M";
+	/** Procurement provider = P */
+	public static final String SUPPLIER_STATUS_ProcurementProvider = "P";
+	/** Service provider = S */
+	public static final String SUPPLIER_STATUS_ServiceProvider = "S";
+	public static final String COLUMNNAME_Supplier_Status = "Supplier_Status";
+	public void setSupplier_Status (String Supplier_Status)
+	{
+
+		set_Value (COLUMNNAME_Supplier_Status, Supplier_Status);
+	}
+	public String getSupplier_Status ()
+	{
+		return (String)get_Value(COLUMNNAME_Supplier_Status);
+	}
+	//
+	
+//	@Override
+//	public boolean calculateTaxTotal()
+//	{
+//		CalculateTDSVDSInv at=new CalculateTDSVDSInv(getCtx(), getC_Invoice_ID(), get_TrxName());
+//		at.TDSVDS(isReversal(),getC_DocType().getName());
+//		return super.calculateTaxTotal();
+//	}
+	//2025-12-18
+	@Override
+	public boolean calculateTaxTotal()
+	{
+		CalculateTDSVDSInv at=new CalculateTDSVDSInv(getCtx(), getC_Invoice_ID(), get_TrxName());
+		at.TDSVDS(isReversal(),getC_DocType().getName());
+		
+		super.calculateTaxTotal();
+		setGrandTotal(getTotalLines());
+		
+		return true;
+	}
+	
+	public static final String COLUMNNAME_Isinvoicefinancing = "Isinvoicefinancing";
+	
+	public void setIsinvoicefinancing (boolean Isinvoicefinancing)
+	{
+		set_ValueNoCheck (COLUMNNAME_Isinvoicefinancing, Boolean.valueOf(Isinvoicefinancing));
+	}
+	public boolean Isinvoicefinancing () 
+	{
+		Object oo = get_Value(COLUMNNAME_Isinvoicefinancing);
+		if (oo != null) 
+		{
+			 if (oo instanceof Boolean) 
+				 return ((Boolean)oo).booleanValue(); 
+			return "Y".equals(oo);
+		}
+		return false;
+	}
+	
+}

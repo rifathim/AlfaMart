@@ -1,0 +1,20 @@
+*** 2025-11-30 16:18:26.796 idempiere Log (CLogFile) ***
+16:18:26.795 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+16:18:26.799 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+16:18:26.841-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+16:18:31.539-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:18:31.547-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:18:31.547-----------> EMail.isValid: From is invalid=null [26]
+16:18:31.548-----------> EMail.isValid: From is invalid=null [26]
+16:18:31.562-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+16:26:22.995-----------> HikariPool.run: HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=46s974ms664µs544ns). [167]
+16:26:25.865           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+16:26:28.677-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+16:26:29.599-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+16:26:30.067-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+16:26:33.439-----------> Sysnova_Validator.initialize:  [26]
+16:26:33.617-----------> Sysnova_Validator.initialize:  [26]
+16:26:53.034-----------> HikariPool.run: HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m38s674ms306µs79ns). [167]
+16:28:33.767-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [271]
+
+*** 2025-12-02 09:38:10.612 idempiere Log (CLogFile) ***

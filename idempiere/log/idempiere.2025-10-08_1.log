@@ -1,0 +1,67 @@
+*** 2025-10-08 10:18:27.375 idempiere Log (CLogFile) ***
+10:18:27.375 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+10:18:27.376 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+10:18:27.383-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+10:18:34.550-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:18:34.559-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:18:34.559-----------> EMail.isValid: From is invalid=null [26]
+10:18:34.560-----------> EMail.isValid: From is invalid=null [26]
+10:18:34.567-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+10:18:36.599           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+10:18:39.714-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+10:18:41.492-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+10:18:42.007-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+10:18:45.095-----------> Sysnova_Validator.initialize:  [26]
+10:20:45.284-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [267]
+10:22:15.584===========> WCreateRFQFromPR.cmd_Selection: not found - <Checkbox wLXJlc4> [187]
+10:22:41.469-----------> Msg.getMsg: NOT found: <b><font size=1>Confirm RFQ</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Product</font></td><td BGCOLOR='#33ccff'><font size=3>RFQ Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>102_ABC Kecap Manis 600ml</font></td><td BGCOLOR='#87AFC7'><font size=3>1</font></td></tr></table><table> [243]
+10:22:48.281===========> MRfQLineExt.set_Value: Column not found - C_RfQLine.TransportCost [187]
+10:22:48.283===========> MRfQLineExt.saveError: ColumnNotFound - C_RfQLine.TransportCost [187]
+10:22:48.283===========> MRfQLineExt.set_Value: Column not found - C_RfQLine.OthersCost [187]
+10:22:48.287===========> MRfQLineExt.saveError: ColumnNotFound - C_RfQLine.OthersCost [187]
+10:23:46.370-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [191]
+10:23:46.371-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [191]
+10:23:46.373-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [191]
+10:23:46.374-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [191]
+10:23:46.380-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [191]
+10:23:46.382-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [191]
+10:23:46.383-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [191]
+10:23:46.386-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [191]
+10:23:46.386-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [191]
+10:23:46.387-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [191]
+10:23:46.532-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [191]
+10:27:13.582-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [244]
+10:27:13.584-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [244]
+10:27:13.586-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [244]
+10:27:13.588-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [244]
+10:27:13.589-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [244]
+10:27:13.590-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [244]
+10:27:13.592-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [244]
+10:27:13.592-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [244]
+10:27:13.592-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [244]
+10:27:13.593-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [244]
+10:27:13.628-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [244]
+10:27:48.221-----------> ProxyLeakTask.run: Connection leak detection triggered for org.postgresql.jdbc.PgConnection@1c2d97d9 on thread qtp1239186045-187, stack trace follows [181]
+java.lang.Exception: Apparent connection leak detected
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:99)
+	at org.compiere.db.DB_PostgreSQL.getCachedConnection(DB_PostgreSQL.java:633)
+	at org.compiere.db.CConnection.getConnection(CConnection.java:1146)
+	at org.compiere.util.DB.createConnection(DB.java:451)
+	at org.compiere.util.Trx.getConnection(Trx.java:232)
+	at org.compiere.util.Trx.getConnection(Trx.java:211)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:89)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.model.PO.loadPO(PO.java:1568)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.compiere.model.X_M_RequisitionLine.<init>(X_M_RequisitionLine.java:58)
+	at org.compiere.model.MRequisitionLine.<init>(MRequisitionLine.java:148)
+	at org.compiere.model.MRequisitionLine.<init>(MRequisitionLine.java:138)
+
+10:30:04.113===========> WCreateRFQFromPR.cmd_Selection: not found - <Checkbox wLXJ5m4> [187]
+10:30:23.144-----------> Msg.getMsg: NOT found: <b><font size=1>Confirm RFQ</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>Product</font></td><td BGCOLOR='#33ccff'><font size=3>RFQ Quantity</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=3>102_ABC Kecap Manis 600ml</font></td><td BGCOLOR='#87AFC7'><font size=3>500</font></td></tr></table><table> [187]

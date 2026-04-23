@@ -1,0 +1,11 @@
+*** 2026-01-26 15:32:42.508 idempiere Log (CLogFile) ***
+15:32:42.507 Setup.<init>: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [1]
+15:32:42.534 ConfigurationData.load: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiereEnv.properties [1]
+15:32:42.576 AnnotationBasedModelFactory.lambda$0: AnnotationBasedModelFactory loaded 751 classes in 0.481s [43]
+15:33:00.623 Config.test: OK: JavaHome=/usr/lib/jvm/java-17-openjdk-amd64 [235]
+15:33:00.623 Config.test: OK: Version=17.0.17 [235]
+15:33:00.624 ConfigurationData.testAdempiere: OK: AdempiereHome = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere [235]
+15:33:00.626 KeyStoreMgt.<init>: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [235]
+15:33:00.638 ConfigurationData.testAdempiere: OK: KeyStore = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [235]
+15:33:00.638 Config.test: OK: AppsServer = /0.0.0.0 [235]
+15:33:00.647 Config.test: OK: Web Port = 8081 [235]

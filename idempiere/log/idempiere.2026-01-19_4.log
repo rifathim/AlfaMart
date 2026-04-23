@@ -1,0 +1,199 @@
+*** 2026-01-19 14:58:22.174 idempiere Log (CLogFile) ***
+14:58:22.173 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+14:58:22.174 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+14:58:22.177-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+14:58:24.195-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+14:58:24.217-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+14:58:24.218-----------> EMail.isValid: From is invalid=null [35]
+14:58:24.218-----------> EMail.isValid: From is invalid=null [35]
+14:58:24.221-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+14:58:24.910           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+14:58:25.748-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+14:58:26.054-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.adempiere/172.16.253.22:5562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+14:58:26.225-----------> Node: [172.16.9.212]:5701 [adempiere.adempiere/172.16.253.22:5562] [5.3.7] No join method is enabled! Starting standalone. [35]
+14:58:27.332-----------> Sysnova_Validator.initialize:  [35]
+14:58:40.289===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [393]
+14:58:46.572===========> MOrg.loadPO: NO Data found for AD_Org_UU='1000001' [397]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.<init>(PO.java:299)
+	at org.compiere.model.PO.<init>(PO.java:177)
+	at org.compiere.model.X_AD_Org.<init>(X_AD_Org.java:63)
+	at org.compiere.model.MOrg.<init>(MOrg.java:122)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.getWareHouses(WQCGoodsRcvMR.java:2765)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.createSelectionPanel(WQCGoodsRcvMR.java:500)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.<init>(WQCGoodsRcvMR.java:322)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+	at org.sysnova.factories.FormFactory.newFormInstance(FormFactory.java:29)
+	at org.adempiere.webui.Extensions.getForm(Extensions.java:92)
+	at org.adempiere.webui.panel.ADForm.openForm(ADForm.java:220)
+	at org.adempiere.webui.desktop.TabbedDesktop.openForm(TabbedDesktop.java:97)
+	at org.adempiere.webui.desktop.DefaultDesktop.openForm(DefaultDesktop.java:1088)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:99)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+14:58:46.657===========> MWarehouse.loadPO: NO Data found for M_Warehouse_UU='0' [397]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.<init>(PO.java:299)
+	at org.compiere.model.PO.<init>(PO.java:177)
+	at org.compiere.model.X_M_Warehouse.<init>(X_M_Warehouse.java:77)
+	at org.compiere.model.MWarehouse.<init>(MWarehouse.java:137)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.getLocators(WQCGoodsRcvMR.java:2748)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.createSelectionPanel(WQCGoodsRcvMR.java:519)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.<init>(WQCGoodsRcvMR.java:322)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+	at org.sysnova.factories.FormFactory.newFormInstance(FormFactory.java:29)
+	at org.adempiere.webui.Extensions.getForm(Extensions.java:92)
+	at org.adempiere.webui.panel.ADForm.openForm(ADForm.java:220)
+	at org.adempiere.webui.desktop.TabbedDesktop.openForm(TabbedDesktop.java:97)
+	at org.adempiere.webui.desktop.DefaultDesktop.openForm(DefaultDesktop.java:1088)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:99)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+14:59:16.725===========> MOrg.loadPO: NO Data found for AD_Org_UU='1000001' [397]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.<init>(PO.java:299)
+	at org.compiere.model.PO.<init>(PO.java:177)
+	at org.compiere.model.X_AD_Org.<init>(X_AD_Org.java:63)
+	at org.compiere.model.MOrg.<init>(MOrg.java:122)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.getWareHouses(WQCGoodsRcvMR.java:2765)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.createSelectionPanel(WQCGoodsRcvMR.java:500)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.<init>(WQCGoodsRcvMR.java:322)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+	at org.sysnova.factories.FormFactory.newFormInstance(FormFactory.java:29)
+	at org.adempiere.webui.Extensions.getForm(Extensions.java:81)
+	at org.adempiere.webui.panel.ADForm.openForm(ADForm.java:220)
+	at org.adempiere.webui.desktop.TabbedDesktop.openForm(TabbedDesktop.java:97)
+	at org.adempiere.webui.desktop.DefaultDesktop.openForm(DefaultDesktop.java:1088)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:99)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+15:00:10.483===========> DB.getKeyNamePairs: SELECT M_Warehouse_ID,Name  FROM  M_Warehouse  WHERE  isActive='Y' and AD_Org_ID=1000001 and Name=Warehouse Dhaka and isintransit ='N'  AND AD_Client_ID IN(0,1000000) AND (AD_Org_ID IN (1000025,1000069,1000026,1000065,1000066,1000023,1000067,1000024,1000068,1000029,1000061,1000062,1000063,1000064,1000060,1000014,1000058,1000015,1000059,1000016,1000010,1000054,1000011,1000055,1000012,1000056,1000013,1000057,0,1000050,1000051,1000052,1000053,1000003,1000047,1000004,1000048,1000005,1000049,1000006,1000043,1000000,1000044,1000001,1000045,1000002,1000046,1000007,1000008,1000040,1000041,1000042,1000082,1000037,1000038,1000039,1000076,1000072,1000073,1000074,1000075,1000070,1000071)) AND  (M_Warehouse_ID IS NULL OR M_Warehouse_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=190 AND AD_User_ID<>1000019 AND IsActive='Y'))  ORDER BY Name [397]
+org.postgresql.util.PSQLException: ERROR: syntax error at or near "Dhaka"
+  Position: 109; State=42601; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.util.DB.getKeyNamePairsEx(DB.java:1825)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1784)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1758)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1735)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.getWareHouses(WQCGoodsRcvMR.java:2770)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.createSelectionPanel(Unknown Source)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.<init>(Unknown Source)
+
+15:00:10.529===========> MWarehouse.loadPO: NO Data found for M_Warehouse_UU='0' [397]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.<init>(PO.java:299)
+	at org.compiere.model.PO.<init>(PO.java:177)
+	at org.compiere.model.X_M_Warehouse.<init>(X_M_Warehouse.java:77)
+	at org.compiere.model.MWarehouse.<init>(MWarehouse.java:137)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.getLocators(WQCGoodsRcvMR.java:2748)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.createSelectionPanel(Unknown Source)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.<init>(Unknown Source)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481)
+	at org.sysnova.factories.FormFactory.newFormInstance(FormFactory.java:29)
+	at org.adempiere.webui.Extensions.getForm(Extensions.java:81)
+	at org.adempiere.webui.panel.ADForm.openForm(ADForm.java:220)
+	at org.adempiere.webui.desktop.TabbedDesktop.openForm(TabbedDesktop.java:97)
+	at org.adempiere.webui.desktop.DefaultDesktop.openForm(DefaultDesktop.java:1088)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:99)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+15:00:27.509-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [403]
+15:00:37.954===========> DB.getKeyNamePairs: SELECT M_Warehouse_ID,Name  FROM  M_Warehouse  WHERE  isActive='Y' and AD_Org_ID=1000001 and Name=Warehouse Dhaka and isintransit ='N'  AND AD_Client_ID IN(0,1000000) AND (AD_Org_ID IN (1000025,1000069,1000026,1000065,1000066,1000023,1000067,1000024,1000068,1000029,1000061,1000062,1000063,1000064,1000060,1000014,1000058,1000015,1000059,1000016,1000010,1000054,1000011,1000055,1000012,1000056,1000013,1000057,0,1000050,1000051,1000052,1000053,1000003,1000047,1000004,1000048,1000005,1000049,1000006,1000043,1000000,1000044,1000001,1000045,1000002,1000046,1000007,1000008,1000040,1000041,1000042,1000082,1000037,1000038,1000039,1000076,1000072,1000073,1000074,1000075,1000070,1000071)) AND  (M_Warehouse_ID IS NULL OR M_Warehouse_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=190 AND AD_User_ID<>1000019 AND IsActive='Y'))  ORDER BY Name [394]
+org.postgresql.util.PSQLException: ERROR: syntax error at or near "Dhaka"
+  Position: 109; State=42601; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.util.DB.getKeyNamePairsEx(DB.java:1825)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1784)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1758)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1735)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.getWareHouses(WQCGoodsRcvMR.java:2770)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.createSelectionPanel(WQCGoodsRcvMR.java:500)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.<init>(WQCGoodsRcvMR.java:322)
+
+15:02:51.502===========> DB.getKeyNamePairs: SELECT M_Locator_ID,Value  FROM  M_Locator  WHERE Value'=Warehouse Dhaka' AND  M_Warehouse_ID=1000001 AND AD_Client_ID IN(0,1000000) AND (AD_Org_ID IN (1000025,1000069,1000026,1000065,1000066,1000023,1000067,1000024,1000068,1000029,1000061,1000062,1000063,1000064,1000060,1000014,1000058,1000015,1000059,1000016,1000010,1000054,1000011,1000055,1000012,1000056,1000013,1000057,0,1000050,1000051,1000052,1000053,1000003,1000047,1000004,1000048,1000005,1000049,1000006,1000043,1000000,1000044,1000001,1000045,1000002,1000046,1000007,1000008,1000040,1000041,1000042,1000082,1000037,1000038,1000039,1000076,1000072,1000073,1000074,1000075,1000070,1000071)) AND  (M_Locator_ID IS NULL OR M_Locator_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=207 AND AD_User_ID<>1000019 AND IsActive='Y'))  ORDER BY Value [394]
+org.postgresql.util.PSQLException: ERROR: type "value" does not exist
+  Position: 51; State=42704; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.util.DB.getKeyNamePairsEx(DB.java:1825)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1784)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1758)
+	at org.compiere.util.DB.getKeyNamePairs(DB.java:1735)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.getLocators(WQCGoodsRcvMR.java:2755)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.createSelectionPanel(Unknown Source)
+	at org.sysnova.webui.apps.form.WQCGoodsRcvMR.<init>(Unknown Source)
+

@@ -1,0 +1,4 @@
+*** 2026-01-20 11:31:20.225 idempiere Log (CLogFile) ***
+11:31:20.215-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [3591]
+11:31:21.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [927]
+11:31:22.218-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [3584]

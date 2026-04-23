@@ -1,0 +1,84 @@
+*** 2025-10-07 12:13:17.749 idempiere Log (CLogFile) ***
+12:13:17.748 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+12:13:17.749 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+12:13:17.754-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+12:13:23.863-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:13:23.870-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:13:23.870-----------> EMail.isValid: From is invalid=null [26]
+12:13:23.870-----------> EMail.isValid: From is invalid=null [26]
+12:13:23.876-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+12:13:25.684           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+12:13:27.454-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+12:13:28.041-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+12:13:28.360-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+12:13:31.113-----------> Sysnova_Validator.initialize:  [26]
+12:13:44.392===========> GenericPO.loadPO: NO Data found for T_DocWiseSupervisor_ID=1000005 [198]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.adempiere.model.GenericPO.<init>(GenericPO.java:85)
+	at org.compiere.model.MTable.getPO(MTable.java:641)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:371)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+
+12:13:44.407===========> GenericPO.loadPO: NO Data found for T_DocWiseSupervisor_ID=1000004 [198]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.adempiere.model.GenericPO.<init>(GenericPO.java:85)
+	at org.compiere.model.MTable.getPO(MTable.java:641)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:371)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+
+12:13:44.424===========> GenericPO.loadPO: NO Data found for T_DocWiseSupervisor_ID=1000002 [198]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.adempiere.model.GenericPO.<init>(GenericPO.java:85)
+	at org.compiere.model.MTable.getPO(MTable.java:641)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:371)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+
+12:13:44.436===========> GenericPO.loadPO: NO Data found for T_DocWiseSupervisor_ID=1000001 [198]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.adempiere.model.GenericPO.<init>(GenericPO.java:85)
+	at org.compiere.model.MTable.getPO(MTable.java:641)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:371)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+
+12:13:44.453===========> GenericPO.loadPO: NO Data found for T_DocWiseSupervisor_ID=1000000 [198]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.adempiere.model.GenericPO.<init>(GenericPO.java:85)
+	at org.compiere.model.MTable.getPO(MTable.java:641)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:371)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+

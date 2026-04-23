@@ -1,0 +1,500 @@
+*** 2025-10-18 09:55:29.617 idempiere Log (CLogFile) ***
+09:55:29.615 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+09:55:29.618 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+09:55:29.632-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+09:55:36.095-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:55:36.102-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:55:36.102-----------> EMail.isValid: From is invalid=null [26]
+09:55:36.102-----------> EMail.isValid: From is invalid=null [26]
+09:55:36.108-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+09:55:37.645           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+09:55:39.446-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+09:55:40.300-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+09:55:40.683-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+09:55:40.743-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Could not resolve module: org.idempiere.test [312]
+  Unresolved requirement: Import-Package: org.assertj.core.api; version="3.22.0"
+ [24]
+09:55:43.256-----------> Sysnova_Validator.initialize:  [26]
+09:55:43.372-----------> Sysnova_Validator.initialize:  [26]
+09:57:43.545-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [244]
+10:07:47.991-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@777ffe61 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [253]
+10:16:34.282-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [187]
+10:16:34.285-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [187]
+10:16:34.287-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [187]
+10:16:34.289-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [187]
+10:16:34.294-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [187]
+10:16:34.297-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [187]
+10:16:34.299-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [187]
+10:16:34.300-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [187]
+10:16:34.304-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [187]
+10:16:34.306-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [187]
+10:16:34.307-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [187]
+10:16:34.309-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [187]
+10:16:34.311-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [187]
+10:16:34.313-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [187]
+10:16:34.543-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [187]
+10:31:57.497===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:57.500===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:57.623===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:57.625===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:57.656===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:57.658===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:57.680===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:57.682===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:57.768===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:57.770===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:57.820===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:57.823===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:57.872===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:57.875===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:57.936===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:57.944===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.015===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.018===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.106===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.109===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.164===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.167===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.220===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.222===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.268===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.273===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.277===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.280===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.429===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.432===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.519===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.533===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.598===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.602===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.621===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.623===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.626===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.629===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.656===========> MProcess.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.659===========> MProcess.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.701===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:58.703===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:59.113===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:59.115===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:59.421===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:59.423===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:59.655===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:59.658===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:59.841===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:59.844===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:31:59.994===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:31:59.997===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:32:00.390===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:32:00.392===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:32:00.760===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:32:00.763===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:32:00.962===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:32:00.963===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:32:01.068===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [297]
+10:32:01.071===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [297]
+10:32:02.022-----------> PackInHandler.dumpUnresolvedElements: AD_Ref_Table [AD_Client_ID=0, AD_Org_ID=0, AD_Reference_ID=13d00a63-6ab2-4311-977c-90db5c410131, AD_Table_ID=d5607dd8-c6ab-43d7-bc21-e073d537368d, WhereClause=, OrderByClause=, IsActive=Y, IsValueDisplayed=N, EntityType=U, AD_Window_ID=, AD_Ref_Table_UU=9a7ca48f-8cd6-4ff1-b7c4-07987876297f, AD_InfoWindow_ID=, AD_Display=dedb4c49-439d-4ddb-82be-516bea5c11ca, AD_Key=bd768c07-c508-4441-a9c8-40383ab76f3a] unresolved [AD_Table_ID, AD_Display, AD_Key] [297]
+10:32:02.023===========> PackIn.importXML: importXML: [297]
+org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:32:02.026===========> PackIn.importXML: importXML: [297]
+java.lang.RuntimeException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:187)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:32:02.029===========> PackInProcess.doIt: importXML: [297]
+java.lang.RuntimeException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:187)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:32:02.064===========> PackInProcess.process: Unresolved elements [297]
+org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:34:16.955===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [303]
+10:34:16.962===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [303]
+10:34:17.327===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [303]
+10:34:17.329===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [303]
+10:34:17.582===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [303]
+10:34:17.584===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [303]
+10:34:17.760===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [303]
+10:34:17.764===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [303]
+10:34:17.914===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [303]
+10:34:17.917===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [303]
+10:34:18.047===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [303]
+10:34:18.049===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [303]
+10:34:18.282===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [303]
+10:34:18.284===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [303]
+10:34:18.463===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [303]
+10:34:18.465===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [303]
+10:34:18.623===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [303]
+10:34:18.625===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [303]
+10:34:18.727===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [303]
+10:34:18.730===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [303]
+10:34:19.617-----------> PackInHandler.dumpUnresolvedElements: AD_Ref_Table [AD_Client_ID=0, AD_Org_ID=0, AD_Reference_ID=13d00a63-6ab2-4311-977c-90db5c410131, AD_Table_ID=d5607dd8-c6ab-43d7-bc21-e073d537368d, WhereClause=, OrderByClause=, IsActive=Y, IsValueDisplayed=N, EntityType=U, AD_Window_ID=, AD_Ref_Table_UU=9a7ca48f-8cd6-4ff1-b7c4-07987876297f, AD_InfoWindow_ID=, AD_Display=dedb4c49-439d-4ddb-82be-516bea5c11ca, AD_Key=bd768c07-c508-4441-a9c8-40383ab76f3a] unresolved [AD_Table_ID, AD_Display, AD_Key] [303]
+10:34:19.617===========> PackIn.importXML: importXML: [303]
+org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:34:19.620===========> PackIn.importXML: importXML: [303]
+java.lang.RuntimeException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:187)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:34:19.623===========> PackInProcess.doIt: importXML: [303]
+java.lang.RuntimeException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:187)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:34:19.626===========> PackInProcess.process: Unresolved elements [303]
+org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:41:55.433===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [322]
+10:41:55.436===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [322]
+10:41:55.836===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [322]
+10:41:55.839===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [322]
+10:41:56.100===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [322]
+10:41:56.102===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [322]
+10:41:56.301===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [322]
+10:41:56.303===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [322]
+10:41:56.438===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [322]
+10:41:56.441===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [322]
+10:41:56.564===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [322]
+10:41:56.566===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [322]
+10:41:56.796===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [322]
+10:41:56.798===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [322]
+10:41:57.007===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [322]
+10:41:57.010===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [322]
+10:41:57.185===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [322]
+10:41:57.188===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [322]
+10:41:57.282===========> X_AD_Process.set_Value: Column not found - AD_Process.BXS_MBDashboard_ID [322]
+10:41:57.284===========> X_AD_Process.saveError: ColumnNotFound - AD_Process.BXS_MBDashboard_ID [322]
+10:41:58.124-----------> PackInHandler.dumpUnresolvedElements: AD_Ref_Table [AD_Client_ID=0, AD_Org_ID=0, AD_Reference_ID=13d00a63-6ab2-4311-977c-90db5c410131, AD_Table_ID=d5607dd8-c6ab-43d7-bc21-e073d537368d, WhereClause=, OrderByClause=, IsActive=Y, IsValueDisplayed=N, EntityType=U, AD_Window_ID=, AD_Ref_Table_UU=9a7ca48f-8cd6-4ff1-b7c4-07987876297f, AD_InfoWindow_ID=, AD_Display=dedb4c49-439d-4ddb-82be-516bea5c11ca, AD_Key=bd768c07-c508-4441-a9c8-40383ab76f3a] unresolved [AD_Table_ID, AD_Display, AD_Key] [322]
+10:41:58.125===========> PackIn.importXML: importXML: [322]
+org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:41:58.127===========> PackIn.importXML: importXML: [322]
+java.lang.RuntimeException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:187)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:41:58.129===========> PackInProcess.doIt: importXML: [322]
+java.lang.RuntimeException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:187)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+10:41:58.133===========> PackInProcess.process: Unresolved elements [322]
+org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+11:15:25.483-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:25.485-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:25.487-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:25.489-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:25.491-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:25.494-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:25.496-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:26.387-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:26.388-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:26.389-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:26.391-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:26.392-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:26.394-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:26.396-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.013-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.014-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.050-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.052-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.054-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.056-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.057-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.059-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.061-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.063-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.066-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.068-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.071-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.073-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.076-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.079-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.081-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.084-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.086-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.088-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.090-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.094-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.097-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.102-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.106-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.108-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.112-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.115-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.117-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.119-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.121-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.123-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.125-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.399-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.516-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.517-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.518-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.520-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:27.522-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.280-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.282-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.283-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.285-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.286-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.288-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.289-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.291-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.294-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.296-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.297-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.299-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.301-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.303-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.304-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.306-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.308-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.672-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.674-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.675-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.676-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.677-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.679-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.681-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.683-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.685-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.686-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.688-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.689-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.689-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.690-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.690-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.691-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.692-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.692-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.692-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.698-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.699-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.701-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.702-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.704-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:15:28.705-----------> JRTextFieldFactory.createObject: The 'isStretchWithOverflow' attribute is deprecated. Use the 'textAdjust' attribute instead. [256]
+11:42:18.841-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [353]
+11:42:19.359-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [521]
+11:42:19.873-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [561]
+12:15:12.347-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [686]
+12:15:12.857-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [521]
+12:15:13.370-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [521]
+12:15:46.484-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [353]
+12:15:47.001-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [353]
+12:15:47.517-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [284]

@@ -1,0 +1,6 @@
+*** 2026-02-03 15:00:48.737 idempiere Log (CLogFile) ***
+15:00:48.734 ConfigurationData.load: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiereEnv.properties [1]
+15:00:49.015 AnnotationBasedModelFactory.lambda$0: AnnotationBasedModelFactory loaded 751 classes in 0.464s [40]
+15:00:49.726 Config.test: OK: JavaHome=/usr/lib/jvm/java-17-openjdk-amd64 [1]
+
+*** 2026-02-03 15:00:49.726 idempiere Log (CLogFile) ***

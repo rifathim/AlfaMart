@@ -1,0 +1,84 @@
+*** 2026-04-15 13:06:01.745 idempiere Log (CLogFile) ***
+13:06:01.744 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+13:06:01.745 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+13:06:01.748-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+13:06:03.730-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+13:06:03.751-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+13:06:03.751-----------> EMail.isValid: From is invalid=null [35]
+13:06:03.752-----------> EMail.isValid: From is invalid=null [35]
+13:06:03.754-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+13:06:04.369           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+13:06:05.103-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+13:06:05.421-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+13:06:05.597-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+13:06:06.445-----------> Sysnova_Validator.initialize:  [35]
+13:08:06.555-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [477]
+14:04:46.250-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [403]
+14:05:17.138-----------> Msg.getMsg: NOT found: ProcessError [717]
+14:05:17.138===========> ProcessUtil.startJavaProcess: org.adempiere.report.jasper.ReportStarter [717]
+org.adempiere.exceptions.AdempiereException: Can not load report from path: /u01/adempiereReports/PurchaseOrder_printformat.jasper
+	at org.adempiere.report.jasper.ReportStarter.startProcess0(ReportStarter.java:271)
+	at org.adempiere.report.jasper.ReportStarter.startProcess(ReportStarter.java:206)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:245)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+
+14:11:33.155===========> Doc_AssetAddition.post:  [652]
+org.adempiere.exceptions.AdempiereException: No account defined for this organization / currency 
+
+Create an account on the bank account window for the organization / currency, the POS payments will be created on the defined account
+	at org.compiere.model.MAssetAcct.forA_Asset_ID(MAssetAcct.java:180)
+	at org.compiere.acct.Doc_AssetAddition.getA_Asset_Acct(Doc_AssetAddition.java:176)
+	at org.compiere.acct.Doc_AssetAddition.createFacts(Doc_AssetAddition.java:74)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:339)
+	at org.compiere.acct.Doc.postImmediate(Doc.java:249)
+	at org.compiere.acct.Doc.manualPosting(Doc.java:286)
+	at org.adempiere.webui.apps.AEnv.postImmediate(AEnv.java:387)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$48.onCallback(AbstractADWindowContent.java:3879)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$48.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.window.Dialog$1.onCallback(Dialog.java:342)
+	at org.adempiere.webui.window.Dialog$1.onCallback(Dialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+
+15:01:45.814-----------> Msg.getMsg: NOT found: Save Confirmation [399]
+15:02:05.469-----------> Msg.translate: NOT found: WarehouseLocatorConflict [791]
+15:02:05.564-----------> Msg.translate: NOT found: WarehouseLocatorConflict [791]
+15:02:05.438-----------> MInOutLineExt.save: beforeSave - MInOutLine[0,M_Product_ID=1003642,QtyEntered=10.000000,MovementQty=10.000000,M_AttributeSetInstance_ID=0] [791]
+org.adempiere.exceptions.WarehouseLocatorConflictException: WarehouseLocatorConflict Warehouse: null Locator: L-A001 Line No: 10
+	at org.compiere.model.MInOutLine.beforeSave(MInOutLine.java:659)
+	at org.compiere.model.PO.save(PO.java:2433)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.shipment_Save(WApproveRejectPOReturn.java:4391)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn.payment_Save(WApproveRejectPOReturn.java:2105)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:2011)
+	at org.sysnova.webui.apps.form.WApproveRejectPOReturn$6.onCallback(WApproveRejectPOReturn.java:1)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:337)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+	at org.zkoss.zk.ui.AbstractComponent.setPage0(AbstractComponent.java:524)
+	at org.zkoss.zk.ui.AbstractComponent.setPageBefore(AbstractComponent.java:438)
+	at org.zkoss.zk.ui.AbstractComponent.setPage(AbstractComponent.java:401)
+	at org.zkoss.zk.ui.AbstractComponent.detach(AbstractComponent.java:1966)
+	at org.adempiere.webui.component.Messagebox.close(Messagebox.java:573)
+	at org.adempiere.webui.component.Messagebox.validateOnClose(Messagebox.java:553)
+	at org.adempiere.webui.component.Messagebox.onEvent(Messagebox.java:528)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+
+15:02:05.576-----------> Msg.translate: NOT found: WarehouseLocatorConflict [791]
+15:02:31.805-----------> Msg.getMsg: NOT found: Document not saved.Please try Again. <br>
+<font color=red size=3>Error : SalesOrder :590006(Line Not Saved) Not Completed.
+The reason May be:null
+ Please Contact System Admin
+ [791]

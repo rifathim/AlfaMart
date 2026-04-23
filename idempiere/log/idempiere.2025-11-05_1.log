@@ -1,0 +1,71 @@
+*** 2025-11-05 10:29:37.133 idempiere Log (CLogFile) ***
+10:29:37.132 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+10:29:37.134 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+10:29:37.139-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+10:29:43.861-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:29:43.937-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:29:43.939-----------> EMail.isValid: From is invalid=null [26]
+10:29:43.940-----------> EMail.isValid: From is invalid=null [26]
+10:29:43.947-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+10:29:45.780           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+10:29:47.532-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+10:29:48.393-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+10:29:48.747-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+10:29:48.799-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Could not resolve module: org.idempiere.test [312]
+  Unresolved requirement: Import-Package: org.assertj.core.api; version="3.22.0"
+ [24]
+10:29:51.607-----------> Sysnova_Validator.initialize:  [26]
+10:29:51.688-----------> Sysnova_Validator.initialize:  [26]
+10:30:21.863-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [232]
+10:30:21.865-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [232]
+10:30:21.868-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [232]
+10:30:21.885-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [232]
+10:30:21.888-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [232]
+10:30:21.891-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [232]
+10:30:21.893-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [232]
+10:30:21.895-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [232]
+10:30:21.897-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [232]
+10:30:21.899-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [232]
+10:30:21.901-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [232]
+10:30:21.904-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [232]
+10:30:21.906-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [232]
+10:30:21.909-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [232]
+10:30:21.911-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [232]
+10:30:21.913-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [232]
+10:30:21.915-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [232]
+10:30:21.916-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [232]
+10:30:21.918-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [232]
+10:30:21.921-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [232]
+10:30:21.923-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [232]
+10:30:21.925-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [232]
+10:30:22.226-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [232]
+10:31:51.782-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [239]
+10:51:42.749-----------> AbstractWebApp.sessionDestroyed: Failed to cleanup session [186]
+java.lang.NullPointerException: Cannot invoke "javax.servlet.http.HttpSession.removeAttribute(String)" because the return value of "org.zkoss.zk.ui.Session.getNativeSession()" is null
+	at org.zkoss.zk.ui.http.SessionAgent.remove(SessionAgent.java:43)
+	at org.zkoss.zk.ui.http.SimpleSessionCache.remove(SimpleSessionCache.java:45)
+	at org.zkoss.zk.ui.impl.AbstractWebApp.sessionDestroyed(AbstractWebApp.java:379)
+	at org.zkoss.zk.ui.http.WebManager.sessionDestroyed(WebManager.java:527)
+	at org.zkoss.zk.ui.http.HttpSessionListener23.sessionDestroyed(HttpSessionListener23.java:55)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.lambda$onSessionDestroyed$1(SessionHandler.java:708)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1524)
+	at org.eclipse.jetty.server.handler.ContextHandler$ScopedContext.run(ContextHandler.java:1511)
+	at org.eclipse.jetty.ee8.nested.SessionHandler$CoreSessionManager.onSessionDestroyed(SessionHandler.java:711)
+	at org.eclipse.jetty.session.AbstractSessionManager.invalidate(AbstractSessionManager.java:816)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.expireAll(DefaultSessionIdManager.java:417)
+	at org.eclipse.jetty.session.AbstractSessionManager.scavenge(AbstractSessionManager.java:1146)
+	at org.eclipse.jetty.session.DefaultSessionIdManager.scavenge(DefaultSessionIdManager.java:452)
+	at org.eclipse.jetty.session.HouseKeeper.scavenge(HouseKeeper.java:237)
+	at org.eclipse.jetty.session.HouseKeeper$Runner.run(HouseKeeper.java:53)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+10:51:42.765-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [326]
+10:51:43.291-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [231]
+10:51:43.811-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [182]
+
+*** 2025-11-05 10:51:54.399 idempiere Log (CLogFile) ***

@@ -1,0 +1,5 @@
+*** 2026-04-22 03:01:07.172 idempiere Log (CLogFile) ***
+03:01:07.171-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@52a089b6 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [724]
+12:23:32.404-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [461]
+12:23:33.409-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1026]
+12:23:34.414-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [461]

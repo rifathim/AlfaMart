@@ -1,0 +1,196 @@
+*** 2025-12-18 17:10:46.062 idempiere Log (CLogFile) ***
+17:10:46.061 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+17:10:46.065 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+17:10:46.073-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+17:10:51.501-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+17:10:51.530-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+17:10:51.532-----------> EMail.isValid: From is invalid=null [26]
+17:10:51.533-----------> EMail.isValid: From is invalid=null [26]
+17:10:51.545-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+17:10:53.879           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+17:10:56.884-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+17:10:57.571-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+17:10:57.940-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+17:11:01.255-----------> Sysnova_Validator.initialize:  [26]
+17:11:01.357-----------> Sysnova_Validator.initialize:  [26]
+17:11:14.614===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [163]
+17:13:01.590-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [218]
+17:13:03.528===========> DB.executeUpdate: INSERT INTO AD_Process_Access (AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,IsReadWrite,AD_Process_ID,AD_Role_ID,AD_Process_Access_UU) VALUES (?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Process_Access_93b0fb24-27aa-4e46-aa94-792f67a3a803] [253]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_process_access_pkey"
+  Detail: Key (ad_process_id, ad_role_id)=(1000138, 1000003) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2763)
+
+17:13:03.542===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_process_access_pkey"
+  Detail: Key (ad_process_id, ad_role_id)=(1000138, 1000003) already exists. [253]
+17:13:03.542-----------> MProcessAccess.doInsert: [POSaveAD_Process_Access_93b0fb24-27aa-4e46-aa94-792f67a3a803]Not inserted - AD_Process_Access [253]
+17:13:03.653===========> MProcessAccess.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_process_access_pkey"
+  Detail: Key (ad_process_id, ad_role_id)=(1000138, 1000003) already exists. [253]
+17:13:03.667-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_process_access_pkey"
+  Detail: Key (ad_process_id, ad_role_id)=(1000138, 1000003) already exists. [253]
+17:13:16.057-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [253]
+17:13:16.075-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [253]
+17:13:16.091-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [253]
+17:13:16.110-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [253]
+17:13:16.136-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [253]
+17:13:16.154-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [253]
+17:13:16.155-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [253]
+17:13:16.155-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [253]
+17:13:16.160-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [253]
+17:13:16.160-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [253]
+17:13:16.161-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [253]
+17:13:16.161-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [253]
+17:13:16.161-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [253]
+17:13:16.162-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [253]
+17:13:16.162-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [253]
+17:13:16.162-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [253]
+17:13:16.162-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [253]
+17:13:16.175-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [253]
+17:13:16.185-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [253]
+17:13:16.194-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [253]
+17:13:16.207-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [253]
+17:13:16.216-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [253]
+17:13:16.226-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [253]
+17:13:16.226-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [253]
+17:13:16.227-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [253]
+17:13:16.241-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [253]
+17:13:16.254-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [253]
+17:13:16.254-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [253]
+17:13:16.265-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Cash Bill Receive By Treasury [253]
+17:13:16.276-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [253]
+17:13:16.291-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Treasury Payment [253]
+17:13:16.304-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Multiple Bill Payment [253]
+17:13:16.304-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Approval Status_Bill Approval Status [253]
+17:13:16.304-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report For Bill Checker [253]
+17:13:16.315-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [253]
+17:13:16.315-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report [253]
+17:13:16.315-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [253]
+17:13:17.341-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [253]
+17:13:28.009-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Parent Report [251]
+17:13:28.015-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Group Defaults [251]
+17:13:28.019-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Depreciation Table [251]
+17:13:28.024-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Convention Report [251]
+17:13:28.030-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Depreciation Method [251]
+17:13:28.076===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [251]
+17:13:28.624===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [251]
+17:14:05.765-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [250]
+17:14:05.771-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [250]
+17:14:05.775-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [250]
+17:14:05.780-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [250]
+17:14:05.786-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [250]
+17:14:05.793-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [250]
+17:14:05.794-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [250]
+17:14:05.794-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [250]
+17:14:05.803-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [250]
+17:14:05.803-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [250]
+17:14:05.804-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [250]
+17:14:05.804-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [250]
+17:14:05.804-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [250]
+17:14:05.804-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [250]
+17:14:05.804-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [250]
+17:14:05.805-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [250]
+17:14:05.805-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [250]
+17:14:05.811-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [250]
+17:14:05.819-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [250]
+17:14:05.825-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [250]
+17:14:05.830-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [250]
+17:14:05.835-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [250]
+17:14:05.840-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [250]
+17:14:05.840-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [250]
+17:14:05.840-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [250]
+17:14:05.847-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [250]
+17:14:05.852-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [250]
+17:14:05.852-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [250]
+17:14:05.857-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Multiple Bill Payment [250]
+17:14:05.865-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Cash Bill Receive By Treasury [250]
+17:14:05.865-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [250]
+17:14:05.873-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Treasury Payment [250]
+17:14:05.873-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Approval Status_Bill Approval Status [250]
+17:14:05.873-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report For Bill Checker [250]
+17:14:05.878-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [250]
+17:14:05.878-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report [250]
+17:14:05.884-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [250]
+17:14:05.998-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Parent Report [250]
+17:14:05.998-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Group Defaults [250]
+17:14:05.998-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Depreciation Table [250]
+17:14:05.998-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Convention Report [250]
+17:14:05.998-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Depreciation Method [250]
+17:14:06.004-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [250]
+17:14:06.023===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [250]
+17:14:06.437===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [250]
+17:14:59.709-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [251]
+17:14:59.719-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [251]
+17:14:59.727-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [251]
+17:14:59.734-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [251]
+17:14:59.743-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [251]
+17:14:59.744-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [251]
+17:14:59.744-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [251]
+17:14:59.745-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [251]
+17:14:59.753-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [251]
+17:14:59.754-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [251]
+17:14:59.755-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [251]
+17:14:59.756-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [251]
+17:14:59.756-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [251]
+17:14:59.757-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [251]
+17:14:59.757-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [251]
+17:14:59.758-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [251]
+17:14:59.759-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [251]
+17:14:59.770-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [251]
+17:14:59.781-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [251]
+17:14:59.791-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [251]
+17:14:59.800-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [251]
+17:14:59.811-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [251]
+17:14:59.821-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [251]
+17:14:59.821-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [251]
+17:14:59.822-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [251]
+17:14:59.836-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [251]
+17:14:59.846-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [251]
+17:14:59.846-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [251]
+17:14:59.855-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Multiple Bill Payment [251]
+17:14:59.863-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Cash Bill Receive By Treasury [251]
+17:14:59.863-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [251]
+17:14:59.873-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Treasury Payment [251]
+17:14:59.873-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Approval Status_Bill Approval Status [251]
+17:14:59.873-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report For Bill Checker [251]
+17:14:59.883-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [251]
+17:14:59.884-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Bill Status Report [251]
+17:14:59.894-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [251]
+17:15:00.103-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Parent Report [251]
+17:15:00.104-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Group Defaults [251]
+17:15:00.108-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Depreciation Table [251]
+17:15:00.109-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Convention Report [251]
+17:15:00.109-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Depreciation Method [251]
+17:15:00.122-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [251]
+17:15:00.154===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [251]
+17:15:00.618===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [251]

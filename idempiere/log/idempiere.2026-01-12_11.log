@@ -1,0 +1,42 @@
+*** 2026-01-12 16:07:27.29 idempiere Log (CLogFile) ***
+16:07:27.289 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+16:07:27.290 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+16:07:27.293-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+16:07:29.311-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+16:07:29.350-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+16:07:29.350-----------> EMail.isValid: From is invalid=null [35]
+16:07:29.351-----------> EMail.isValid: From is invalid=null [35]
+16:07:29.353-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+16:07:30.020           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+16:07:30.904-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+16:07:31.196-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.adempiere/172.16.253.22:5562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+16:07:31.366-----------> Node: [172.16.9.212]:5701 [adempiere.adempiere/172.16.253.22:5562] [5.3.7] No join method is enabled! Starting standalone. [35]
+16:07:32.521-----------> Sysnova_Validator.initialize:  [35]
+16:07:46.363===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [468]
+16:09:02.819===========> Doc_InOut.post:  [526]
+java.lang.NullPointerException: Cannot invoke "java.sql.PreparedStatement.setInt(int, int)" because "pstmt" is null
+	at org.compiere.acct.Doc_InOut.createFacts(Doc_InOut.java:904)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:339)
+	at org.compiere.acct.Doc.postImmediate(Doc.java:249)
+	at org.compiere.acct.Doc.manualPosting(Doc.java:286)
+	at org.adempiere.webui.apps.AEnv.postImmediate(AEnv.java:387)
+	at org.adempiere.webui.acct.WAcctViewer$2.onCallback(WAcctViewer.java:1366)
+	at org.adempiere.webui.acct.WAcctViewer$2.onCallback(WAcctViewer.java:1)
+	at org.adempiere.webui.window.Dialog$1.onCallback(Dialog.java:342)
+	at org.adempiere.webui.window.Dialog$1.onCallback(Dialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+
+16:09:32.721-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [535]
+16:11:14.278-----------> Msg.getMsg: NOT found: DR not created: [470]
+16:11:14.280-----------> Doc_InOut.createFacts: DR not created: DocLine=[1000292,null|0.0-0.0,M_Product_ID=1000067,Qty=5,Amt=0.0] [470]
+16:11:24.819-----------> Msg.getMsg: NOT found: DR not created: [522]
+16:11:24.820-----------> Doc_InOut.createFacts: DR not created: DocLine=[1000292,null|0.0-0.0,M_Product_ID=1000067,Qty=5,Amt=0.0] [522]
+16:14:32.858-----------> Fact.isAcctBalanced: NO - Diff=65.25 - Fact[MInOut[1000189-1000067,DocStatus=CO],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [522]
+16:14:33.054-----------> Fact.isSourceBalanced: NO - Diff=65.25 - Fact[MInOut[1000189-1000067,DocStatus=CO],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [522]
+16:14:55.670-----------> Fact.isAcctBalanced: NO - Diff=65.25 - Fact[MInOut[1000189-1000067,DocStatus=CO],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [459]
+16:14:55.712-----------> Fact.isSourceBalanced: NO - Diff=65.25 - Fact[MInOut[1000189-1000067,DocStatus=CO],AcctSchema[1000000-Alfamart Trading Bangladesh Limited UN/36 Taka],PostType=A] [459]
+
+*** 2026-01-13 09:47:14.596 idempiere Log (CLogFile) ***

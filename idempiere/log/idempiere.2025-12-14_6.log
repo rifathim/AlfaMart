@@ -1,0 +1,96 @@
+*** 2025-12-14 15:38:04.025 idempiere Log (CLogFile) ***
+15:38:04.014 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+15:38:04.026 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+15:38:04.039-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+15:38:04.667-----------> DB.isBuildOK: Build Version Error 
+
+The program assumes build version 12.0.0.qualifier, but database has build version 11.0.0.qualifier. 
+This is likely to cause hard to fix errors. 
+Please contact administrator. [26]
+15:38:07.332-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+15:38:07.339-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+15:38:07.340-----------> EMail.isValid: From is invalid=null [26]
+15:38:07.340-----------> EMail.isValid: From is invalid=null [26]
+15:38:07.345-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+15:38:09.483           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+15:38:11.221-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+15:38:11.820-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.sysnova_vat/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+15:38:12.207-----------> Node: [172.16.9.76]:5701 [adempiere.sysnova_vat/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+15:38:14.796-----------> Sysnova_Validator.initialize:  [26]
+15:38:14.882-----------> Sysnova_Validator.initialize:  [26]
+15:38:14.977-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Table Name Not Found - AD_RequiredPlugin [24]
+15:38:15.235-----------> Incremental2PackActivator.packIn: Installing org.idempiere.tms /META-INF/2Pack_2.2.0_TMSModule.zip ... [180]
+15:38:31.210===========> UiEngineImpl.handleError:  [191]
+java.lang.IllegalArgumentException: Table Name Not Found - AD_UserDef_Theme
+	at org.compiere.model.Query.<init>(Query.java:156)
+	at org.compiere.model.MUserDefTheme.getAll(MUserDefTheme.java:93)
+	at org.compiere.model.MUserDefTheme.getBestMatch(MUserDefTheme.java:143)
+	at org.compiere.model.MUserDefThemeDetail.get(MUserDefThemeDetail.java:81)
+	at org.adempiere.webui.theme.ThemeManager.getThemeResource(ThemeManager.java:191)
+	at org.adempiere.webui.WLogin.doCreatePart(WLogin.java:70)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.AdempiereWebUI.onEvent(AdempiereWebUI.java:684)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+
+15:38:37.153===========> UiEngineImpl.handleError:  [186]
+java.lang.IllegalArgumentException: Table Name Not Found - AD_UserDef_Theme
+	at org.compiere.model.Query.<init>(Query.java:156)
+	at org.compiere.model.MUserDefTheme.getAll(MUserDefTheme.java:93)
+	at org.compiere.model.MUserDefTheme.getBestMatch(MUserDefTheme.java:143)
+	at org.compiere.model.MUserDefThemeDetail.get(MUserDefThemeDetail.java:81)
+	at org.adempiere.webui.theme.ThemeManager.getThemeResource(ThemeManager.java:191)
+	at org.adempiere.webui.WLogin.doCreatePart(WLogin.java:70)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.AdempiereWebUI.onEvent(AdempiereWebUI.java:684)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+
+15:40:13.949===========> UiEngineImpl.handleError:  [190]
+java.lang.IllegalArgumentException: Table Name Not Found - AD_UserDef_Theme
+	at org.compiere.model.Query.<init>(Query.java:156)
+	at org.compiere.model.MUserDefTheme.getAll(MUserDefTheme.java:93)
+	at org.compiere.model.MUserDefTheme.getBestMatch(MUserDefTheme.java:143)
+	at org.compiere.model.MUserDefThemeDetail.get(MUserDefThemeDetail.java:81)
+	at org.adempiere.webui.theme.ThemeManager.getThemeResource(ThemeManager.java:191)
+	at org.adempiere.webui.WLogin.doCreatePart(WLogin.java:70)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.AdempiereWebUI.onEvent(AdempiereWebUI.java:684)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+	at org.zkoss.zk.ui.impl.EventProcessor.process(EventProcessor.java:138)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.processEvent(UiEngineImpl.java:1888)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.process(UiEngineImpl.java:1660)
+	at org.zkoss.zk.ui.impl.UiEngineImpl.execUpdate(UiEngineImpl.java:1323)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.process(DHtmlUpdateServlet.java:528)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doGet(DHtmlUpdateServlet.java:404)
+	at org.zkoss.zk.au.http.DHtmlUpdateServlet.doPost(DHtmlUpdateServlet.java:412)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:523)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.eclipse.jetty.ee8.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1155)
+
+15:40:14.975-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [249]
+15:40:58.477-----------> Incremental2PackActivator.packIn: org.idempiere.tms /META-INF/2Pack_2.2.0_TMSModule.zip installed [180]

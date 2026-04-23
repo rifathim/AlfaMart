@@ -1,0 +1,21 @@
+*** 2026-03-10 10:26:46.919 idempiere Log (CLogFile) ***
+10:26:46.919 Setup.<init>: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [1]
+10:26:46.954 ConfigurationData.load: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiereEnv.properties [1]
+10:26:47.073 AnnotationBasedModelFactory.lambda$0: AnnotationBasedModelFactory loaded 751 classes in 0.516s [43]
+10:26:54.655 Config.test: OK: JavaHome=/usr/lib/jvm/java-17-openjdk-amd64 [235]
+10:26:54.656 Config.test: OK: Version=17.0.17 [235]
+10:26:54.656 ConfigurationData.testAdempiere: OK: AdempiereHome = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere [235]
+10:26:54.667 KeyStoreMgt.<init>: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [235]
+10:26:54.672 ConfigurationData.testAdempiere: OK: KeyStore = /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/jettyhome/etc/keystore [235]
+10:26:54.673 Config.test: OK: AppsServer = /0.0.0.0 [235]
+10:26:54.684 Config.test: OK: Web Port = 8081 [235]
+10:26:54.746 Config.test: OK: SSL Port = 8444 [235]
+10:26:54.747 ConfigPostgreSQL.test: OK: Database Server = /172.16.9.50 [235]
+10:26:54.769 ConfigPostgreSQL.test: OK: Database Port = 7562 [235]
+10:26:54.971===========> ConfigPostgreSQL.testJDBC: org.postgresql.util.PSQLException: FATAL: password authentication failed for user "postgres" [235]
+10:26:54.972-----------> ConfigPostgreSQL.test: Error connecting: jdbc:postgresql://172.16.9.50:7562/template1 - postgres/******** [235]
+10:26:54.972 ConfigPostgreSQL.test: OK: System Connection = jdbc:postgresql://172.16.9.50:7562/template1 [235]
+10:26:55.072 ConfigPostgreSQL.test: OK: Database User = adempiere [235]
+10:26:55.073 ConfigurationData.testMail: OK: EMail not configured [235]
+
+*** 2026-03-10 10:26:58.482 idempiere Log (CLogFile) ***

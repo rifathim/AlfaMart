@@ -1,0 +1,474 @@
+*** 2025-12-11 10:18:22.544 idempiere Log (CLogFile) ***
+10:18:22.543 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+10:18:22.547 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+10:18:22.557-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+10:18:27.073-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:18:27.098-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:18:27.098-----------> EMail.isValid: From is invalid=null [26]
+10:18:27.099-----------> EMail.isValid: From is invalid=null [26]
+10:18:27.104-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+10:18:28.987           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+10:18:30.508-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+10:18:31.069-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+10:18:31.432-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+10:18:33.948-----------> Sysnova_Validator.initialize:  [26]
+10:18:34.022-----------> Sysnova_Validator.initialize:  [26]
+10:20:34.175-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [228]
+10:30:14.328===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [221]
+10:30:37.895-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [275]
+10:30:37.901-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [275]
+10:30:37.906-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [275]
+10:30:37.910-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [275]
+10:30:37.915-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [275]
+10:30:37.929-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [275]
+10:30:37.929-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [275]
+10:30:37.930-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [275]
+10:30:37.936-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [275]
+10:30:37.937-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [275]
+10:30:37.937-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [275]
+10:30:37.937-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [275]
+10:30:37.937-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [275]
+10:30:37.938-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [275]
+10:30:37.938-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [275]
+10:30:37.938-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [275]
+10:30:37.939-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [275]
+10:30:37.943-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [275]
+10:30:37.948-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [275]
+10:30:37.954-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [275]
+10:30:37.958-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [275]
+10:30:37.967-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [275]
+10:30:37.974-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [275]
+10:30:37.974-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [275]
+10:30:37.975-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [275]
+10:30:37.980-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [275]
+10:30:37.985-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [275]
+10:30:37.985-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [275]
+10:30:37.991-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [275]
+10:30:37.997-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [275]
+10:30:37.997-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [275]
+10:30:38.570-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [275]
+10:49:18.113===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [223]
+10:49:40.424-----------> Msg.getMsg: NOT found: Bill To Be Assigned [275]
+10:49:40.526===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [275]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.<init>(WBillCheckAssignment.java:180)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+
+10:49:46.334-----------> Msg.getMsg: NOT found: Bill To Be Assigned [375]
+10:49:46.432===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [375]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.onEvent(WBillCheckAssignment.java:391)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+
+10:55:29.585-----------> Msg.getMsg: NOT found: Bill To Be Assigned [275]
+10:55:29.672===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [275]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.<init>(WBillCheckAssignment.java:180)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+
+10:55:34.152-----------> Msg.getMsg: NOT found: Bill To Be Assigned [275]
+10:55:34.263===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [275]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.onEvent(WBillCheckAssignment.java:391)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+
+11:00:37.112-----------> Msg.getMsg: NOT found: Bill To Be Assigned [375]
+11:00:37.192===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [375]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.<init>(WBillCheckAssignment.java:180)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+
+11:00:50.591-----------> Msg.getMsg: NOT found: Bill To Be Assigned [275]
+11:00:50.694===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [275]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.<init>(WBillCheckAssignment.java:180)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+
+11:00:55.057-----------> Msg.getMsg: NOT found: Bill To Be Assigned [275]
+11:00:55.137===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [275]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.onEvent(WBillCheckAssignment.java:391)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+
+11:07:38.432-----------> Msg.getMsg: NOT found: Bill To Be Assigned [275]
+11:07:38.508===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [275]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.<init>(WBillCheckAssignment.java:180)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+
+11:07:48.623-----------> Msg.getMsg: NOT found: Bill To Be Assigned [379]
+11:07:48.710===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [379]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.onEvent(WBillCheckAssignment.java:391)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+
+11:08:03.910-----------> Msg.getMsg: NOT found: Bill To Be Assigned [275]
+11:08:03.959===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [275]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.clear(WBillCheckAssignment.java:928)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.cmd_save(WBillCheckAssignment.java:861)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment$1.onCallback(WBillCheckAssignment.java:771)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment$1.onCallback(WBillCheckAssignment.java:1)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:337)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+
+11:08:04.135-----------> Msg.getMsg: NOT found: Assignement Saved Successfully. [275]
+11:11:55.524-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000053-Bill Checking,DocNoSequence_ID=0] [375]
+11:11:55.591-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Save successfully. <br> Make sure your printer is ready.</font><br><font size=2 face=verdana> Bill No : BILL20251211 is saved.</n> [375]
+11:12:10.755-----------> Msg.getMsg: NOT found: Bill To Be Assigned [463]
+11:12:10.828===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [463]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.<init>(WBillCheckAssignment.java:180)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+
+11:12:20.407-----------> Msg.getMsg: NOT found: Bill To Be Assigned [275]
+11:12:20.484===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [275]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.clear(WBillCheckAssignment.java:928)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.cmd_save(WBillCheckAssignment.java:861)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment$1.onCallback(WBillCheckAssignment.java:771)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment$1.onCallback(WBillCheckAssignment.java:1)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:337)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+
+11:12:20.665-----------> Msg.getMsg: NOT found: Assignement Saved Successfully. [275]
+11:13:32.527-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Exception in org.apache.felix.scr.impl.manager.SingleComponentManager.getService() [24]
+11:19:34.376-----------> Msg.getMsg: NOT found: Bill To Be Assigned [463]
+11:43:52.397===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [518]
+11:46:06.448-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000053-Bill Checking,DocNoSequence_ID=0] [546]
+11:46:06.497-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Save successfully. <br> Make sure your printer is ready.</font><br><font size=2 face=verdana> Bill No : BL00001 is saved.</n> [546]
+11:46:29.976-----------> Msg.getMsg: NOT found: Bill To Be Assigned [546]
+11:46:30.057===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [546]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.<init>(WBillCheckAssignment.java:180)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+
+11:46:35.464-----------> Msg.getMsg: NOT found: Bill To Be Assigned [546]
+11:46:35.589===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [546]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.onEvent(WBillCheckAssignment.java:391)
+	at org.zkoss.zk.ui.AbstractComponent.onEvent(AbstractComponent.java:3170)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3140)
+	at org.zkoss.zk.ui.AbstractComponent.service(AbstractComponent.java:3082)
+
+11:46:58.911-----------> Msg.getMsg: NOT found: Bill To Be Assigned [518]
+11:46:59.004===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [518]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor27.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.clear(WBillCheckAssignment.java:928)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.cmd_save(WBillCheckAssignment.java:861)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment$1.onCallback(WBillCheckAssignment.java:771)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment$1.onCallback(WBillCheckAssignment.java:1)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:337)
+	at org.adempiere.webui.window.FDialog$1.onCallback(FDialog.java:1)
+	at org.adempiere.webui.component.Messagebox.onPageDetached(Messagebox.java:586)
+
+11:46:59.263-----------> Msg.getMsg: NOT found: Assignement Saved Successfully. [518]
+11:47:26.336===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [518]
+12:03:31.936-----------> ProxyLeakTask.run: Connection leak detection triggered for org.postgresql.jdbc.PgConnection@21681ce8 on thread qtp1970968387-376, stack trace follows [161]
+java.lang.Exception: Apparent connection leak detected
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:99)
+	at org.compiere.db.DB_PostgreSQL.getCachedConnection(DB_PostgreSQL.java:633)
+	at org.compiere.db.CConnection.getConnection(CConnection.java:1146)
+	at org.compiere.util.DB.createConnection(DB.java:451)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.sysnova.webui.apps.form.WApprovalWorkflow.getUserActivitiesCount(Unknown Source)
+

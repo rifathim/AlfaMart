@@ -1,0 +1,144 @@
+package org.sysnova.process;
+
+import org.compiere.model.MBPartner;
+import org.compiere.process.SvrProcess;
+import org.compiere.util.DB;
+import org.json.simple.JSONArray;
+import org.json.simple.JSONObject;
+import org.json.simple.parser.JSONParser;
+
+/**
+ * Normal iDempiere process that uses a hardcoded JSON string for testing,
+ * and creates multiple Business Partners into C_BPartner.
+ */
+public class CreateBPartnerAPI extends SvrProcess {
+
+    // Hardcoded JSON payload for testing
+    private String jsonPayload = "{\n" +
+            "  \"records\": [\n" +
+            "    {\n" +
+            "      \"Name\": \"ABC Traders\",\n" +
+            "      \"Value\": \"ABC001\",\n" +
+            "      \"IsCustomer\": true,\n" +
+            "      \"IsVendor\": false,\n" +
+            "      \"C_BP_Group_ID\": 103\n" +
+            "    },\n" +
+            "    {\n" +
+            "      \"Name\": \"XYZ Suppliers\",\n" +
+            "      \"Value\": \"XYZ001\",\n" +
+            "      \"IsCustomer\": false,\n" +
+            "      \"IsVendor\": true,\n" +
+            "      \"C_BP_Group_ID\": 104\n" +
+            "    }\n" +
+            "  ]\n" +
+            "}";
+
+    @Override
+    protected void prepare() {
+        // Normally you'd load process parameters here
+    }
+
+    @Override
+    protected String doIt() throws Exception {
+        if (jsonPayload == null || jsonPayload.trim().isEmpty()) {
+            throw new Exception("JsonPayload is empty");
+        }
+
+        JSONParser parser = new JSONParser();
+        JSONObject root = (JSONObject) parser.parse(jsonPayload);
+
+        JSONArray records = (JSONArray) root.get("records");
+        if (records == null) {
+            throw new Exception("Missing 'records' array in JSON");
+        }
+
+        int createdCount = 0;
+
+        for (Object obj : records) {
+            JSONObject bpData = (JSONObject) obj;
+
+            String name = (String) bpData.get("Name");
+            String value = (String) bpData.get("Value");
+            Boolean isCustomer = (Boolean) bpData.get("IsCustomer");
+            Boolean isVendor = (Boolean) bpData.get("IsVendor");
+            Long groupIDLong = (Long) bpData.get("C_BP_Group_ID");
+            int groupID = (groupIDLong != null) ? groupIDLong.intValue() : 0;
+
+            if (name == null || name.isEmpty() ||
+                value == null || value.isEmpty() ||
+                groupID <= 0) {
+                throw new Exception("Missing required fields (Name, Value, C_BP_Group_ID)");
+            }
+
+            // Check if BP already exists by Value
+            int existingID = DB.getSQLValue(get_TrxName(),
+                "SELECT C_BPartner_ID FROM C_BPartner WHERE Value=?", value);
+
+            if (existingID > 0) {
+                addLog("Skipped existing BP: " + value);
+                continue;
+            }
+
+            MBPartner bp = new MBPartner(getCtx(), 0, get_TrxName());
+            bp.setName(name);
+            bp.setValue(value);
+            bp.setC_BP_Group_ID(groupID);
+            bp.setIsCustomer(isCustomer != null && isCustomer);
+            bp.setIsVendor(isVendor != null && isVendor);
+
+            bp.saveEx();
+            createdCount++;
+        }
+
+        return createdCount + " Business Partners created successfully.";
+    }
+}
+//    @Override
+//    protected String doIt() throws Exception {
+//        if (jsonPayload == null || jsonPayload.trim().isEmpty()) {
+//            throw new Exception("JsonPayload parameter is empty");
+//        }
+//
+//        JSONParser parser = new JSONParser();
+//        JSONObject root = (JSONObject) parser.parse(jsonPayload);
+//        JSONArray records = (JSONArray) root.get("records");
+//
+//        if (records == null) {
+//            throw new Exception("Missing 'records' array in JSON");
+//        }
+//
+//        int createdCount = 0;
+//
+//        for (Object obj : records) {
+//            JSONObject bpData = (JSONObject) obj;
+//
+//            String name = (String) bpData.get("Name");
+//            String value = (String) bpData.get("Value");
+//            Boolean isCustomer = (Boolean) bpData.get("IsCustomer");
+//            Boolean isVendor = (Boolean) bpData.get("IsVendor");
+//            Long groupIDLong = (Long) bpData.get("C_BP_Group_ID");
+//            int groupID = (groupIDLong != null) ? groupIDLong.intValue() : 0;
+//
+//            if (name == null || name.isEmpty() || value == null || value.isEmpty() || groupID <= 0) {
+//                throw new Exception("Missing required fields (Name, Value, C_BP_Group_ID)");
+//            }
+//
+//            int existingID = DB.getSQLValue(get_TrxName(),
+//                    "SELECT C_BPartner_ID FROM C_BPartner WHERE Value=?", value);
+//            if (existingID > 0) {
+//                addLog("Skipped existing BP: " + value);
+//                continue;
+//            }
+//
+//            MBPartner bp = new MBPartner(getCtx(), 0, get_TrxName());
+//            bp.setName(name);
+//            bp.setValue(value);
+//            bp.setC_BP_Group_ID(groupID);
+//            bp.setIsCustomer(isCustomer != null && isCustomer);
+//            bp.setIsVendor(isVendor != null && isVendor);
+//            bp.saveEx();
+//            createdCount++;
+//        }
+//
+//        return createdCount + " Business Partners created successfully.";
+//    }

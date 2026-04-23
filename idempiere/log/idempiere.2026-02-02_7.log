@@ -1,0 +1,77 @@
+*** 2026-02-02 14:06:07.546 idempiere Log (CLogFile) ***
+14:06:07.546 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+14:06:07.546 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+14:06:07.549-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+14:06:09.636-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+14:06:09.657-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+14:06:09.657-----------> EMail.isValid: From is invalid=null [35]
+14:06:09.657-----------> EMail.isValid: From is invalid=null [35]
+14:06:09.659-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+14:06:10.335           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+14:06:11.005-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+14:06:11.276-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfatest/172.16.253.22:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+14:06:11.413-----------> Node: [172.16.9.212]:5701 [adempiere.alfatest/172.16.253.22:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+14:06:12.425-----------> Sysnova_Validator.initialize:  [35]
+14:08:12.569-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [477]
+14:14:43.873===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [401]
+14:14:53.542-----------> Msg.getMsg: NOT found: Movement Date [401]
+14:14:53.702-----------> Msg.getMsg: NOT found: Products Selection [401]
+14:14:57.818-----------> Msg.getMsg: NOT found: Products Selection [462]
+14:15:01.510-----------> Msg.getMsg: NOT found: Products Selection [464]
+14:17:45.296-----------> Msg.getMsg: NOT found: [MovementRef:610014] 
+
+ Make sure your printer is ready. <br> [466]
+14:18:12.340-----------> Msg.getMsg: NOT found: Receive Date [468]
+14:18:12.404-----------> Msg.getMsg: NOT found: Waiting Products [468]
+14:18:17.733-----------> Msg.getMsg: NOT found: Waiting Products [466]
+14:18:20.161-----------> Msg.getMsg: NOT found: Waiting Products [466]
+14:18:27.955-----------> Msg.getMsg: NOT found: Waiting Products [468]
+14:19:17.217-----------> Msg.getMsg: NOT found: [MovementRef:610015] 
+
+ Make sure your printer is ready. <br> [466]
+14:20:05.161-----------> AbstractADWindowContent.onNewCallback: Insert Record disabled for Tab [468]
+14:32:09.972===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [401]
+14:33:34.818===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [401]
+14:34:12.879===========> DB.executeUpdate: INSERT INTO AD_Form_Access (AD_Form_ID,AD_Role_ID,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,IsReadWrite,AD_Form_Access_UU) VALUES (?,?,?,?,?,?,?,?,?,?,?) [POSaveAD_Form_Access_a924418c-c626-4d6e-9254-05abba2f0110] [410]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_form_access_pkey"
+  Detail: Key (ad_form_id, ad_role_id)=(1000015, 1000011) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor161.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.GridTable.dataSavePO(GridTable.java:1787)
+	at org.compiere.model.GridTable.dataSave(GridTable.java:1647)
+	at org.compiere.model.GridTab.dataSave(GridTab.java:987)
+	at org.adempiere.webui.adwindow.ADTabpanel.dataSave(ADTabpanel.java:2177)
+	at org.adempiere.webui.adwindow.CompositeADTabbox.dataSave(CompositeADTabbox.java:1033)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave0(AbstractADWindowContent.java:2909)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSaveCallback(AbstractADWindowContent.java:2893)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:2828)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent$30.onCallback(AbstractADWindowContent.java:1)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager$ChainCallback.start(WindowValidatorManager.java:253)
+	at org.adempiere.webui.adwindow.validator.WindowValidatorManager.fireWindowValidatorEvent(WindowValidatorManager.java:219)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2836)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.onSave(AbstractADWindowContent.java:2763)
+
+14:34:12.891===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_form_access_pkey"
+  Detail: Key (ad_form_id, ad_role_id)=(1000015, 1000011) already exists. [410]
+14:34:12.891-----------> MFormAccess.doInsert: [POSaveAD_Form_Access_a924418c-c626-4d6e-9254-05abba2f0110]Not inserted - AD_Form_Access [410]
+14:34:12.954===========> MFormAccess.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_form_access_pkey"
+  Detail: Key (ad_form_id, ad_role_id)=(1000015, 1000011) already exists. [410]
+14:34:12.961-----------> GridTable.saveWarning: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_form_access_pkey"
+  Detail: Key (ad_form_id, ad_role_id)=(1000015, 1000011) already exists. [410]

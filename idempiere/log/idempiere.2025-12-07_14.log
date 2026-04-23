@@ -1,0 +1,659 @@
+*** 2025-12-07 16:53:32.027 idempiere Log (CLogFile) ***
+16:53:32.027 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+16:53:32.028 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+16:53:32.033-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+16:53:35.812-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:53:35.835-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+16:53:35.836-----------> EMail.isValid: From is invalid=null [26]
+16:53:35.836-----------> EMail.isValid: From is invalid=null [26]
+16:53:35.843-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+16:53:38.094           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+16:53:40.885-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+16:53:42.094-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+16:53:42.549-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+16:53:45.813-----------> Sysnova_Validator.initialize:  [26]
+16:53:45.904-----------> Sysnova_Validator.initialize:  [26]
+16:53:57.256-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [207]
+16:53:57.260-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [207]
+16:53:57.265-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [207]
+16:53:57.270-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [207]
+16:53:57.276-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [207]
+16:53:57.294-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [207]
+16:53:57.302-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [207]
+16:53:57.307-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [207]
+16:53:57.312-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [207]
+16:53:57.317-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [207]
+16:53:57.321-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [207]
+16:53:57.326-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [207]
+16:53:57.330-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [207]
+16:53:57.336-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [207]
+16:53:57.340-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [207]
+16:53:57.345-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [207]
+16:53:57.350-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [207]
+16:53:57.354-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [207]
+16:53:57.359-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [207]
+16:53:57.363-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [207]
+16:53:57.367-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [207]
+16:53:57.372-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [207]
+16:53:57.376-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [207]
+16:53:57.382-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [207]
+16:53:57.388-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [207]
+16:53:57.393-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [207]
+16:53:57.398-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [207]
+16:53:57.403-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [207]
+16:53:57.407-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [207]
+16:53:57.414-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [207]
+16:53:57.960-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [207]
+16:54:20.435===========> DB.executeUpdate: INSERT INTO AD_Table (AD_Table_ID,Name,TableName,LoadSeq,AccessLevel,AD_Client_ID,AD_Org_ID,IsActive,Created,CreatedBy,Updated,UpdatedBy,IsSecurityEnabled,IsDeleteable,IsHighVolume,IsView,EntityType,ImportTable,IsChangeLog,ReplicationType,CopyColumnsFromTable,IsCentrallyMaintained,AD_Table_UU,Processing,DatabaseViewDrop,CopyComponentsFromView,CreateWindowFromTable,IsShowInDrillOptions,IsPartition,CreatePartition) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [SvrProcess_58be39c6-7946-4f68-9eea-0b97723dc8bc] [269]
+org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "ad_table_name"
+  Detail: Key (upper(tablename::text))=(T_BILLTAXDEDUCTION) already exists.; State=23505; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor101.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.compiere.model.PO.save(PO.java:2894)
+	at org.adempiere.pipo2.handler.TableElementHandler.startElement(TableElementHandler.java:93)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:237)
+	at org.adempiere.pipo2.PackInHandler.endElement(PackInHandler.java:325)
+
+16:54:20.451===========> DB.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_table_name"
+  Detail: Key (upper(tablename::text))=(T_BILLTAXDEDUCTION) already exists. [269]
+16:54:20.451-----------> MTable.doInsert: [SvrProcess_58be39c6-7946-4f68-9eea-0b97723dc8bc]Not inserted - AD_Table [269]
+16:54:20.565===========> MTable.saveError: SaveErrorNotUnique - ERROR: duplicate key value violates unique constraint "ad_table_name"
+  Detail: Key (upper(tablename::text))=(T_BILLTAXDEDUCTION) already exists. [269]
+16:54:20.586===========> MTable.loadPO: NO Data found for AD_Table_ID=1000172 [269]
+java.lang.Exception
+	at org.compiere.model.PO.loadPO(PO.java:1595)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.model.PO.load(PO.java:1461)
+	at org.compiere.model.PO.<init>(PO.java:252)
+	at org.compiere.model.PO.<init>(PO.java:166)
+	at org.compiere.model.X_AD_Table.<init>(X_AD_Table.java:39)
+	at org.compiere.model.MTable.<init>(MTable.java:294)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.adempiere.base.AbstractModelFactory.getPO(AbstractModelFactory.java:104)
+	at org.adempiere.base.AnnotationBasedModelFactory.getPO(AnnotationBasedModelFactory.java:214)
+	at org.compiere.model.MTable.getPO(MTable.java:608)
+	at org.adempiere.pipo2.AbstractElementHandler.logImportDetail(AbstractElementHandler.java:155)
+	at org.adempiere.pipo2.AbstractElementHandler.logImportDetail(AbstractElementHandler.java:93)
+	at org.adempiere.pipo2.handler.TableElementHandler.startElement(TableElementHandler.java:100)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:237)
+	at org.adempiere.pipo2.PackInHandler.endElement(PackInHandler.java:325)
+
+16:54:20.645===========> PackIn.importXML: importXML: [269]
+org.adempiere.pipo2.exception.POSaveFailedException: Failed to save Table T_BillTaxDeduction
+	at org.adempiere.pipo2.handler.TableElementHandler.startElement(TableElementHandler.java:101)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:237)
+	at org.adempiere.pipo2.PackInHandler.endElement(PackInHandler.java:325)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.endElement(AbstractSAXParser.java:618)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanEndElement(XMLDocumentFragmentScannerImpl.java:1728)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:2899)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:542)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:889)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:825)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1224)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:637)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl.parse(SAXParserImpl.java:326)
+	at java.xml/javax.xml.parsers.SAXParser.parse(SAXParser.java:197)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:172)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:54:20.660===========> PackIn.importXML: importXML: [269]
+java.lang.RuntimeException: Failed to save Table T_BillTaxDeduction
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:187)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: org.adempiere.pipo2.exception.POSaveFailedException: Failed to save Table T_BillTaxDeduction
+	at org.adempiere.pipo2.handler.TableElementHandler.startElement(TableElementHandler.java:101)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:237)
+	at org.adempiere.pipo2.PackInHandler.endElement(PackInHandler.java:325)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.endElement(AbstractSAXParser.java:618)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanEndElement(XMLDocumentFragmentScannerImpl.java:1728)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:2899)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:542)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:889)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:825)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1224)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:637)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl.parse(SAXParserImpl.java:326)
+	at java.xml/javax.xml.parsers.SAXParser.parse(SAXParser.java:197)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:172)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:54:20.682===========> PackInProcess.doIt: importXML: [269]
+java.lang.RuntimeException: Failed to save Table T_BillTaxDeduction
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:187)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: org.adempiere.pipo2.exception.POSaveFailedException: Failed to save Table T_BillTaxDeduction
+	at org.adempiere.pipo2.handler.TableElementHandler.startElement(TableElementHandler.java:101)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:237)
+	at org.adempiere.pipo2.PackInHandler.endElement(PackInHandler.java:325)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.endElement(AbstractSAXParser.java:618)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanEndElement(XMLDocumentFragmentScannerImpl.java:1728)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:2899)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:542)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:889)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:825)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1224)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:637)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl.parse(SAXParserImpl.java:326)
+	at java.xml/javax.xml.parsers.SAXParser.parse(SAXParser.java:197)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:172)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:54:20.762===========> PackInProcess.process: Failed to save Table T_BillTaxDeduction [269]
+org.adempiere.pipo2.exception.POSaveFailedException: Failed to save Table T_BillTaxDeduction
+	at org.adempiere.pipo2.handler.TableElementHandler.startElement(TableElementHandler.java:101)
+	at org.adempiere.pipo2.PackInHandler.processElement(PackInHandler.java:237)
+	at org.adempiere.pipo2.PackInHandler.endElement(PackInHandler.java:325)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.endElement(AbstractSAXParser.java:618)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanEndElement(XMLDocumentFragmentScannerImpl.java:1728)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:2899)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:542)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:889)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:825)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1224)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:637)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl.parse(SAXParserImpl.java:326)
+	at java.xml/javax.xml.parsers.SAXParser.parse(SAXParser.java:197)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:172)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:55:34.773===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [187]
+16:55:42.087===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [191]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:444)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+16:55:46.305-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [254]
+16:55:47.702===========> GridFieldVO.loadLookupInfo: No LookupInfo for vat_product_ID [191]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:444)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+16:55:48.814-----------> AbstractADWindowContent.onNewCallback: Insert Record disabled for Tab [187]
+16:59:58.266===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [204]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:422)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+16:59:59.274===========> GridFieldVO.loadLookupInfo: No LookupInfo for vat_product_ID [204]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:422)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+17:00:01.796-----------> AbstractADWindowContent.onNewCallback: Insert Record disabled for Tab [187]
+17:09:08.998===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [209]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:422)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+17:09:11.899===========> GridFieldVO.loadLookupInfo: No LookupInfo for vat_product_ID [209]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:422)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+17:09:30.145-----------> AbstractADWindowContent.onNewCallback: Insert Record disabled for Tab [185]
+17:12:15.170-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [391]
+17:12:15.177-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [391]
+17:12:15.183-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [391]
+17:12:15.187-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [391]
+17:12:15.194-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [391]
+17:12:15.195-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [391]
+17:12:15.196-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [391]
+17:12:15.196-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [391]
+17:12:15.201-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [391]
+17:12:15.201-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [391]
+17:12:15.202-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [391]
+17:12:15.202-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [391]
+17:12:15.202-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [391]
+17:12:15.202-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [391]
+17:12:15.203-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [391]
+17:12:15.203-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [391]
+17:12:15.204-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [391]
+17:12:15.208-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [391]
+17:12:15.212-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [391]
+17:12:15.217-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [391]
+17:12:15.221-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [391]
+17:12:15.225-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [391]
+17:12:15.230-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [391]
+17:12:15.230-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [391]
+17:12:15.230-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [391]
+17:12:15.235-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [391]
+17:12:15.239-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [391]
+17:12:15.243-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [391]
+17:12:15.244-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [391]
+17:12:15.248-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [391]
+17:12:15.364-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [391]
+17:22:13.680===========> GridFieldVO.loadLookupInfo: No LookupInfo for Checked_By_ID [187]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:422)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+17:22:15.304===========> GridFieldVO.loadLookupInfo: No LookupInfo for vat_product_ID [187]
+java.lang.NullPointerException: Cannot invoke "org.compiere.model.MTable.getAD_Window_ID()" because "table" is null
+	at org.compiere.model.MLookupFactory.getLookup_TableDir(MLookupFactory.java:820)
+	at org.compiere.model.MLookupFactory.getLookupInfo(MLookupFactory.java:210)
+	at org.compiere.model.GridFieldVO.loadLookupInfo(GridFieldVO.java:852)
+	at org.compiere.model.GridFieldVO.initFinish(GridFieldVO.java:841)
+	at org.compiere.model.GridFieldVO.afterCreate(GridFieldVO.java:206)
+	at org.compiere.model.GridTabVO.createFields(GridTabVO.java:422)
+	at org.compiere.model.GridTabVO.getFields(GridTabVO.java:665)
+	at org.compiere.model.GridTab.loadFields(GridTab.java:375)
+	at org.compiere.model.GridTab.loadTab(GridTab.java:323)
+	at org.compiere.model.GridTab.initTab(GridTab.java:311)
+	at org.compiere.model.GridWindow.initTab(GridWindow.java:191)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initTab(AbstractADWindowContent.java:741)
+	at org.adempiere.webui.adwindow.AbstractADWindowContent.initPanel(AbstractADWindowContent.java:438)
+	at org.adempiere.webui.adwindow.ADWindow.doCreatePart(ADWindow.java:146)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.desktop.TabbedDesktop$OpenWindowRunnable.run(TabbedDesktop.java:429)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:179)
+	at org.adempiere.webui.desktop.TabbedDesktop.openWindow(TabbedDesktop.java:155)
+	at org.adempiere.webui.desktop.AbstractDesktop.onMenuSelected(AbstractDesktop.java:90)
+	at org.adempiere.webui.desktop.DefaultDesktop.onMenuSelected(DefaultDesktop.java:1123)
+	at org.adempiere.webui.panel.AbstractMenuPanel.fireMenuSelectedEvent(AbstractMenuPanel.java:387)
+	at org.adempiere.webui.panel.AbstractMenuPanel.doOnClick(AbstractMenuPanel.java:343)
+	at org.adempiere.webui.panel.AbstractMenuPanel.onEvent(AbstractMenuPanel.java:286)
+	at org.adempiere.webui.panel.MenuTreePanel.onEvent(MenuTreePanel.java:134)
+
+17:22:15.975-----------> AbstractADWindowContent.onNewCallback: Insert Record disabled for Tab [191]
+17:25:24.483-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Exception in org.apache.felix.scr.impl.manager.SingleComponentManager.getService() [24]
+17:29:31.441-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000053-Bill Checking,DocNoSequence_ID=0] [191]
+17:29:31.603===========> DB.executeUpdate: INSERT INTO T_Bill_Checking (AD_Client_ID,AD_Org_ID,Created,CreatedBy,Updated,UpdatedBy,IsActive,T_Bill_Checking_ID,T_Bill_Checking_UU,Value,C_DocType_ID,DocumentNo,Processed,Processing,Amount,Bill_Number,billType,B_Submit_date,C_BPartner_ID,Confirm,C_Order_ID,E_Payment_date,isAdvancePayment,ReSubmit,Submitted_By_ID,supplier_challan,Vat_Deduction) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [WBillSubmission_49feee5f-2b29-4914-8da4-05b1d5d47429] [191]
+org.postgresql.util.PSQLException: ERROR: null value in column "ad_user_id" of relation "t_bill_checking" violates not-null constraint
+  Detail: Failing row contains (null, null, null, null, 1000000, null, 1000001, null, null, null, null, null, null, null, 4000, null, null, null, null, null, null, B1001, null, null, Supplier Payment With PO, null, 2025-12-07 17:25:04.566, null, 1000005, null, null, 1000053, null, null, null, null, null, Y, 1000068, null, null, 2025-12-07 17:29:31.35, 1000001, N, null, null, null, null, CO, DR, 1000000, 2025-12-07 17:25:04.566, null, Y, N, N, N, N, N, N, null, null, null, null, null, null, null, N, N, N, null, null, null, null, null, null, N, null, null, null, null, N, null, null, null, null, null, null, null, null, null, 1000001, null, S, null, N, null, null, null, null, null, 1000000, fa1d7889-fbc0-48f1-9ece-0d47b4db63cf, null, null, null, null, null, 2025-12-07 17:29:31.35, 1000001, 1000001, null, null, S, null, null).; State=23502; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor101.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.sysnova.webui.apps.form.WBillSubmission.cmd_save(WBillSubmission.java:1637)
+	at org.sysnova.webui.apps.form.WBillSubmission$1.onCallback(WBillSubmission.java:1214)
+
+17:29:31.614===========> DB.saveError: DBExecuteError - ERROR: null value in column "ad_user_id" of relation "t_bill_checking" violates not-null constraint
+  Detail: Failing row contains (null, null, null, null, 1000000, null, 1000001, null, null, null, null, null, null, null, 4000, null, null, null, null, null, null, B1001, null, null, Supplier Payment With PO, null, 2025-12-07 17:25:04.566, null, 1000005, null, null, 1000053, null, null, null, null, null, Y, 1000068, null, null, 2025-12-07 17:29:31.35, 1000001, N, null, null, null, null, CO, DR, 1000000, 2025-12-07 17:25:04.566, null, Y, N, N, N, N, N, N, null, null, null, null, null, null, null, N, N, N, null, null, null, null, null, null, N, null, null, null, null, N, null, null, null, null, null, null, null, null, null, 1000001, null, S, null, N, null, null, null, null, null, 1000000, fa1d7889-fbc0-48f1-9ece-0d47b4db63cf, null, null, null, null, null, 2025-12-07 17:29:31.35, 1000001, 1000001, null, null, S, null, null). [191]
+17:29:31.614-----------> X_T_Bill_Checking.doInsert: [WBillSubmission_49feee5f-2b29-4914-8da4-05b1d5d47429]Not inserted - T_Bill_Checking [191]
+17:29:31.614===========> X_T_Bill_Checking.saveError: DBExecuteError - DBExecuteError:ERROR: null value in column "ad_user_id" of relation "t_bill_checking" violates not-null constraint
+  Detail: Failing row contains (null, null, null, null, 1000000, null, 1000001, null, null, null, null, null, null, null, 4000, null, null, null, null, null, null, B1001, null, null, Supplier Payment With PO, null, 2025-12-07 17:25:04.566, null, 1000005, null, null, 1000053, null, null, null, null, null, Y, 1000068, null, null, 2025-12-07 17:29:31.35, 1000001, N, null, null, null, null, CO, DR, 1000000, 2025-12-07 17:25:04.566, null, Y, N, N, N, N, N, N, null, null, null, null, null, null, null, N, N, N, null, null, null, null, null, null, N, null, null, null, null, N, null, null, null, null, null, null, null, null, null, 1000001, null, S, null, N, null, null, null, null, null, 1000000, fa1d7889-fbc0-48f1-9ece-0d47b4db63cf, null, null, null, null, null, 2025-12-07 17:29:31.35, 1000001, 1000001, null, null, S, null, null). [191]
+17:30:07.828===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [185]
+17:30:51.466-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000053-Bill Checking,DocNoSequence_ID=0] [185]
+17:30:52.029===========> DB.executeUpdate: INSERT INTO T_Bill_Checking (AD_Client_ID,AD_Org_ID,Created,CreatedBy,Updated,UpdatedBy,IsActive,T_Bill_Checking_ID,T_Bill_Checking_UU,Value,C_DocType_ID,DocumentNo,Processed,Processing,Amount,Bill_Number,billType,B_Submit_date,C_BPartner_ID,Confirm,C_Order_ID,E_Payment_date,isAdvancePayment,ReSubmit,Submitted_By_ID,supplier_challan,Vat_Deduction) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [WBillSubmission_0fc1154c-d050-4b86-9ba7-d91e5ad47b0e] [185]
+org.postgresql.util.PSQLException: ERROR: null value in column "ad_user_id" of relation "t_bill_checking" violates not-null constraint
+  Detail: Failing row contains (null, null, null, null, 1000000, null, 1000001, null, null, null, null, null, null, null, 4000, null, null, null, null, null, null, 800044, null, null, Supplier Payment With PO, null, 2025-12-07 17:30:15.525, null, 1000005, null, null, 1000053, null, null, null, null, null, Y, 1000068, null, null, 2025-12-07 17:30:51.179, 1000019, N, null, null, null, null, CO, DR, 1000000, 2025-12-07 17:30:15.525, null, Y, N, N, N, N, N, N, null, null, null, null, null, null, null, N, N, N, null, null, null, null, null, null, N, null, null, null, null, N, null, null, null, null, null, null, null, null, null, 1000019, null, S, null, N, null, null, null, null, null, 1000001, 96c75348-a820-434c-bf2d-3da678a6a30b, null, null, null, null, null, 2025-12-07 17:30:51.179, 1000019, 1000001, null, null, S, null, null).; State=23502; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor101.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.sysnova.webui.apps.form.WBillSubmission.cmd_save(WBillSubmission.java:1637)
+	at org.sysnova.webui.apps.form.WBillSubmission$1.onCallback(WBillSubmission.java:1214)
+
+17:30:52.046===========> DB.saveError: DBExecuteError - ERROR: null value in column "ad_user_id" of relation "t_bill_checking" violates not-null constraint
+  Detail: Failing row contains (null, null, null, null, 1000000, null, 1000001, null, null, null, null, null, null, null, 4000, null, null, null, null, null, null, 800044, null, null, Supplier Payment With PO, null, 2025-12-07 17:30:15.525, null, 1000005, null, null, 1000053, null, null, null, null, null, Y, 1000068, null, null, 2025-12-07 17:30:51.179, 1000019, N, null, null, null, null, CO, DR, 1000000, 2025-12-07 17:30:15.525, null, Y, N, N, N, N, N, N, null, null, null, null, null, null, null, N, N, N, null, null, null, null, null, null, N, null, null, null, null, N, null, null, null, null, null, null, null, null, null, 1000019, null, S, null, N, null, null, null, null, null, 1000001, 96c75348-a820-434c-bf2d-3da678a6a30b, null, null, null, null, null, 2025-12-07 17:30:51.179, 1000019, 1000001, null, null, S, null, null). [185]
+17:30:52.046-----------> X_T_Bill_Checking.doInsert: [WBillSubmission_0fc1154c-d050-4b86-9ba7-d91e5ad47b0e]Not inserted - T_Bill_Checking [185]
+17:30:52.047===========> X_T_Bill_Checking.saveError: DBExecuteError - DBExecuteError:ERROR: null value in column "ad_user_id" of relation "t_bill_checking" violates not-null constraint
+  Detail: Failing row contains (null, null, null, null, 1000000, null, 1000001, null, null, null, null, null, null, null, 4000, null, null, null, null, null, null, 800044, null, null, Supplier Payment With PO, null, 2025-12-07 17:30:15.525, null, 1000005, null, null, 1000053, null, null, null, null, null, Y, 1000068, null, null, 2025-12-07 17:30:51.179, 1000019, N, null, null, null, null, CO, DR, 1000000, 2025-12-07 17:30:15.525, null, Y, N, N, N, N, N, N, null, null, null, null, null, null, null, N, N, N, null, null, null, null, null, null, N, null, null, null, null, N, null, null, null, null, null, null, null, null, null, 1000019, null, S, null, N, null, null, null, null, null, 1000001, 96c75348-a820-434c-bf2d-3da678a6a30b, null, null, null, null, null, 2025-12-07 17:30:51.179, 1000019, 1000001, null, null, S, null, null). [185]
+17:34:01.095-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000053-Bill Checking,DocNoSequence_ID=0] [391]
+17:34:01.219===========> DB.executeUpdate: INSERT INTO T_Bill_Checking (AD_Client_ID,AD_Org_ID,Created,CreatedBy,Updated,UpdatedBy,IsActive,T_Bill_Checking_ID,T_Bill_Checking_UU,Value,C_DocType_ID,DocumentNo,AD_User_ID,Processed,Processing,Amount,Bill_Number,billType,B_Submit_date,C_BPartner_ID,Confirm,C_Order_ID,E_Payment_date,isAdvancePayment,ReSubmit,Submitted_By_ID,supplier_challan,Vat_Deduction) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [WBillSubmission_dce57bb9-3b8d-4011-9869-4b9989bdc161] [391]
+org.postgresql.util.PSQLException: ERROR: null value in column "c_currency_id" of relation "t_bill_checking" violates not-null constraint
+  Detail: Failing row contains (null, null, null, null, 1000000, null, 1000001, 1000019, null, null, null, null, null, null, 4000, null, null, null, null, null, null, 800044, null, null, Supplier Payment With PO, null, 2025-12-07 17:30:15.525, null, 1000005, null, null, 1000053, null, null, null, null, null, Y, 1000068, null, null, 2025-12-07 17:34:01.021, 1000019, N, null, null, null, null, CO, DR, 1000000, 2025-12-07 17:30:15.525, null, Y, N, N, N, N, N, N, null, null, null, null, null, null, null, N, N, N, null, null, null, null, null, null, N, null, null, null, null, N, null, null, null, null, null, null, null, null, null, 1000019, null, S, null, N, null, null, null, null, null, 1000002, 29ffe229-98bf-4244-9c5d-6dface1f649a, null, null, null, null, null, 2025-12-07 17:34:01.021, 1000019, 1000001, null, null, S, null, null).; State=23502; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor101.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.sysnova.webui.apps.form.WBillSubmission.cmd_save(WBillSubmission.java:1638)
+	at org.sysnova.webui.apps.form.WBillSubmission$1.onCallback(WBillSubmission.java:1214)
+
+17:34:01.231===========> DB.saveError: DBExecuteError - ERROR: null value in column "c_currency_id" of relation "t_bill_checking" violates not-null constraint
+  Detail: Failing row contains (null, null, null, null, 1000000, null, 1000001, 1000019, null, null, null, null, null, null, 4000, null, null, null, null, null, null, 800044, null, null, Supplier Payment With PO, null, 2025-12-07 17:30:15.525, null, 1000005, null, null, 1000053, null, null, null, null, null, Y, 1000068, null, null, 2025-12-07 17:34:01.021, 1000019, N, null, null, null, null, CO, DR, 1000000, 2025-12-07 17:30:15.525, null, Y, N, N, N, N, N, N, null, null, null, null, null, null, null, N, N, N, null, null, null, null, null, null, N, null, null, null, null, N, null, null, null, null, null, null, null, null, null, 1000019, null, S, null, N, null, null, null, null, null, 1000002, 29ffe229-98bf-4244-9c5d-6dface1f649a, null, null, null, null, null, 2025-12-07 17:34:01.021, 1000019, 1000001, null, null, S, null, null). [391]
+17:34:01.232-----------> X_T_Bill_Checking.doInsert: [WBillSubmission_dce57bb9-3b8d-4011-9869-4b9989bdc161]Not inserted - T_Bill_Checking [391]
+17:34:01.232===========> X_T_Bill_Checking.saveError: DBExecuteError - DBExecuteError:ERROR: null value in column "c_currency_id" of relation "t_bill_checking" violates not-null constraint
+  Detail: Failing row contains (null, null, null, null, 1000000, null, 1000001, 1000019, null, null, null, null, null, null, 4000, null, null, null, null, null, null, 800044, null, null, Supplier Payment With PO, null, 2025-12-07 17:30:15.525, null, 1000005, null, null, 1000053, null, null, null, null, null, Y, 1000068, null, null, 2025-12-07 17:34:01.021, 1000019, N, null, null, null, null, CO, DR, 1000000, 2025-12-07 17:30:15.525, null, Y, N, N, N, N, N, N, null, null, null, null, null, null, null, N, N, N, null, null, null, null, null, null, N, null, null, null, null, N, null, null, null, null, null, null, null, null, null, 1000019, null, S, null, N, null, null, null, null, null, 1000002, 29ffe229-98bf-4244-9c5d-6dface1f649a, null, null, null, null, null, 2025-12-07 17:34:01.021, 1000019, 1000001, null, null, S, null, null). [391]
+17:34:37.931-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000053-Bill Checking,DocNoSequence_ID=0] [191]
+17:34:38.232===========> DB.executeUpdate: INSERT INTO T_Bill_Checking (AD_Client_ID,AD_Org_ID,Created,CreatedBy,Updated,UpdatedBy,IsActive,T_Bill_Checking_ID,T_Bill_Checking_UU,Value,C_DocType_ID,DocumentNo,AD_User_ID,Processed,Processing,Amount,Bill_Number,billType,B_Submit_date,C_BPartner_ID,Confirm,C_Order_ID,E_Payment_date,isAdvancePayment,ReSubmit,Submitted_By_ID,supplier_challan,Vat_Deduction) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [WBillSubmission_e8b2e276-0b39-47bf-bef1-0ac570897a18] [191]
+org.postgresql.util.PSQLException: ERROR: null value in column "c_currency_id" of relation "t_bill_checking" violates not-null constraint
+  Detail: Failing row contains (null, null, null, null, 1000000, null, 1000001, 1000019, null, null, null, null, null, null, 4000, null, null, null, null, null, null, 800044, null, null, Supplier Payment With PO, null, 2025-12-07 17:34:20.417, null, 1000005, null, null, 1000053, null, null, null, null, null, Y, 1000068, null, null, 2025-12-07 17:34:37.645, 1000019, N, null, null, null, null, CO, DR, 1000000, 2025-12-07 17:34:20.417, null, Y, N, N, N, N, N, N, null, null, null, null, null, null, null, N, N, N, null, null, null, null, null, null, N, null, null, null, null, N, null, null, null, null, null, null, null, null, null, 1000019, null, S, null, N, null, null, null, null, null, 1000003, 75029af3-28b1-4ab2-8da7-be63f2438102, null, null, null, null, null, 2025-12-07 17:34:37.645, 1000019, 1000001, null, null, S, null, null).; State=23502; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor101.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.sysnova.webui.apps.form.WBillSubmission.cmd_save(WBillSubmission.java:1638)
+	at org.sysnova.webui.apps.form.WBillSubmission$1.onCallback(WBillSubmission.java:1214)
+
+17:34:38.245===========> DB.saveError: DBExecuteError - ERROR: null value in column "c_currency_id" of relation "t_bill_checking" violates not-null constraint
+  Detail: Failing row contains (null, null, null, null, 1000000, null, 1000001, 1000019, null, null, null, null, null, null, 4000, null, null, null, null, null, null, 800044, null, null, Supplier Payment With PO, null, 2025-12-07 17:34:20.417, null, 1000005, null, null, 1000053, null, null, null, null, null, Y, 1000068, null, null, 2025-12-07 17:34:37.645, 1000019, N, null, null, null, null, CO, DR, 1000000, 2025-12-07 17:34:20.417, null, Y, N, N, N, N, N, N, null, null, null, null, null, null, null, N, N, N, null, null, null, null, null, null, N, null, null, null, null, N, null, null, null, null, null, null, null, null, null, 1000019, null, S, null, N, null, null, null, null, null, 1000003, 75029af3-28b1-4ab2-8da7-be63f2438102, null, null, null, null, null, 2025-12-07 17:34:37.645, 1000019, 1000001, null, null, S, null, null). [191]
+17:34:38.246-----------> X_T_Bill_Checking.doInsert: [WBillSubmission_e8b2e276-0b39-47bf-bef1-0ac570897a18]Not inserted - T_Bill_Checking [191]
+17:34:38.246===========> X_T_Bill_Checking.saveError: DBExecuteError - DBExecuteError:ERROR: null value in column "c_currency_id" of relation "t_bill_checking" violates not-null constraint
+  Detail: Failing row contains (null, null, null, null, 1000000, null, 1000001, 1000019, null, null, null, null, null, null, 4000, null, null, null, null, null, null, 800044, null, null, Supplier Payment With PO, null, 2025-12-07 17:34:20.417, null, 1000005, null, null, 1000053, null, null, null, null, null, Y, 1000068, null, null, 2025-12-07 17:34:37.645, 1000019, N, null, null, null, null, CO, DR, 1000000, 2025-12-07 17:34:20.417, null, Y, N, N, N, N, N, N, null, null, null, null, null, null, null, N, N, N, null, null, null, null, null, null, N, null, null, null, null, N, null, null, null, null, null, null, null, null, null, 1000019, null, S, null, N, null, null, null, null, null, 1000003, 75029af3-28b1-4ab2-8da7-be63f2438102, null, null, null, null, null, 2025-12-07 17:34:37.645, 1000019, 1000001, null, null, S, null, null). [191]
+17:35:48.269-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000053-Bill Checking,DocNoSequence_ID=0] [372]
+17:35:48.387===========> DB.executeUpdate: INSERT INTO T_Bill_Checking (AD_Client_ID,AD_Org_ID,Created,CreatedBy,Updated,UpdatedBy,IsActive,T_Bill_Checking_ID,T_Bill_Checking_UU,Value,C_DocType_ID,DocumentNo,AD_User_ID,Processed,Processing,Amount,Bill_Number,billType,B_Submit_date,C_BPartner_ID,Confirm,C_Order_ID,E_Payment_date,isAdvancePayment,ReSubmit,Submitted_By_ID,supplier_challan,Vat_Deduction) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) [WBillSubmission_5e6083bc-ed06-452a-ab5d-0026f2e1d657] [372]
+org.postgresql.util.PSQLException: ERROR: null value in column "name" of relation "t_bill_checking" violates not-null constraint
+  Detail: Failing row contains (null, null, null, null, 1000000, null, 1000001, 1000019, null, null, null, null, null, null, 4000, null, null, null, null, null, null, 800044, null, null, Supplier Payment With PO, null, 2025-12-07 17:34:20.417, null, 1000005, null, null, 1000053, null, null, null, null, null, Y, 1000068, null, null, 2025-12-07 17:35:48.182, 1000019, N, null, null, null, null, CO, DR, 1000000, 2025-12-07 17:34:20.417, null, Y, N, N, N, N, N, N, null, null, null, null, null, null, null, N, N, N, null, null, null, null, null, null, N, null, null, null, null, N, null, null, null, null, null, null, null, null, null, 1000019, null, S, null, N, null, null, null, null, null, 1000004, 48495d21-8f35-4d8b-9dae-3e6dd2571ea6, null, null, null, null, null, 2025-12-07 17:35:48.182, 1000019, 1000001, null, null, S, null, null).; State=23502; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor101.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeUpdate(Unknown Source)
+	at org.compiere.util.DB.executeUpdate(DB.java:1051)
+	at org.compiere.util.DB.executeUpdate(DB.java:1019)
+	at org.compiere.model.PO.doInsert(PO.java:3577)
+	at org.compiere.model.PO.saveNew(PO.java:3551)
+	at org.compiere.model.PO.save(PO.java:2528)
+	at org.sysnova.webui.apps.form.WBillSubmission.cmd_save(WBillSubmission.java:1638)
+	at org.sysnova.webui.apps.form.WBillSubmission$1.onCallback(WBillSubmission.java:1214)
+
+17:35:48.397===========> DB.saveError: DBExecuteError - ERROR: null value in column "name" of relation "t_bill_checking" violates not-null constraint
+  Detail: Failing row contains (null, null, null, null, 1000000, null, 1000001, 1000019, null, null, null, null, null, null, 4000, null, null, null, null, null, null, 800044, null, null, Supplier Payment With PO, null, 2025-12-07 17:34:20.417, null, 1000005, null, null, 1000053, null, null, null, null, null, Y, 1000068, null, null, 2025-12-07 17:35:48.182, 1000019, N, null, null, null, null, CO, DR, 1000000, 2025-12-07 17:34:20.417, null, Y, N, N, N, N, N, N, null, null, null, null, null, null, null, N, N, N, null, null, null, null, null, null, N, null, null, null, null, N, null, null, null, null, null, null, null, null, null, 1000019, null, S, null, N, null, null, null, null, null, 1000004, 48495d21-8f35-4d8b-9dae-3e6dd2571ea6, null, null, null, null, null, 2025-12-07 17:35:48.182, 1000019, 1000001, null, null, S, null, null). [372]
+17:35:48.397-----------> X_T_Bill_Checking.doInsert: [WBillSubmission_5e6083bc-ed06-452a-ab5d-0026f2e1d657]Not inserted - T_Bill_Checking [372]
+17:35:48.397===========> X_T_Bill_Checking.saveError: DBExecuteError - DBExecuteError:ERROR: null value in column "name" of relation "t_bill_checking" violates not-null constraint
+  Detail: Failing row contains (null, null, null, null, 1000000, null, 1000001, 1000019, null, null, null, null, null, null, 4000, null, null, null, null, null, null, 800044, null, null, Supplier Payment With PO, null, 2025-12-07 17:34:20.417, null, 1000005, null, null, 1000053, null, null, null, null, null, Y, 1000068, null, null, 2025-12-07 17:35:48.182, 1000019, N, null, null, null, null, CO, DR, 1000000, 2025-12-07 17:34:20.417, null, Y, N, N, N, N, N, N, null, null, null, null, null, null, null, N, N, N, null, null, null, null, null, null, N, null, null, null, null, N, null, null, null, null, null, null, null, null, null, 1000019, null, S, null, N, null, null, null, null, null, 1000004, 48495d21-8f35-4d8b-9dae-3e6dd2571ea6, null, null, null, null, null, 2025-12-07 17:35:48.182, 1000019, 1000001, null, null, S, null, null). [372]
+17:37:15.977-----------> MSequence.getDocumentNo: No Sequence for DocType - MDocType[1000053-Bill Checking,DocNoSequence_ID=0] [397]
+17:37:16.288-----------> Msg.getMsg: NOT found: <font color=blue face=verdana>Save successfully. <br> Make sure your printer is ready.</font><br><font size=2 face=verdana> Bill No : 800044 is saved.</n> [397]

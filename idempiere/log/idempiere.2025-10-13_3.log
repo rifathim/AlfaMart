@@ -1,0 +1,21 @@
+*** 2025-10-13 15:33:50.292 idempiere Log (CLogFile) ***
+15:33:50.291 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+15:33:50.293 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+15:33:50.298-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+15:33:56.533-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+15:33:56.541-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+15:33:56.541-----------> EMail.isValid: From is invalid=null [26]
+15:33:56.542-----------> EMail.isValid: From is invalid=null [26]
+15:33:56.552-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+15:33:58.785           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+15:34:00.341-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+15:34:00.911-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+15:34:01.318-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+15:34:01.416-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Could not resolve module: org.idempiere.test [312]
+  Unresolved requirement: Import-Package: org.assertj.core.api; version="3.22.0"
+ [24]
+15:34:04.302-----------> Sysnova_Validator.initialize:  [26]
+15:34:04.415-----------> Sysnova_Validator.initialize:  [26]
+15:34:31.558===========> MLookup.logLookup: M_Product_Category.M_Product_Category_ID: Loader - ERROR: syntax error at or near ","
+  Position: 453, Column=M_Product_Category_ID, Table=M_Product_Category [266]
+15:36:04.529-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [258]

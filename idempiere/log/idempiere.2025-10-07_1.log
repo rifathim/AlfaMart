@@ -1,0 +1,30 @@
+*** 2025-10-07 09:54:33.498 idempiere Log (CLogFile) ***
+09:54:33.497 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+09:54:33.499 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+09:54:33.505-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+09:54:39.217-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:54:39.225-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+09:54:39.226-----------> EMail.isValid: From is invalid=null [26]
+09:54:39.226-----------> EMail.isValid: From is invalid=null [26]
+09:54:39.231-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+09:54:40.351           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+09:54:41.830-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+09:54:42.393-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+09:54:42.726-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+09:54:45.184-----------> Sysnova_Validator.initialize:  [26]
+09:56:45.399-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [255]
+10:07:28.023-----------> GenericPO.checkCrossTenant: Table=T_DocWiseSupervisor Record_ID=1000000 Env.AD_Client_ID=11 PO.AD_Client_ID=1000000 writing=false Session=1000224 [246]
+10:07:28.033===========> UiEngineImpl.handleError:  [246]
+org.adempiere.exceptions.CrossTenantException: Cross tenant PO reading request detected from session 1000224 for table T_DocWiseSupervisor Record_ID=1000000
+	at org.compiere.model.PO.checkCrossTenant(PO.java:6072)
+	at org.compiere.model.PO.<init>(PO.java:254)
+	at org.compiere.model.PO.<init>(PO.java:189)
+	at org.adempiere.model.GenericPO.<init>(GenericPO.java:85)
+	at org.compiere.model.MTable.getPO(MTable.java:641)
+	at org.compiere.model.MRecentItem.getLabel(MRecentItem.java:371)
+	at org.adempiere.webui.dashboard.DPRecentItems.refresh(DPRecentItems.java:280)
+	at org.adempiere.webui.dashboard.DPRecentItems.updateUI(DPRecentItems.java:339)
+	at org.adempiere.webui.util.ServerPushTemplate$1.onEvent(ServerPushTemplate.java:57)
+	at fi.jawsy.jawwa.zk.atmosphere.AtmosphereServerPush$EventListenerWrapper.onEvent(AtmosphereServerPush.java:219)
+	at org.zkoss.zk.ui.impl.DesktopImpl$ScheduleInfo.invoke(DesktopImpl.java:1828)
+

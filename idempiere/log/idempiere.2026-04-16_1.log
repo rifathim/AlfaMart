@@ -1,0 +1,95 @@
+*** 2026-04-16 11:03:09.273 idempiere Log (CLogFile) ***
+11:03:09.272 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+11:03:09.273 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+11:03:09.276-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+11:03:11.417-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+11:03:11.434-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+11:03:11.435-----------> EMail.isValid: From is invalid=null [35]
+11:03:11.435-----------> EMail.isValid: From is invalid=null [35]
+11:03:11.437-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+11:03:12.114           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+11:03:12.858-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+11:03:13.144-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+11:03:13.321-----------> Node: [172.16.9.212]:5701 [adempiere.alfalive2/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+11:03:14.260-----------> Sysnova_Validator.initialize:  [35]
+11:05:14.383-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [543]
+12:05:29.708-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [843]
+12:05:30.714-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [531]
+12:05:31.748-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [841]
+12:40:15.391-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1018]
+12:40:16.392-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [533]
+12:40:17.393-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [530]
+13:42:29.466-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1190]
+13:42:30.466-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1019]
+13:42:31.468-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1189]
+14:24:03.826-----------> ProxyLeakTask.run: Connection leak detection triggered for org.postgresql.jdbc.PgConnection@1ea21913 on thread Alfamart Trading Bangladesh Limited - Accounting Processor, stack trace follows [449]
+java.lang.Exception: Apparent connection leak detected
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:99)
+	at org.compiere.db.DB_PostgreSQL.getCachedConnection(DB_PostgreSQL.java:633)
+	at org.compiere.db.CConnection.getConnection(CConnection.java:1146)
+	at org.compiere.util.DB.createConnection(DB.java:451)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:222)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+14:24:03.862-----------> ProxyLeakTask.run: Connection leak detection triggered for org.postgresql.jdbc.PgConnection@1184fb7 on thread Alfamart Trading Bangladesh Limited - Accounting Processor, stack trace follows [449]
+java.lang.Exception: Apparent connection leak detected
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:99)
+	at org.compiere.db.DB_PostgreSQL.getCachedConnection(DB_PostgreSQL.java:633)
+	at org.compiere.db.CConnection.getConnection(CConnection.java:1146)
+	at org.compiere.util.DB.createConnection(DB.java:451)
+	at org.compiere.util.Trx.getConnection(Trx.java:232)
+	at org.compiere.util.Trx.getConnection(Trx.java:211)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:89)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.model.PO.loadPO(PO.java:1568)
+	at org.compiere.model.PO.load(PO.java:1510)
+	at org.compiere.acct.Doc.<init>(Doc.java:369)
+	at org.compiere.acct.Doc_Invoice.<init>(Doc_Invoice.java:82)
+
+15:03:55.347===========> Doc_MatchInv.post: Resubmit - Cannot lock M_MatchInv_ID=1002564, Force=false,RePost=false [786]
+15:06:47.494-----------> MWFActivity.run: MWFNode[50100-(DocComplete),Action=DocumentAction=CO] [795]
+org.adempiere.exceptions.DBException: The query returns more than one record
+	at org.compiere.model.Query.firstOnly(Query.java:435)
+	at org.compiere.model.MDepreciationWorkfile.get(MDepreciationWorkfile.java:364)
+	at org.compiere.model.MDepreciationWorkfile.get(MDepreciationWorkfile.java:379)
+	at org.compiere.model.MAssetAddition.completeIt(MAssetAddition.java:725)
+	at org.compiere.process.DocumentEngine.completeIt(DocumentEngine.java:560)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:329)
+	at org.compiere.process.DocumentEngine.processIt(DocumentEngine.java:292)
+	at org.compiere.model.MAssetAddition.processIt(MAssetAddition.java:552)
+	at org.compiere.wf.MWFActivity.performWork(MWFActivity.java:1173)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1019)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startNext(MWFProcess.java:469)
+	at org.compiere.wf.MWFProcess.checkActivities(MWFProcess.java:324)
+	at org.compiere.wf.MWFActivity.setWFState(MWFActivity.java:320)
+	at org.compiere.wf.MWFActivity.run(MWFActivity.java:1036)
+	at org.compiere.wf.MWFProcess.startWork(MWFProcess.java:631)
+	at org.compiere.wf.MWorkflow.start(MWorkflow.java:775)
+	at org.adempiere.util.ProcessUtil.startWorkFlow(ProcessUtil.java:335)
+	at org.compiere.apps.AbstractProcessCtl.startWorkflow(AbstractProcessCtl.java:344)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:172)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+15:06:47.510===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_e284b725-4428-4045-a7d4-561c4fe9973b] - AD_WF_Activity.AD_WF_Activity_ID=1002887 [795]
+15:06:47.510===========> MWFActivity.saveError: SaveError - Update return 0 instead of 1 - [WFP_e284b725-4428-4045-a7d4-561c4fe9973b] - AD_WF_Activity.AD_WF_Activity_ID=1002887 [795]
+15:06:47.549===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_e284b725-4428-4045-a7d4-561c4fe9973b] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1002986 [795]
+15:06:47.549===========> MWFEventAudit.saveError: SaveError - Update return 0 instead of 1 - [WFP_e284b725-4428-4045-a7d4-561c4fe9973b] - AD_WF_EventAudit.AD_WF_EventAudit_ID=1002986 [795]

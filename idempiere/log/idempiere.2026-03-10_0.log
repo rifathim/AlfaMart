@@ -1,0 +1,66 @@
+*** 2026-03-10 10:24:34.215 idempiere Log (CLogFile) ***
+10:24:34.214 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [35]
+10:24:34.215 Ini.loadProperties: /Backup/Project/Client/AlfaMart_ERP/Alfamart/idempiere/idempiere.properties #29 [35]
+10:24:34.218-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [35]
+10:24:36.616-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+10:24:36.633-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [35]
+10:24:36.633-----------> EMail.isValid: From is invalid=null [35]
+10:24:36.633-----------> EMail.isValid: From is invalid=null [35]
+10:24:36.635-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (rifat-sysnova:172.16.9.212) to you @ company.org: Invalid Data (System) [35]
+10:24:37.398           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [35]
+10:24:38.229-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [35]
+10:24:38.543-----------> CPSubsystem: [172.16.9.212]:5701 [adempiere.alfatest/172.16.9.50:7562] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [35]
+10:24:38.706-----------> Node: [172.16.9.212]:5701 [adempiere.alfatest/172.16.9.50:7562] [5.3.7] No join method is enabled! Starting standalone. [35]
+10:24:39.819-----------> Sysnova_Validator.initialize:  [35]
+10:25:18.576-----------> MClient.createEMail: From EMail incomplete: MUser[10,Name=System,EMailUserID=null] (System) [535]
+10:25:18.895-----------> MClient.createEMail: From EMail incomplete: MUser[10,Name=System,EMailUserID=null] (System) [535]
+10:25:26.589===========> Doc_InOut.post:  [548]
+org.adempiere.exceptions.DBException: org.postgresql.util.PSQLException: No value specified for parameter 15.
+	at org.compiere.model.MCostHistory.get(MCostHistory.java:288)
+	at org.compiere.model.MCost.getCost(MCost.java:154)
+	at org.compiere.model.ProductCost.getProductCosts(ProductCost.java:344)
+	at org.compiere.acct.DocLine.getProductCosts(DocLine.java:812)
+	at org.compiere.acct.DocLine.getProductCosts(DocLine.java:796)
+	at org.compiere.acct.DocLine.getProductCosts(DocLine.java:783)
+	at org.compiere.acct.Doc_InOut.createFacts(Doc_InOut.java:243)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+caused by: org.postgresql.util.PSQLException: No value specified for parameter 15.; State=22023; ErrorCode=0
+	at org.postgresql.core.v3.SimpleParameterList.checkAllParametersSet(SimpleParameterList.java:380)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:355)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor21.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.compiere.model.MCostHistory.get(MCostHistory.java:269)
+	at org.compiere.model.MCost.getCost(MCost.java:154)
+	at org.compiere.model.ProductCost.getProductCosts(ProductCost.java:344)
+	at org.compiere.acct.DocLine.getProductCosts(DocLine.java:812)
+	at org.compiere.acct.DocLine.getProductCosts(DocLine.java:796)
+	at org.compiere.acct.DocLine.getProductCosts(DocLine.java:783)
+	at org.compiere.acct.Doc_InOut.createFacts(Doc_InOut.java:243)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+10:25:37.020===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment for Checking, Bill Checking Form, Bill Receive By Treasury] [530]

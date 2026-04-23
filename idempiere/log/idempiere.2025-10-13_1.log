@@ -1,0 +1,28 @@
+*** 2025-10-13 12:32:55.02 idempiere Log (CLogFile) ***
+12:32:55.020 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+12:32:55.022 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+12:32:55.028-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+12:33:00.232-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:33:00.241-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:33:00.242-----------> EMail.isValid: From is invalid=null [26]
+12:33:00.242-----------> EMail.isValid: From is invalid=null [26]
+12:33:00.247-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+12:33:01.584           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+12:33:02.829-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+12:33:03.471-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+12:33:03.823-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+12:33:03.902-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Could not resolve module: org.idempiere.test [312]
+  Unresolved requirement: Import-Package: org.assertj.core.api; version="3.22.0"
+ [24]
+12:33:06.783-----------> Sysnova_Validator.initialize:  [26]
+12:33:06.853-----------> Sysnova_Validator.initialize:  [26]
+12:35:07.134-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [252]
+12:38:02.975===========> MLookup.logLookup: M_Product.M_Product_ID: Loader - ERROR: missing FROM-clause entry for table "m_product_category"
+  Position: 401, Column=M_Product_ID, Table=M_Product [268]
+12:40:05.224===========> MLookup.logLookup: M_Product.M_Product_ID: Loader - ERROR: missing FROM-clause entry for table "m_product_category"
+  Position: 401, Column=M_Product_ID, Table=M_Product [288]
+12:43:43.914===========> MLookup.logLookup: M_Product_Category.M_Product_Category_ID: Loader - ERROR: syntax error at or near ","
+  Position: 706, Column=M_Product_Category_ID, Table=M_Product_Category [260]
+13:44:53.680-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [362]
+13:44:54.203-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [244]
+13:44:54.714-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [246]

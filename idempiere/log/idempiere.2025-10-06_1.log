@@ -1,0 +1,44 @@
+*** 2025-10-06 12:03:08.623 idempiere Log (CLogFile) ***
+12:03:08.621 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+12:03:08.625 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+12:03:08.637-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+12:03:15.107-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:03:15.114-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+12:03:15.114-----------> EMail.isValid: From is invalid=null [26]
+12:03:15.114-----------> EMail.isValid: From is invalid=null [26]
+12:03:15.121-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+12:03:16.533           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+12:03:18.009-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+12:03:18.611-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+12:03:18.971-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+12:03:21.357-----------> Sysnova_Validator.initialize:  [26]
+12:05:21.504-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [243]
+12:09:26.716-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@2f69b989 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [237]
+12:09:31.726-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@2699b8d (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [237]
+12:09:36.733-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@3a0b11b4 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [237]
+12:09:41.742-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@2de915d7 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [237]
+12:09:46.749-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@120ce217 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [237]
+12:09:51.757-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@a4178b1 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [237]
+12:09:56.764-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@15a3954e (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [237]
+12:10:01.771-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@50551133 (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [237]
+12:10:06.778-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@6f51c6cd (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [237]
+12:10:11.786-----------> PoolBase.isConnectionDead: HikariPool-1 - Failed to validate connection org.postgresql.jdbc.PgConnection@450d0c5f (This connection has been closed.). Possibly consider using a shorter maxLifetime value. [237]
+12:10:21.725===========> PreparedStatementProxy.init: SELECT AD_Language FROM AD_Language WHERE IsActive='Y' AND IsLoginLocale = 'Y' [237]
+java.lang.IllegalStateException: DB.createConnection - @NoDBConnection@
+	at org.compiere.util.DB.createConnection(DB.java:455)
+	at org.idempiere.db.util.AutoCommitConnectionBroker.getConnection(AutoCommitConnectionBroker.java:49)
+	at org.compiere.db.PreparedStatementProxy.init(PreparedStatementProxy.java:91)
+	at org.compiere.db.PreparedStatementProxy.<init>(PreparedStatementProxy.java:52)
+	at org.compiere.db.ProxyFactory.newCPreparedStatement(ProxyFactory.java:54)
+	at org.compiere.util.DB.prepareStatement(DB.java:754)
+	at org.compiere.util.DB.prepareStatement(DB.java:711)
+	at org.compiere.util.Env.getLoginLanguages(Env.java:1304)
+	at org.adempiere.webui.panel.LoginPanel.initComponents(LoginPanel.java:506)
+	at org.adempiere.webui.panel.LoginPanel.<init>(LoginPanel.java:150)
+	at org.adempiere.webui.window.LoginWindow.createLoginPanel(LoginWindow.java:196)
+	at org.adempiere.webui.window.LoginWindow.initComponents(LoginWindow.java:125)
+	at org.adempiere.webui.window.LoginWindow.init(LoginWindow.java:107)
+	at org.adempiere.webui.WLogin.doCreatePart(WLogin.java:76)
+	at org.adempiere.webui.part.AbstractUIPart.createPart(AbstractUIPart.java:53)
+	at org.adempiere.webui.AdempiereWebUI.onEvent(AdempiereWebUI.java:684)
+

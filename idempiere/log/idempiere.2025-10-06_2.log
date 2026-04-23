@@ -1,0 +1,5 @@
+*** 2025-10-06 12:11:53.126 idempiere Log (CLogFile) ***
+12:11:53.125 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+12:11:53.127 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+12:11:53.133-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+12:12:04.340===========> CConnection.getDatabase: java.lang.IllegalStateException: Could not initialise Hikari Datasource [26]

@@ -1,0 +1,397 @@
+*** 2026-02-05 00:48:54.971 idempiere Log (CLogFile) ***
+00:48:54.971-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [5509]
+00:48:55.970-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1727]
+00:48:56.971-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [4334]
+01:49:33.924-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [5655]
+01:49:34.925-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [4924]
+01:49:35.926-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [5365]
+02:50:12.943-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [5802]
+02:50:13.944-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [4189]
+02:50:14.945-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [461]
+03:50:52.114-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [5945]
+03:50:53.115-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [5365]
+03:50:54.116-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [5939]
+04:51:31.172-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6086]
+04:51:32.173-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1727]
+04:51:33.174-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [4924]
+05:52:10.432-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6229]
+05:52:11.433-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [5651]
+05:52:12.434-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6223]
+06:52:49.568-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6373]
+06:52:50.569-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [461]
+06:52:51.570-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6370]
+07:53:28.588-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6521]
+07:53:29.590-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6081]
+07:53:30.590-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6086]
+08:54:07.581-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6670]
+08:54:08.582-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [5651]
+08:54:09.583-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [4189]
+09:54:46.734-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6812]
+09:54:47.735-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [461]
+09:54:48.736-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6805]
+09:59:41.295===========> Doc_MatchPO.post:  [681]
+org.adempiere.exceptions.AverageCostingNegativeQtyException: Product(ID)=1000902, Current Qty=60.0, Trx Qty=-120.0, CostElement=Average PO, Schema= Alfamart Trading Bangladesh Limited UN/36 Taka
+	at org.compiere.model.MCost.setWeightedAverage(MCost.java:1709)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1494)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createOrder(MCostDetail.java:156)
+	at org.compiere.acct.Doc_MatchPO.createMatchPOCostDetail(Doc_MatchPO.java:650)
+	at org.compiere.acct.Doc_MatchPO.createFacts(Doc_MatchPO.java:404)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+09:59:41.364-----------> MRefList.getListName: Not found en_US_131_null [681]
+09:59:42.448===========> Doc_MatchPO.post:  [681]
+org.adempiere.exceptions.AverageCostingNegativeQtyException: Product(ID)=1002162, Current Qty=60.0, Trx Qty=-120.0, CostElement=Average PO, Schema= Alfamart Trading Bangladesh Limited UN/36 Taka
+	at org.compiere.model.MCost.setWeightedAverage(MCost.java:1709)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1494)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createOrder(MCostDetail.java:156)
+	at org.compiere.acct.Doc_MatchPO.createMatchPOCostDetail(Doc_MatchPO.java:650)
+	at org.compiere.acct.Doc_MatchPO.createFacts(Doc_MatchPO.java:404)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+09:59:43.382===========> Doc_MatchPO.post:  [681]
+org.adempiere.exceptions.AverageCostingNegativeQtyException: Product(ID)=1002163, Current Qty=60.0, Trx Qty=-120.0, CostElement=Average PO, Schema= Alfamart Trading Bangladesh Limited UN/36 Taka
+	at org.compiere.model.MCost.setWeightedAverage(MCost.java:1709)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1494)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createOrder(MCostDetail.java:156)
+	at org.compiere.acct.Doc_MatchPO.createMatchPOCostDetail(Doc_MatchPO.java:650)
+	at org.compiere.acct.Doc_MatchPO.createFacts(Doc_MatchPO.java:404)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+09:59:44.325===========> Doc_MatchPO.post:  [681]
+org.adempiere.exceptions.AverageCostingNegativeQtyException: Product(ID)=1002164, Current Qty=60.0, Trx Qty=-120.0, CostElement=Average PO, Schema= Alfamart Trading Bangladesh Limited UN/36 Taka
+	at org.compiere.model.MCost.setWeightedAverage(MCost.java:1709)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1494)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createOrder(MCostDetail.java:156)
+	at org.compiere.acct.Doc_MatchPO.createMatchPOCostDetail(Doc_MatchPO.java:650)
+	at org.compiere.acct.Doc_MatchPO.createFacts(Doc_MatchPO.java:404)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+09:59:45.252===========> Doc_MatchPO.post:  [681]
+org.adempiere.exceptions.AverageCostingNegativeQtyException: Product(ID)=1002165, Current Qty=60.0, Trx Qty=-120.0, CostElement=Average PO, Schema= Alfamart Trading Bangladesh Limited UN/36 Taka
+	at org.compiere.model.MCost.setWeightedAverage(MCost.java:1709)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1494)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createOrder(MCostDetail.java:156)
+	at org.compiere.acct.Doc_MatchPO.createMatchPOCostDetail(Doc_MatchPO.java:650)
+	at org.compiere.acct.Doc_MatchPO.createFacts(Doc_MatchPO.java:404)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+09:59:46.157===========> Doc_MatchPO.post:  [681]
+org.adempiere.exceptions.AverageCostingNegativeQtyException: Product(ID)=1002166, Current Qty=60.0, Trx Qty=-120.0, CostElement=Average PO, Schema= Alfamart Trading Bangladesh Limited UN/36 Taka
+	at org.compiere.model.MCost.setWeightedAverage(MCost.java:1709)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1494)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createOrder(MCostDetail.java:156)
+	at org.compiere.acct.Doc_MatchPO.createMatchPOCostDetail(Doc_MatchPO.java:650)
+	at org.compiere.acct.Doc_MatchPO.createFacts(Doc_MatchPO.java:404)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+09:59:47.030===========> Doc_MatchPO.post:  [681]
+org.adempiere.exceptions.AverageCostingNegativeQtyException: Product(ID)=1002167, Current Qty=60.0, Trx Qty=-120.0, CostElement=Average PO, Schema= Alfamart Trading Bangladesh Limited UN/36 Taka
+	at org.compiere.model.MCost.setWeightedAverage(MCost.java:1709)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1494)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createOrder(MCostDetail.java:156)
+	at org.compiere.acct.Doc_MatchPO.createMatchPOCostDetail(Doc_MatchPO.java:650)
+	at org.compiere.acct.Doc_MatchPO.createFacts(Doc_MatchPO.java:404)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+09:59:47.893===========> Doc_MatchPO.post:  [681]
+org.adempiere.exceptions.AverageCostingNegativeQtyException: Product(ID)=1002168, Current Qty=60.0, Trx Qty=-120.0, CostElement=Average PO, Schema= Alfamart Trading Bangladesh Limited UN/36 Taka
+	at org.compiere.model.MCost.setWeightedAverage(MCost.java:1709)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1494)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createOrder(MCostDetail.java:156)
+	at org.compiere.acct.Doc_MatchPO.createMatchPOCostDetail(Doc_MatchPO.java:650)
+	at org.compiere.acct.Doc_MatchPO.createFacts(Doc_MatchPO.java:404)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+09:59:48.811===========> Doc_MatchPO.post:  [681]
+org.adempiere.exceptions.AverageCostingNegativeQtyException: Product(ID)=1002169, Current Qty=60.0, Trx Qty=-120.0, CostElement=Average PO, Schema= Alfamart Trading Bangladesh Limited UN/36 Taka
+	at org.compiere.model.MCost.setWeightedAverage(MCost.java:1709)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1494)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createOrder(MCostDetail.java:156)
+	at org.compiere.acct.Doc_MatchPO.createMatchPOCostDetail(Doc_MatchPO.java:650)
+	at org.compiere.acct.Doc_MatchPO.createFacts(Doc_MatchPO.java:404)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+09:59:49.693===========> Doc_MatchPO.post:  [681]
+org.adempiere.exceptions.AverageCostingNegativeQtyException: Product(ID)=1002170, Current Qty=60.0, Trx Qty=-120.0, CostElement=Average PO, Schema= Alfamart Trading Bangladesh Limited UN/36 Taka
+	at org.compiere.model.MCost.setWeightedAverage(MCost.java:1709)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1494)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createOrder(MCostDetail.java:156)
+	at org.compiere.acct.Doc_MatchPO.createMatchPOCostDetail(Doc_MatchPO.java:650)
+	at org.compiere.acct.Doc_MatchPO.createFacts(Doc_MatchPO.java:404)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+09:59:50.592===========> Doc_MatchPO.post:  [681]
+org.adempiere.exceptions.AverageCostingNegativeQtyException: Product(ID)=1002171, Current Qty=60.0, Trx Qty=-120.0, CostElement=Average PO, Schema= Alfamart Trading Bangladesh Limited UN/36 Taka
+	at org.compiere.model.MCost.setWeightedAverage(MCost.java:1709)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1494)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createOrder(MCostDetail.java:156)
+	at org.compiere.acct.Doc_MatchPO.createMatchPOCostDetail(Doc_MatchPO.java:650)
+	at org.compiere.acct.Doc_MatchPO.createFacts(Doc_MatchPO.java:404)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+09:59:51.635===========> Doc_MatchPO.post:  [681]
+org.adempiere.exceptions.AverageCostingNegativeQtyException: Product(ID)=1002172, Current Qty=60.0, Trx Qty=-120.0, CostElement=Average PO, Schema= Alfamart Trading Bangladesh Limited UN/36 Taka
+	at org.compiere.model.MCost.setWeightedAverage(MCost.java:1709)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1494)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createOrder(MCostDetail.java:156)
+	at org.compiere.acct.Doc_MatchPO.createMatchPOCostDetail(Doc_MatchPO.java:650)
+	at org.compiere.acct.Doc_MatchPO.createFacts(Doc_MatchPO.java:404)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+09:59:52.593===========> Doc_MatchPO.post:  [681]
+org.adempiere.exceptions.AverageCostingNegativeQtyException: Product(ID)=1002173, Current Qty=60.0, Trx Qty=-120.0, CostElement=Average PO, Schema= Alfamart Trading Bangladesh Limited UN/36 Taka
+	at org.compiere.model.MCost.setWeightedAverage(MCost.java:1709)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1494)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createOrder(MCostDetail.java:156)
+	at org.compiere.acct.Doc_MatchPO.createMatchPOCostDetail(Doc_MatchPO.java:650)
+	at org.compiere.acct.Doc_MatchPO.createFacts(Doc_MatchPO.java:404)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+09:59:53.706===========> Doc_MatchPO.post:  [681]
+org.adempiere.exceptions.AverageCostingNegativeQtyException: Product(ID)=1002174, Current Qty=60.0, Trx Qty=-120.0, CostElement=Average PO, Schema= Alfamart Trading Bangladesh Limited UN/36 Taka
+	at org.compiere.model.MCost.setWeightedAverage(MCost.java:1709)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1494)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createOrder(MCostDetail.java:156)
+	at org.compiere.acct.Doc_MatchPO.createMatchPOCostDetail(Doc_MatchPO.java:650)
+	at org.compiere.acct.Doc_MatchPO.createFacts(Doc_MatchPO.java:404)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+09:59:54.635===========> Doc_MatchPO.post:  [681]
+org.adempiere.exceptions.AverageCostingNegativeQtyException: Product(ID)=1002237, Current Qty=60.0, Trx Qty=-120.0, CostElement=Average PO, Schema= Alfamart Trading Bangladesh Limited UN/36 Taka
+	at org.compiere.model.MCost.setWeightedAverage(MCost.java:1709)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1494)
+	at org.compiere.model.MCostDetail.process(MCostDetail.java:1365)
+	at org.compiere.model.MCostDetail.createOrder(MCostDetail.java:156)
+	at org.compiere.acct.Doc_MatchPO.createMatchPOCostDetail(Doc_MatchPO.java:650)
+	at org.compiere.acct.Doc_MatchPO.createFacts(Doc_MatchPO.java:404)
+	at org.compiere.acct.Doc.postLogic(Doc.java:787)
+	at org.compiere.acct.Doc.post(Doc.java:639)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:411)
+	at org.compiere.acct.DocManager.postDocument(DocManager.java:374)
+	at org.compiere.server.AcctProcessor.postSession(AcctProcessor.java:232)
+	at org.compiere.server.AcctProcessor.doWork(AcctProcessor.java:105)
+	at org.compiere.server.AdempiereServer.doRun(AdempiereServer.java:292)
+	at org.compiere.server.AdempiereServer.run(AdempiereServer.java:271)
+	at org.compiere.server.AdempiereServerMgr$LocalServerController.run(AdempiereServerMgr.java:780)
+
+10:55:25.768-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6988]
+10:55:26.769-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [1727]
+10:55:27.771-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6081]
+11:10:39.450-----------> FactLine.setAmtSource: Source DR Precision 1408.8000000024 -> 1408.80 [491]
+11:10:39.466-----------> FactLine.setAmtSource: Source CR Precision 10800.4800000024 -> 10800.48 [491]
+11:10:39.660-----------> FactLine.setAmtSource: Source DR Precision 415.6500000024 -> 415.65 [491]
+11:10:39.671-----------> FactLine.setAmtSource: Source CR Precision 3186.2100000024 -> 3186.21 [491]
+11:10:39.715-----------> FactLine.setAmtSource: Source DR Precision 415.4999999976 -> 415.50 [491]
+11:10:39.729-----------> FactLine.setAmtSource: Source CR Precision 3186.0599999976 -> 3186.06 [491]
+11:10:39.829-----------> FactLine.setAmtSource: Source DR Precision 704.3999999976 -> 704.40 [491]
+11:10:39.840-----------> FactLine.setAmtSource: Source CR Precision 5400.2399999976 -> 5400.24 [491]
+11:10:39.888-----------> FactLine.setAmtSource: Source DR Precision 704.3999999976 -> 704.40 [491]
+11:10:39.899-----------> FactLine.setAmtSource: Source CR Precision 5400.2399999976 -> 5400.24 [491]
+11:10:40.146-----------> FactLine.setAmtSource: Source DR Precision 779.7000000024 -> 779.70 [491]
+11:10:40.157-----------> FactLine.setAmtSource: Source CR Precision 5978.1000000024 -> 5978.10 [491]
+11:11:09.779-----------> FactLine.setAmtSource: Source DR Precision 346.3500000029 -> 346.35 [491]
+11:11:09.790-----------> FactLine.setAmtSource: Source CR Precision 2655.0200000029 -> 2655.02 [491]
+11:11:09.892-----------> FactLine.setAmtSource: Source DR Precision 945.6000000019 -> 945.60 [491]
+11:11:09.902-----------> FactLine.setAmtSource: Source CR Precision 7249.7500000019 -> 7249.75 [491]
+11:11:58.704-----------> FactLine.setAmtSource: Source DR Precision 1869.9000000016 -> 1869.90 [491]
+11:11:58.714-----------> FactLine.setAmtSource: Source CR Precision 14336.0600000016 -> 14336.06 [491]
+11:13:18.038-----------> FactLine.setAmtSource: Source DR Precision 560.5500000024 -> 560.55 [491]
+11:13:18.048-----------> FactLine.setAmtSource: Source CR Precision 4296.8100000024 -> 4296.81 [491]
+11:13:18.276-----------> FactLine.setAmtSource: Source DR Precision 638.2499999976 -> 638.25 [491]
+11:13:18.286-----------> FactLine.setAmtSource: Source CR Precision 4892.9099999976 -> 4892.91 [491]
+11:13:18.324-----------> FactLine.setAmtSource: Source DR Precision 638.2499999976 -> 638.25 [491]
+11:13:18.333-----------> FactLine.setAmtSource: Source CR Precision 4892.9099999976 -> 4892.91 [491]
+11:13:18.414-----------> FactLine.setAmtSource: Source DR Precision 986.6999999988 -> 986.70 [491]
+11:13:18.424-----------> FactLine.setAmtSource: Source CR Precision 7564.9799999988 -> 7564.98 [491]
+11:13:18.464-----------> FactLine.setAmtSource: Source DR Precision 986.6999999988 -> 986.70 [491]
+11:13:18.474-----------> FactLine.setAmtSource: Source CR Precision 7564.9799999988 -> 7564.98 [491]
+11:13:18.509-----------> FactLine.setAmtSource: Source DR Precision 791.5499999982 -> 791.55 [491]
+11:13:18.519-----------> FactLine.setAmtSource: Source CR Precision 6068.9699999982 -> 6068.97 [491]
+11:13:18.554-----------> FactLine.setAmtSource: Source DR Precision 791.5499999982 -> 791.55 [491]
+11:13:18.563-----------> FactLine.setAmtSource: Source CR Precision 6068.9699999982 -> 6068.97 [491]
+11:14:05.297-----------> FactLine.setAmtSource: Source DR Precision 207.7499999988 -> 207.75 [491]
+11:14:05.307-----------> FactLine.setAmtSource: Source CR Precision 1592.3099999988 -> 1592.31 [491]
+11:14:05.346-----------> FactLine.setAmtSource: Source DR Precision 1565.2500000012 -> 1565.25 [491]
+11:14:05.357-----------> FactLine.setAmtSource: Source CR Precision 11999.8500000012 -> 11999.85 [491]
+11:16:02.974-----------> FactLine.setAmtSource: Source DR Precision 79.7999999976 -> 79.80 [491]
+11:16:02.985-----------> FactLine.setAmtSource: Source CR Precision 611.8799999976 -> 611.88 [491]
+11:56:04.712-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [7146]
+11:56:05.713-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6670]
+11:56:06.714-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [4189]
+12:33:07.753-----------> FactLine.setAmtSource: Source DR Precision 2002.1999999976 -> 2002.20 [663]
+12:33:07.763-----------> FactLine.setAmtSource: Source CR Precision 15350.2799999976 -> 15350.28 [663]
+12:33:07.948-----------> FactLine.setAmtSource: Source DR Precision 462.0000000024 -> 462.00 [663]
+12:33:07.958-----------> FactLine.setAmtSource: Source CR Precision 3542.1600000024 -> 3542.16 [663]
+12:33:07.996-----------> FactLine.setAmtSource: Source DR Precision 693.1499999976 -> 693.15 [663]
+12:33:08.006-----------> FactLine.setAmtSource: Source CR Precision 5313.3899999976 -> 5313.39 [663]
+12:33:57.604-----------> FactLine.setAmtSource: Source DR Precision 511.7999999976 -> 511.80 [663]
+12:33:57.614-----------> FactLine.setAmtSource: Source CR Precision 3923.8799999976 -> 3923.88 [663]
+12:33:57.802-----------> FactLine.setAmtSource: Source DR Precision 8510.8499999972 -> 8510.85 [663]
+12:33:57.812-----------> FactLine.setAmtSource: Source CR Precision 65249.9299999972 -> 65249.93 [663]
+12:34:21.460-----------> FactLine.setAmtSource: Source DR Precision 2094.0000000012 -> 2094.00 [663]
+12:34:21.470-----------> FactLine.setAmtSource: Source CR Precision 16054.0800000012 -> 16054.08 [663]
+12:34:21.844-----------> FactLine.setAmtSource: Source DR Precision 855.7499999988 -> 855.75 [663]
+12:34:21.853-----------> FactLine.setAmtSource: Source CR Precision 6560.3099999988 -> 6560.31 [663]
+12:34:47.743-----------> FactLine.setAmtSource: Source DR Precision 1194.4499999947 -> 1194.45 [663]
+12:34:47.753-----------> FactLine.setAmtSource: Source CR Precision 9157.3899999947 -> 9157.39 [663]
+12:34:47.790-----------> FactLine.setAmtSource: Source DR Precision 1194.4499999947 -> 1194.45 [663]
+12:34:47.800-----------> FactLine.setAmtSource: Source CR Precision 9157.3899999947 -> 9157.39 [663]
+12:35:15.144-----------> FactLine.setAmtSource: Source DR Precision 1065.0000000024 -> 1065.00 [663]
+12:35:15.155-----------> FactLine.setAmtSource: Source CR Precision 8164.9200000024 -> 8164.92 [663]
+12:35:15.453-----------> FactLine.setAmtSource: Source DR Precision 2073.0000000024 -> 2073.00 [663]
+12:35:15.464-----------> FactLine.setAmtSource: Source CR Precision 15892.6800000024 -> 15892.68 [663]
+12:35:15.598-----------> FactLine.setAmtSource: Source DR Precision 1938.3000000048 -> 1938.30 [663]
+12:35:15.612-----------> FactLine.setAmtSource: Source CR Precision 14860.8600000048 -> 14860.86 [663]
+12:35:15.652-----------> FactLine.setAmtSource: Source DR Precision 1009.5000000030 -> 1009.50 [663]
+12:35:15.663-----------> FactLine.setAmtSource: Source CR Precision 7739.7000000030 -> 7739.70 [663]
+12:35:15.703-----------> FactLine.setAmtSource: Source DR Precision 2512.4999999988 -> 2512.50 [663]
+12:35:15.714-----------> FactLine.setAmtSource: Source CR Precision 19262.9399999988 -> 19262.94 [663]
+12:35:15.756-----------> FactLine.setAmtSource: Source DR Precision 627.0000000004 -> 627.00 [663]
+12:35:15.766-----------> FactLine.setAmtSource: Source CR Precision 4807.5400000004 -> 4807.54 [663]
+12:35:53.770-----------> FactLine.setAmtSource: Source DR Precision 2110.3500000006 -> 2110.35 [663]
+12:35:53.780-----------> FactLine.setAmtSource: Source CR Precision 16179.8000000006 -> 16179.80 [663]
+12:35:53.886-----------> FactLine.setAmtSource: Source DR Precision 308.9999999997 -> 309.00 [663]
+12:35:53.897-----------> FactLine.setAmtSource: Source CR Precision 2369.2799999997 -> 2369.28 [663]
+12:36:16.487-----------> FactLine.setAmtSource: Source DR Precision 4235.5499999976 -> 4235.55 [663]
+12:36:16.498-----------> FactLine.setAmtSource: Source CR Precision 32471.7899999976 -> 32471.79 [663]
+12:36:16.534-----------> FactLine.setAmtSource: Source DR Precision 862.5000000036 -> 862.50 [663]
+12:36:16.544-----------> FactLine.setAmtSource: Source CR Precision 6612.3000000036 -> 6612.30 [663]
+12:36:24.782-----------> FactLine.setAmtSource: Source DR Precision 1732.6500000012 -> 1732.65 [663]
+12:36:24.792-----------> FactLine.setAmtSource: Source CR Precision 13283.9700000012 -> 13283.97 [663]
+12:36:24.834-----------> FactLine.setAmtSource: Source DR Precision 1732.6500000012 -> 1732.65 [663]
+12:36:24.844-----------> FactLine.setAmtSource: Source CR Precision 13283.9700000012 -> 13283.97 [663]
+12:56:43.666-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [7300]
+12:56:44.667-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [461]
+12:56:45.668-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [7296]
+13:57:22.805-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [7465]
+13:57:23.806-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6670]
+13:57:24.807-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [4189]
+14:58:02.002-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [7623]
+14:58:03.003-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [6805]
+14:58:04.004-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [7619]

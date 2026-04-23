@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;MInvoiceExt.java&apos; to &apos;org.sysnova.billing/src/org.sysnova.model&apos;&#x0A;- Original project: &apos;org.sysnova.apiprocess&apos;&#x0A;- Destination element: &apos;org.sysnova.billing/src/org.sysnova.model&apos;&#x0A;- Original element: &apos;org.sysnova.model.MInvoiceExt.java&apos;" description="Copy compilation unit" destination="=org.sysnova.billing/src&lt;org.sysnova.model" element1="/src&lt;org.sysnova.model{MInvoiceExt.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1762315857997" units="1" version="1.0"/>
+</session>

@@ -1,0 +1,7 @@
+*** 2026-03-17 10:46:15.497 idempiere Log (CLogFile) ***
+10:46:15.496-----------> MClient.createEMail: From EMail incomplete: MUser[10,Name=System,EMailUserID=null] (System) [1013]
+10:46:15.619-----------> MClient.createEMail: From EMail incomplete: MUser[10,Name=System,EMailUserID=null] (System) [1013]
+15:20:05.307===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury] [397]
+16:26:08.060-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [960]
+16:26:08.572-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [402]
+16:26:09.077-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [397]

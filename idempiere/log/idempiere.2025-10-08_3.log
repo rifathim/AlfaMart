@@ -1,0 +1,250 @@
+*** 2025-10-08 14:00:31.593 idempiere Log (CLogFile) ***
+14:00:31.591 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+14:00:31.596 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+14:00:31.606-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+14:00:37.629-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+14:00:37.638-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+14:00:37.639-----------> EMail.isValid: From is invalid=null [26]
+14:00:37.639-----------> EMail.isValid: From is invalid=null [26]
+14:00:37.645-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+14:00:39.701           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+14:00:41.194-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+14:00:41.817-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+14:00:42.196-----------> Node: [172.16.9.76]:5701 [adempiere.alphamart/172.16.253.19:5434] [5.3.7] No join method is enabled! Starting standalone. [26]
+14:00:44.711-----------> Sysnova_Validator.initialize:  [26]
+14:00:55.556-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [190]
+14:00:55.559-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [190]
+14:00:55.571-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [190]
+14:00:55.575-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [190]
+14:00:55.584-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [190]
+14:00:55.673-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [190]
+14:00:55.675-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [190]
+14:00:55.681-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [190]
+14:00:55.683-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [190]
+14:00:55.685-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [190]
+14:00:55.903-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [190]
+14:02:45.061-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [246]
+14:04:14.959-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>  <font color=red size=3><b> N.B. This Document will be Completed. There will be no further way to forward. </b> </font> [187]
+14:04:33.742-----------> MOrderExt.get_Value: Column not found - C_Order.T_ProformaInvoice_ID [239]
+14:04:33.794-----------> Msg.getMsg: NOT found: info [239]
+14:19:17.946===========> WCreatePOFromPRv2.cmd_Selection: not found - <Checkbox sXuJ4b4> [187]
+14:22:14.465-----------> Msg.getMsg: NOT found: <b><font size=3>Confirm Purchase order</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>SL</font></td><td BGCOLOR='#33ccff'><font size=3>Code</font></td><td BGCOLOR='#33ccff'  colspan='3' ><font size=3>Product</font></td><td BGCOLOR='#33ccff'><font size=3>UOM</font></td><td BGCOLOR='#33ccff'><font size=3>PR Qty</font></td><td BGCOLOR='#33ccff'><font size=3>Unit Price</font></td><td BGCOLOR='#33ccff'><font size=3>PO Qty</font></td><td BGCOLOR='#33ccff'><font size=3>Total Value</font></td><td BGCOLOR='#33ccff'><font size=3>VAT</font></td><td BGCOLOR='#33ccff'><font size=3>Total</font></td><td BGCOLOR='#33ccff'><font size=3>Delivery Date</font></td><td BGCOLOR='#33ccff'><font size=3>Location</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=2>1</font></td><td BGCOLOR='#87AFC7'><font size=2>102</font></td><td BGCOLOR='#87AFC7' colspan='3' ><font size=2>ABC Kecap Manis 600ml</font></td><td BGCOLOR='#87AFC7'><font size=2>Each</font></td><td BGCOLOR='#87AFC7' ><font size=2>2000</font></td><td BGCOLOR='#87AFC7'><font size=2>1.00</font></td><td BGCOLOR='#87AFC7'><font size=2>1700.00</font></td><td BGCOLOR='#87AFC7'><font size=2>1,700.00</font></td><td BGCOLOR='#87AFC7'><font size=2>0.00</font></td><td BGCOLOR='#87AFC7'><font size=2>1,700.00</font></td><td BGCOLOR='#87AFC7'><font size=2></font></td><td BGCOLOR='#87AFC7'><font size=2>null</font></td></tr><tr><td BGCOLOR='#33ccff' colspan='11' style='text-align:right' ><font size=2>Grand Total</font></td><td BGCOLOR='#33ccff'  ><font size=2>1,700.00</font></td><td BGCOLOR='#33ccff' colspan='2' ><font size=2> </font></td></tr></table><table> [190]
+14:22:27.732===========> MSequence.getDocumentNo: C_DocType_ID=0 [238]
+14:28:02.584-----------> Msg.getMsg: NOT found: <b><font size=3>Confirm Purchase order</font></b><br><table border='2'><tr><td BGCOLOR='#33ccff'><font size=3>SL</font></td><td BGCOLOR='#33ccff'><font size=3>Code</font></td><td BGCOLOR='#33ccff'  colspan='3' ><font size=3>Product</font></td><td BGCOLOR='#33ccff'><font size=3>UOM</font></td><td BGCOLOR='#33ccff'><font size=3>PR Qty</font></td><td BGCOLOR='#33ccff'><font size=3>Unit Price</font></td><td BGCOLOR='#33ccff'><font size=3>PO Qty</font></td><td BGCOLOR='#33ccff'><font size=3>Total Value</font></td><td BGCOLOR='#33ccff'><font size=3>VAT</font></td><td BGCOLOR='#33ccff'><font size=3>Total</font></td><td BGCOLOR='#33ccff'><font size=3>Delivery Date</font></td><td BGCOLOR='#33ccff'><font size=3>Location</font></td></tr><tr><td BGCOLOR='#87AFC7'><font size=2>1</font></td><td BGCOLOR='#87AFC7'><font size=2>102</font></td><td BGCOLOR='#87AFC7' colspan='3' ><font size=2>ABC Kecap Manis 600ml</font></td><td BGCOLOR='#87AFC7'><font size=2>Each</font></td><td BGCOLOR='#87AFC7' ><font size=2>2000</font></td><td BGCOLOR='#87AFC7'><font size=2>1.00</font></td><td BGCOLOR='#87AFC7'><font size=2>1700.00</font></td><td BGCOLOR='#87AFC7'><font size=2>1,700.00</font></td><td BGCOLOR='#87AFC7'><font size=2>0.00</font></td><td BGCOLOR='#87AFC7'><font size=2>1,700.00</font></td><td BGCOLOR='#87AFC7'><font size=2></font></td><td BGCOLOR='#87AFC7'><font size=2>null</font></td></tr><tr><td BGCOLOR='#33ccff' colspan='11' style='text-align:right' ><font size=2>Grand Total</font></td><td BGCOLOR='#33ccff'  ><font size=2>1,700.00</font></td><td BGCOLOR='#33ccff' colspan='2' ><font size=2> </font></td></tr></table><table> [187]
+14:28:45.745-----------> MOrderExt.set_Value: paymentTerm_Description - Value too long - truncated to length=22 [239]
+14:28:49.033===========> MOrderLineExt.set_Value: Column not found - C_OrderLine.DateRequired [239]
+14:28:49.040===========> MOrderLineExt.saveError: ColumnNotFound - C_OrderLine.DateRequired [239]
+14:29:01.165-----------> Msg.getMsg: NOT found: PO Saved. <br><font color=blue face=verdana>Make sure your printer is ready.</font><br><font size=2 face=verdana></n> 
+PO No 
+800006 [239]
+14:31:29.111-----------> Msg.getMsg: NOT found:  Do you want to save ?</br>  <font color=red size=3><b> N.B. This Document will be Completed. There will be no further way to forward. </b> </font> [239]
+14:31:39.206-----------> MOrderExt.get_Value: Column not found - C_Order.T_ProformaInvoice_ID [187]
+14:31:39.232-----------> Msg.getMsg: NOT found: info [187]
+15:20:48.296-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [239]
+15:20:48.821-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [190]
+15:20:49.331-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [239]
+15:37:25.115-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [187]
+15:37:27.181-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [190]
+15:37:29.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [190]
+15:38:37.219-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [239]
+15:38:38.221-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [238]
+15:38:39.216-----------> ZkAtmosphereHandler.getSession: Could not find session: /webui/zkau/comet [239]
+16:31:28.082-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [190]
+16:31:28.085-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [190]
+16:31:28.087-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [190]
+16:31:28.089-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [190]
+16:31:28.091-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [190]
+16:31:28.092-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [190]
+16:31:28.093-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [190]
+16:31:28.096-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [190]
+16:31:28.096-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [190]
+16:31:28.098-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [190]
+16:31:28.138-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [190]
+16:32:22.500-----------> PackInHandler.dumpUnresolvedElements: AD_Table [AD_Client_ID=0, AD_Org_ID=0, Name=LT_Test_Property, Description=, Help=, AD_Window_ID=612ae8e5-b890-4a61-b866-698f03f0eabc, AD_Val_Rule_ID=, TableName=LT_Test_Property, LoadSeq=0, AccessLevel=3, IsActive=Y, IsSecurityEnabled=N, IsDeleteable=Y, IsHighVolume=N, IsView=N, EntityType=U, ImportTable=N, IsChangeLog=Y, ReplicationType=L, PO_Window_ID=, CopyColumnsFromTable=N, IsCentrallyMaintained=Y, AD_Table_UU=85f741f4-3d7a-4861-99f7-ef1eba4a896f, Processing=N, DatabaseViewDrop=N, CopyComponentsFromView=N, CreateWindowFromTable=N, IsShowInDrillOptions=Y, IsPartition=N, CreatePartition=] unresolved [AD_Window_ID] [251]
+16:32:22.500-----------> PackInHandler.dumpUnresolvedElements: AD_Ref_Table [AD_Client_ID=0, AD_Org_ID=0, AD_Reference_ID=7935e9f5-6384-454e-b34f-86c52129ef51, AD_Table_ID=d063c874-a6e3-4560-b63d-879bea30f99a, WhereClause=, OrderByClause=, IsActive=Y, IsValueDisplayed=N, EntityType=U, AD_Window_ID=, AD_Ref_Table_UU=a38827fc-0135-4c94-a2ae-1c636e7ef1e4, AD_InfoWindow_ID=, AD_Display=1f905a69-901b-4ede-a008-c04173159c5a, AD_Key=8e04f3af-fc44-42a0-9c35-efd9cfa9e5ef] unresolved [AD_Table_ID, AD_Display, AD_Key] [251]
+16:32:22.501-----------> PackInHandler.dumpUnresolvedElements: AD_Ref_Table [AD_Client_ID=0, AD_Org_ID=0, AD_Reference_ID=bcfdc4c3-96c1-49a3-9d3d-ed9568237a7e, AD_Table_ID=d063c874-a6e3-4560-b63d-879bea30f99a, WhereClause=, OrderByClause=, IsActive=Y, IsValueDisplayed=N, EntityType=U, AD_Window_ID=, AD_Ref_Table_UU=61939a09-a1b2-4066-9ca3-b03a99de41fd, AD_InfoWindow_ID=, AD_Display=5d2fc7f8-d436-4416-85c9-76bc97cae8a3, AD_Key=8e04f3af-fc44-42a0-9c35-efd9cfa9e5ef] unresolved [AD_Table_ID, AD_Display, AD_Key] [251]
+16:32:22.501-----------> PackInHandler.dumpUnresolvedElements: AD_Ref_Table [AD_Client_ID=0, AD_Org_ID=0, AD_Reference_ID=0b63c1fd-54b2-422b-b281-38fded2a4a57, AD_Table_ID=0cf20c6b-22d4-4988-b2a6-864372536d54, WhereClause=, OrderByClause=, IsActive=Y, IsValueDisplayed=N, EntityType=U, AD_Window_ID=, AD_Ref_Table_UU=ad09b821-53b9-4d9a-8447-05b5ac689e73, AD_InfoWindow_ID=, AD_Display=bcd48692-5643-43d0-a117-4432a5cd79a5, AD_Key=b49d7195-962b-4247-964d-058bef1f282e] unresolved [AD_Table_ID, AD_Display, AD_Key] [251]
+16:32:22.501-----------> PackInHandler.dumpUnresolvedElements: AD_Ref_Table [AD_Client_ID=0, AD_Org_ID=0, AD_Reference_ID=9cbfdce7-1886-43f2-9fc5-12109466c9a0, AD_Table_ID=85f741f4-3d7a-4861-99f7-ef1eba4a896f, WhereClause=, OrderByClause=, IsActive=Y, IsValueDisplayed=N, EntityType=U, AD_Window_ID=, AD_Ref_Table_UU=61012364-ef48-4685-988e-1abde025d4c4, AD_InfoWindow_ID=, AD_Display=1efeb7ec-3e87-4c5e-848e-8a5144a6e883, AD_Key=cb587eed-63e0-46c2-8387-9656eb3cdc6b] unresolved [AD_Table_ID, AD_Display, AD_Key] [251]
+16:32:22.502-----------> PackInHandler.dumpUnresolvedElements: AD_Table [AD_Client_ID=0, AD_Org_ID=0, Name=Adjustment Reason, Description=, Help=, AD_Window_ID=21e97482-6a20-452a-9328-39b0d7bbdb59, AD_Val_Rule_ID=, TableName=T_AdjustmentReason, LoadSeq=0, AccessLevel=3, IsActive=Y, IsSecurityEnabled=N, IsDeleteable=Y, IsHighVolume=N, IsView=N, EntityType=U, ImportTable=N, IsChangeLog=Y, ReplicationType=L, PO_Window_ID=, CopyColumnsFromTable=N, IsCentrallyMaintained=Y, AD_Table_UU=9f254bd3-47d8-4088-ae2a-4e59e2a2fa48, Processing=N, DatabaseViewDrop=N, CopyComponentsFromView=N, CreateWindowFromTable=N, IsShowInDrillOptions=N, IsPartition=N, CreatePartition=N] unresolved [AD_Window_ID] [251]
+16:32:22.502-----------> PackInHandler.dumpUnresolvedElements: AD_Table [AD_Client_ID=0, AD_Org_ID=0, Name=Tolerance Rate MR, Description=, Help=, AD_Window_ID=0ba1d83f-d561-4cb5-bed0-83c8ad639290, AD_Val_Rule_ID=, TableName=T_ToleranceRateMR, LoadSeq=0, AccessLevel=3, IsActive=Y, IsSecurityEnabled=N, IsDeleteable=Y, IsHighVolume=N, IsView=N, EntityType=U, ImportTable=N, IsChangeLog=Y, ReplicationType=L, PO_Window_ID=, CopyColumnsFromTable=N, IsCentrallyMaintained=Y, AD_Table_UU=47600e73-e7f4-4edb-aa87-8492f4b25cfc, Processing=N, DatabaseViewDrop=N, CopyComponentsFromView=N, CreateWindowFromTable=N, IsShowInDrillOptions=N, IsPartition=N, CreatePartition=N] unresolved [AD_Window_ID] [251]
+16:32:22.505===========> PackIn.importXML: importXML: [251]
+org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:32:22.509===========> PackIn.importXML: importXML: [251]
+java.lang.RuntimeException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:187)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:32:22.517===========> PackInProcess.doIt: importXML: [251]
+java.lang.RuntimeException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:187)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:32:22.545===========> PackInProcess.process: Unresolved elements [251]
+org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:36:21.291-----------> PackInHandler.dumpUnresolvedElements: AD_WF_Node [AD_Client_ID=0, AD_Org_ID=0, Name=(DocAuto), Description=, AD_Workflow_ID=d685fac6-dc56-42b6-b878-d10fedde3b23, IsActive=Y, Help=, Action=D, AD_Window_ID=, Workflow_ID=, AD_Task_ID=, AD_Process_ID=, AD_Form_ID=, IsCentrallyMaintained=Y, YPosition=0, EntityType=U, XPosition=0, Limit=0, StartMode=, AD_WF_Responsible_ID=, Duration=0, SubflowExecution=, Cost=0, WaitingTime=0, WorkingTime=0, AD_WF_Block_ID=, Priority=0, FinishMode=, JoinElement=X, SplitElement=X, AD_Image_ID=, AD_Column_ID=, WaitTime=0, AttributeValue=, AttributeName=, DocAction=--, Value=(DocAuto), DynPriorityUnit=, DynPriorityChange=0, EMailRecipient=, EMail=, R_MailText_ID=, ValidTo=, IsMilestone=N, IsSubcontracting=N, UnitsCycles=0, MovingTime=, OverlapUnits=0, C_BPartner_ID=, QueuingTime=, S_Resource_ID=, SetupTime=, ValidFrom=, Yield=100, AD_WF_Node_UU=5f8a4cfd-a107-4ed5-be72-c459cb1c98da, AD_CtxHelp_ID=, AD_InfoWindow_ID=200000, IsAttachedDocumentToEmail=Y] unresolved Parent element mark as defer: null [286]
+16:36:21.291-----------> PackInHandler.dumpUnresolvedElements: AD_WF_Node [AD_Client_ID=0, AD_Org_ID=0, Name=(DocComplete), Description=, AD_Workflow_ID=d685fac6-dc56-42b6-b878-d10fedde3b23, IsActive=Y, Help=, Action=D, AD_Window_ID=, Workflow_ID=, AD_Task_ID=, AD_Process_ID=, AD_Form_ID=, IsCentrallyMaintained=Y, YPosition=0, EntityType=U, XPosition=0, Limit=0, StartMode=, AD_WF_Responsible_ID=, Duration=0, SubflowExecution=, Cost=0, WaitingTime=0, WorkingTime=0, AD_WF_Block_ID=, Priority=0, FinishMode=, JoinElement=X, SplitElement=X, AD_Image_ID=, AD_Column_ID=, WaitTime=0, AttributeValue=, AttributeName=, DocAction=CO, Value=(DocComplete), DynPriorityUnit=, DynPriorityChange=0, EMailRecipient=, EMail=, R_MailText_ID=, ValidTo=, IsMilestone=N, IsSubcontracting=N, UnitsCycles=0, MovingTime=, OverlapUnits=0, C_BPartner_ID=, QueuingTime=, S_Resource_ID=, SetupTime=, ValidFrom=, Yield=100, AD_WF_Node_UU=65d240b0-8deb-47e8-bd26-19911abfe863, AD_CtxHelp_ID=, AD_InfoWindow_ID=200000, IsAttachedDocumentToEmail=Y] unresolved Parent element mark as defer: null [286]
+16:36:21.291-----------> PackInHandler.dumpUnresolvedElements: AD_WF_Node [AD_Client_ID=0, AD_Org_ID=0, Name=(DocPrepare), Description=, AD_Workflow_ID=d685fac6-dc56-42b6-b878-d10fedde3b23, IsActive=Y, Help=, Action=D, AD_Window_ID=, Workflow_ID=, AD_Task_ID=, AD_Process_ID=, AD_Form_ID=, IsCentrallyMaintained=Y, YPosition=0, EntityType=U, XPosition=0, Limit=0, StartMode=, AD_WF_Responsible_ID=, Duration=0, SubflowExecution=, Cost=0, WaitingTime=0, WorkingTime=0, AD_WF_Block_ID=, Priority=0, FinishMode=, JoinElement=X, SplitElement=X, AD_Image_ID=, AD_Column_ID=, WaitTime=0, AttributeValue=, AttributeName=, DocAction=PR, Value=(DocPrepare), DynPriorityUnit=, DynPriorityChange=0, EMailRecipient=, EMail=, R_MailText_ID=, ValidTo=, IsMilestone=N, IsSubcontracting=N, UnitsCycles=0, MovingTime=, OverlapUnits=0, C_BPartner_ID=, QueuingTime=, S_Resource_ID=, SetupTime=, ValidFrom=, Yield=100, AD_WF_Node_UU=7efc2f83-cb46-4128-ac76-a532934fac30, AD_CtxHelp_ID=, AD_InfoWindow_ID=200000, IsAttachedDocumentToEmail=Y] unresolved Parent element mark as defer: null [286]
+16:36:21.291-----------> PackInHandler.dumpUnresolvedElements: AD_WF_NodeNext [AD_Client_ID=0, AD_Org_ID=0, AD_WF_Node_ID=7efc2f83-cb46-4128-ac76-a532934fac30, IsActive=Y, AD_WF_Next_ID=65d240b0-8deb-47e8-bd26-19911abfe863, TransitionCode=, EntityType=U, SeqNo=10, Description=, IsStdUserWorkflow=N, AD_WF_NodeNext_UU=0a400c48-f717-4961-8403-e75aa8737729] unresolved [AD_WF_Node_ID, AD_WF_Next_ID] [286]
+16:36:21.291-----------> PackInHandler.dumpUnresolvedElements: AD_WF_Node [AD_Client_ID=0, AD_Org_ID=0, Name=(Start), Description=, AD_Workflow_ID=d685fac6-dc56-42b6-b878-d10fedde3b23, IsActive=Y, Help=, Action=Z, AD_Window_ID=, Workflow_ID=, AD_Task_ID=, AD_Process_ID=, AD_Form_ID=, IsCentrallyMaintained=Y, YPosition=0, EntityType=U, XPosition=0, Limit=0, StartMode=, AD_WF_Responsible_ID=, Duration=0, SubflowExecution=, Cost=0, WaitingTime=0, WorkingTime=0, AD_WF_Block_ID=, Priority=0, FinishMode=, JoinElement=X, SplitElement=X, AD_Image_ID=, AD_Column_ID=, WaitTime=0, AttributeValue=, AttributeName=, DocAction=CO, Value=(Start), DynPriorityUnit=, DynPriorityChange=0, EMailRecipient=, EMail=, R_MailText_ID=, ValidTo=, IsMilestone=N, IsSubcontracting=N, UnitsCycles=0, MovingTime=, OverlapUnits=0, C_BPartner_ID=, QueuingTime=, S_Resource_ID=, SetupTime=, ValidFrom=, Yield=100, AD_WF_Node_UU=a65c3c7c-5eff-4e05-bbbd-aaeb942e6352, AD_CtxHelp_ID=, AD_InfoWindow_ID=200000, IsAttachedDocumentToEmail=Y] unresolved Parent element mark as defer: null [286]
+16:36:21.291-----------> PackInHandler.dumpUnresolvedElements: AD_WF_NodeNext [AD_Client_ID=0, AD_Org_ID=0, AD_WF_Node_ID=a65c3c7c-5eff-4e05-bbbd-aaeb942e6352, IsActive=Y, AD_WF_Next_ID=5f8a4cfd-a107-4ed5-be72-c459cb1c98da, TransitionCode=, EntityType=U, SeqNo=10, Description=, IsStdUserWorkflow=N, AD_WF_NodeNext_UU=aa1518cf-6b03-4406-a214-2c83fedef5bf] unresolved [AD_WF_Node_ID, AD_WF_Next_ID] [286]
+16:36:21.292-----------> PackInHandler.dumpUnresolvedElements: AD_Workflow [AD_Client_ID=0, AD_Org_ID=0, Name=Process_ProductionBatch, Description=, Help=, IsActive=Y, AD_WF_Node_ID=a65c3c7c-5eff-4e05-bbbd-aaeb942e6352, AccessLevel=1, EntityType=U, Author=Sysnova, Priority=0, WorkingTime=0, Limit=0, ValidFrom=, Duration=0, AD_WF_Responsible_ID=, Version=0, Cost=0, ValidTo=, DurationUnit=D, WaitingTime=0, PublishStatus=R, AD_WorkflowProcessor_ID=, IsDefault=N, ValidateWorkflow=N, AD_Table_ID=d063c874-a6e3-4560-b63d-879bea30f99a, Value=Process_ProductionBatch, WorkflowType=P, DocValueLogic=, IsValid=Y, S_Resource_ID=, SetupTime=0, MovingTime=0, ProcessType=, DocumentNo=10000001, QtyBatchSize=1, QueuingTime=0, IsBetaFunctionality=N, Yield=100, UnitsCycles=0, OverlapUnits=0, AD_Workflow_UU=d685fac6-dc56-42b6-b878-d10fedde3b23, AD_CtxHelp_ID=] unresolved [AD_Table_ID] [286]
+16:36:21.292-----------> PackInHandler.dumpUnresolvedElements: AD_Process [AD_Client_ID=0, AD_Org_ID=0, IsActive=Y, Name=Process_ProductionBatch, Description=, Help=, ProcedureName=, IsReport=N, Value=Process_ProductionBatch, IsDirectPrint=N, AD_ReportView_ID=, Classname=, AccessLevel=3, EntityType=U, Statistic_Count=0, Statistic_Seconds=0, AD_PrintFormat_ID=, WorkflowValue=, AD_Workflow_ID=d685fac6-dc56-42b6-b878-d10fedde3b23, IsBetaFunctionality=N, ShowHelp=Y, JasperReport=, AD_Form_ID=, CopyFromProcess=N, AD_Process_UU=5c9955fd-3a62-4510-bbdb-f52edba56a6e, AD_CtxHelp_ID=, ExecutionType=, AllowMultipleExecution=P, FileNamePattern=] unresolved [AD_Workflow_ID] [286]
+16:36:21.292-----------> PackInHandler.dumpUnresolvedElements: AD_Table [AD_Client_ID=0, AD_Org_ID=0, Name=M_ProductionBatch, Description=, Help=, AD_Window_ID=8e6fe8ba-65ba-49dd-81c3-2e71b2e75c4e, AD_Val_Rule_ID=, TableName=M_ProductionBatch, LoadSeq=0, AccessLevel=3, IsActive=Y, IsSecurityEnabled=N, IsDeleteable=Y, IsHighVolume=N, IsView=N, EntityType=U, ImportTable=N, IsChangeLog=Y, ReplicationType=L, PO_Window_ID=, CopyColumnsFromTable=N, IsCentrallyMaintained=Y, AD_Table_UU=d063c874-a6e3-4560-b63d-879bea30f99a, Processing=N, DatabaseViewDrop=N, CopyComponentsFromView=N, CreateWindowFromTable=N, IsShowInDrillOptions=Y, IsPartition=N, CreatePartition=] unresolved [AD_Window_ID] [286]
+16:36:21.292===========> PackIn.importXML: importXML: [286]
+org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:36:21.295===========> PackIn.importXML: importXML: [286]
+java.lang.RuntimeException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:187)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:36:21.299===========> PackInProcess.doIt: importXML: [286]
+java.lang.RuntimeException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:187)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+caused by: org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+16:36:21.302===========> PackInProcess.process: Unresolved elements [286]
+org.adempiere.exceptions.AdempiereException: Unresolved elements
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:182)
+	at org.adempiere.pipo2.PackIn.importXML(PackIn.java:135)
+	at org.adempiere.pipo2.PackInProcess.doIt(PackInProcess.java:142)
+	at org.compiere.process.SvrProcess.process(SvrProcess.java:254)
+	at org.compiere.process.SvrProcess.startProcess(SvrProcess.java:163)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:175)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+

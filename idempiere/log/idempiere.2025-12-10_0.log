@@ -1,0 +1,565 @@
+*** 2025-12-10 10:14:21.508 idempiere Log (CLogFile) ***
+10:14:21.506 Adempiere.startup: iDempiere(r) Release 12_2024-12-24 -Smart Suite ERP, CRM and SCM- (c) 1999-2025 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community [26]
+10:14:21.512 Ini.loadProperties: /u01/Idempiere/AlfaMart/idempiere/idempiere.properties #29 [26]
+10:14:21.522-----------> Core.getKeyStore: Encryption with legacy key algorithm DES detected - it is recommended to migrate to a stronger algorithm [26]
+10:14:26.328-----------> EMail.setFrom: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:14:26.353-----------> EMail.addTo: you @ company.org: javax.mail.internet.AddressException: Local address contains control or whitespace in string ``you @ company.org'' [26]
+10:14:26.355-----------> EMail.isValid: From is invalid=null [26]
+10:14:26.356-----------> EMail.isValid: From is invalid=null [26]
+10:14:26.371-----------> MClient.sendEMail: Could NOT Send Email: Server started: iDempiere (shanzida:172.16.9.76) to you @ company.org: Invalid Data (System) [26]
+10:14:27.998           LoggedSessionListener.contextInitialized: iDempiere context initialized for 10.0.1 [26]
+10:14:29.300-----------> Activator.createHazelCastInstance: Starting hazelcast with configuration from file hazelcast.xml [26]
+10:14:29.779-----------> CPSubsystem: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] CP Subsystem is not enabled. CP data structures will operate in UNSAFE mode! Please note that UNSAFE mode will not provide strong consistency guarantees. [26]
+10:14:30.064-----------> Node: [172.16.9.76]:5701 [adempiere.alfamarterp/172.16.253.22:5559] [5.3.7] No join method is enabled! Starting standalone. [26]
+10:14:32.444-----------> Sysnova_Validator.initialize:  [26]
+10:14:32.517-----------> Sysnova_Validator.initialize:  [26]
+10:16:32.736-----------> PackInApplicationActivator.getFilesToProcess: Processing migration [250]
+10:31:20.078===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [190]
+10:36:19.360-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [243]
+10:36:19.365-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [243]
+10:36:19.370-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [243]
+10:36:19.376-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [243]
+10:36:19.381-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [243]
+10:36:19.394-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [243]
+10:36:19.394-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [243]
+10:36:19.395-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [243]
+10:36:19.402-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [243]
+10:36:19.403-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [243]
+10:36:19.403-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [243]
+10:36:19.405-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [243]
+10:36:19.405-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [243]
+10:36:19.406-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [243]
+10:36:19.406-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [243]
+10:36:19.406-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [243]
+10:36:19.406-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [243]
+10:36:19.417-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [243]
+10:36:19.421-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [243]
+10:36:19.426-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [243]
+10:36:19.430-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [243]
+10:36:19.434-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [243]
+10:36:19.440-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [243]
+10:36:19.440-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [243]
+10:36:19.440-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [243]
+10:36:19.445-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [243]
+10:36:19.450-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [243]
+10:36:19.454-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [243]
+10:36:19.455-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [243]
+10:36:19.459-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [243]
+10:36:19.933-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [243]
+10:36:32.931-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [195]
+10:36:32.936-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [195]
+10:36:32.940-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [195]
+10:36:32.944-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [195]
+10:36:32.949-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [195]
+10:36:32.955-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [195]
+10:36:32.956-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [195]
+10:36:32.956-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [195]
+10:36:32.961-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [195]
+10:36:32.961-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [195]
+10:36:32.962-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [195]
+10:36:32.962-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [195]
+10:36:32.962-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [195]
+10:36:32.962-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [195]
+10:36:32.963-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [195]
+10:36:32.963-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [195]
+10:36:32.963-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [195]
+10:36:32.967-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [195]
+10:36:32.973-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [195]
+10:36:32.978-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [195]
+10:36:32.983-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [195]
+10:36:32.987-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [195]
+10:36:32.992-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [195]
+10:36:32.992-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [195]
+10:36:32.993-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [195]
+10:36:32.997-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [195]
+10:36:33.002-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [195]
+10:36:33.002-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [195]
+10:36:33.007-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [195]
+10:36:33.012-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [195]
+10:36:33.193-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Parent Report [195]
+10:36:33.198-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Group Defaults [195]
+10:36:33.203-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Depreciation Table [195]
+10:36:33.208-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Convention Report [195]
+10:36:33.212-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Depreciation Method [195]
+10:36:33.226-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [195]
+10:36:33.243===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [195]
+10:37:15.681===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [311]
+10:37:40.139-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [195]
+10:37:40.354===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [195]
+10:37:41.175===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [195]
+10:37:55.204===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [193]
+10:51:07.309===========> MLookupFactory.getLookup_TableDirEmbed: No Identifier records found: Checked_By_ID [309]
+10:51:12.032===========> InfoGeneralPanel.readLine: SELECT T_Bill_Checking.T_Bill_Checking_ID, (SELECT NVL(AD_Client.Name,'-1') FROM AD_Client WHERE T_Bill_Checking.AD_Client_ID=AD_Client.AD_Client_ID),T_Bill_Checking.AD_Client_ID, (SELECT NVL(AD_Org.Name,'-1') FROM AD_Org WHERE T_Bill_Checking.AD_Org_ID=AD_Org.AD_Org_ID),T_Bill_Checking.AD_Org_ID, T_Bill_Checking.Value, T_Bill_Checking.Name, T_Bill_Checking.Description, (SELECT NVL(C_DocType.Name,'-1') FROM C_DocType WHERE T_Bill_Checking.C_DocType_ID=C_DocType.C_DocType_ID),T_Bill_Checking.C_DocType_ID, T_Bill_Checking.DocumentNo, (SELECT NVL(AD_User.Name,'-1') FROM AD_User WHERE T_Bill_Checking.AD_User_ID=AD_User.AD_User_ID),T_Bill_Checking.AD_User_ID, (SELECT NVL(C_Currency.ISO_Code,'-1') FROM C_Currency WHERE T_Bill_Checking.C_Currency_ID=C_Currency.C_Currency_ID),T_Bill_Checking.C_Currency_ID, T_Bill_Checking.IsApproved, (SELECT l.Name FROM AD_Ref_List l WHERE l.AD_Reference_ID=131 AND l.Value=T_Bill_Checking.DocStatus) AS DocStatus, T_Bill_Checking.Processed, T_Bill_Checking.Processing, T_Bill_Checking.accuracy_rqa, T_Bill_Checking.accuracy_rqacmnt, T_Bill_Checking.acntalcmnt, T_Bill_Checking.acnt_alctn, T_Bill_Checking.AdDedcmnt, T_Bill_Checking.advAmtNo, T_Bill_Checking.advAmtPercentage, (SELECT l.Name FROM AD_Ref_List l WHERE l.AD_Reference_ID=0 AND l.Value=T_Bill_Checking.Advance_Deduction) AS Advance_Deduction, (SELECT NVL(C_Charge.Name,'-1') FROM C_Charge WHERE T_Bill_Checking.adv_Charge_ID=C_Charge.C_Charge_ID),T_Bill_Checking.adv_Charge_ID, (SELECT NVL(C_Charge.Name,'-1') FROM C_Charge WHERE T_Bill_Checking.advPay_Charge_ID=C_Charge.C_Charge_ID),T_Bill_Checking.advPay_Charge_ID, T_Bill_Checking.allocatedSD_Amt, T_Bill_Checking.Amount, (SELECT l.Name FROM AD_Ref_List l WHERE l.AD_Reference_ID=235 AND l.Value=T_Bill_Checking.AmountType) AS AmountType, T_Bill_Checking.assignDate, (SELECT NVL(AD_User.Name,'-1') FROM AD_User WHERE T_Bill_Checking.assignedBy_ID=AD_User.AD_User_ID),T_Bill_Checking.assignedBy_ID, (SELECT NVL(AD_User.Name,'-1') FROM AD_User WHERE T_Bill_Checking.billApprovedBy_ID=AD_User.AD_User_ID),T_Bill_Checking.billApprovedBy_ID, T_Bill_Checking.billApprovedDate, T_Bill_Checking.Bill_Number, T_Bill_Checking.Bill_Payment_Type, (SELECT l.Name FROM AD_Ref_List l WHERE l.AD_Reference_ID=1000114 AND l.Value=T_Bill_Checking.Bill_Tax_Deduction) AS Bill_Tax_Deduction, T_Bill_Checking.billType, (SELECT l.Name FROM AD_Ref_List l WHERE l.AD_Reference_ID=1000114 AND l.Value=T_Bill_Checking.Bill_Vat_Deduction) AS Bill_Vat_Deduction, T_Bill_Checking.B_Submit_date, (SELECT NVL(C_BankAccount.Name,'-1') ||'_'|| NVL((SELECT NVL(C_Bank.Name,'-1') ||'_'|| NVL(C_Bank.RoutingNo,'-1') FROM C_Bank WHERE C_BankAccount.C_Bank_ID=C_Bank.C_Bank_ID),'-1') FROM C_BankAccount WHERE T_Bill_Checking.C_BankAccount_ID=C_BankAccount.C_BankAccount_ID),T_Bill_Checking.C_BankAccount_ID, (SELECT NVL(C_BPartner.Name,'-1') FROM C_BPartner WHERE T_Bill_Checking.C_BPartner_ID=C_BPartner.C_BPartner_ID),T_Bill_Checking.C_BPartner_ID, (SELECT NVL(C_Cash.Name,'-1') FROM C_Cash WHERE T_Bill_Checking.C_Cash_ID=C_Cash.C_Cash_ID),T_Bill_Checking.C_Cash_ID, T_Bill_Checking.challanIssueDate, (),T_Bill_Checking.Checked_By_ID, T_Bill_Checking.Checked_date, (SELECT NVL(C_Invoice.DocumentNo,'-1') ||'_'|| NVL(TO_CHAR(C_Invoice.DateInvoiced,'MM/DD/YYYY'),'-1') ||'_'|| NVL(CAST (C_Invoice.GrandTotal AS Text),'-1') FROM C_Invoice WHERE T_Bill_Checking.C_Invoice_ID=C_Invoice.C_Invoice_ID),T_Bill_Checking.C_Invoice_ID, T_Bill_Checking.Comments, T_Bill_Checking.Confirm, (SELECT NVL(C_Order.DocumentNo,'-1') ||'_'|| NVL(TO_CHAR(C_Order.DateOrdered,'MM/DD/YYYY'),'-1') FROM C_Order WHERE T_Bill_Checking.C_Order_ID=C_Order.C_Order_ID),T_Bill_Checking.C_Order_ID, (SELECT NVL(C_Payment.DocumentNo,'-1') ||'_'|| NVL(TO_CHAR(C_Payment.DateTrx,'MM/DD/YYYY'),'-1') ||'_'|| NVL(CAST (C_Payment.PayAmt AS Text),'-1') ||'_'|| NVL(C_Payment.A_Name,'-1') FROM C_Payment WHERE T_Bill_Checking.C_Payment_ID=C_Payment.C_Payment_ID),T_Bill_Checking.C_Payment_ID, (SELECT NVL((SELECT NVL(C_PaymentTerm.Name,'-1') FROM C_PaymentTerm WHERE C_PaySchedule.C_PaymentTerm_ID=C_PaymentTerm.C_PaymentTerm_ID),'-1') ||'_'|| NVL(CAST (C_PaySchedule.NetDays AS Text),'-1') ||'_'|| NVL(CAST (C_PaySchedule.Percentage AS Text),'-1') FROM C_PaySchedule WHERE T_Bill_Checking.C_PaySchedule_ID=C_PaySchedule.C_PaySchedule_ID),T_Bill_Checking.C_PaySchedule_ID, (SELECT NVL(C_RfQ.DocumentNo,'-1') FROM C_RfQ WHERE T_Bill_Checking.C_RfQ_ID=C_RfQ.C_RfQ_ID),T_Bill_Checking.C_RfQ_ID, T_Bill_Checking.DeductedAdvancedamount, T_Bill_Checking.DeductedTaxAmount, T_Bill_Checking.E_Payment_date, T_Bill_Checking.InvoiceAmt, T_Bill_Checking.isAdvancePayment, T_Bill_Checking.isAlreadyPaid, T_Bill_Checking.IsCash, T_Bill_Checking.isDocAttached, T_Bill_Checking.isPaymentCreated, (SELECT NVL(M_InOut.DocumentNo,'-1') ||'_'|| NVL(TO_CHAR(M_InOut.MovementDate,'MM/DD/YYYY'),'-1') FROM M_InOut WHERE T_Bill_Checking.M_InOut_ID=M_InOut.M_InOut_ID),T_Bill_Checking.M_InOut_ID, (SELECT NVL(M_Requisition.DocumentNo,'-1') ||'_'|| NVL((SELECT NVL(AD_User.Name,'-1') FROM AD_User WHERE M_Requisition.AD_User_ID=AD_User.AD_User_ID),'-1') FROM M_Requisition WHERE T_Bill_Checking.M_Requisition_ID=M_Requisition.M_Requisition_ID),T_Bill_Checking.M_Requisition_ID, T_Bill_Checking.mushak, T_Bill_Checking.net_payable, (SELECT NVL(C_Charge.Name,'-1') FROM C_Charge WHERE T_Bill_Checking.other_Charge_ID=C_Charge.C_Charge_ID),T_Bill_Checking.other_Charge_ID, (SELECT M_Product.Name FROM M_Product M_Product WHERE T_Bill_Checking.otherProd_ID=M_Product.M_Product_ID),T_Bill_Checking.otherProd_ID, T_Bill_Checking.partialAdvAllocation, T_Bill_Checking.Purchase_Amt, (SELECT l.Name FROM AD_Ref_List l WHERE l.AD_Reference_ID=1000114 AND l.Value=T_Bill_Checking.Purchase_Deduction) AS Purchase_Deduction, T_Bill_Checking.PurDedcmnt, T_Bill_Checking.Qty, T_Bill_Checking.rcvByTreasury_Date, (SELECT NVL(AD_User.Name,'-1') FROM AD_User WHERE T_Bill_Checking.rcvByTreasury_ID=AD_User.AD_User_ID),T_Bill_Checking.rcvByTreasury_ID, T_Bill_Checking.Rdy_Paymnt, (SELECT NVL(AD_User.Name,'-1') FROM AD_User WHERE T_Bill_Checking.rejectFrmTreasuryBy_ID=AD_User.AD_User_ID),T_Bill_Checking.rejectFrmTreasuryBy_ID, T_Bill_Checking.rejectFrmTreasury_comment, T_Bill_Checking.rejectFrmTreasuryDate, T_Bill_Checking.ReSubmit, T_Bill_Checking.Rfqcmnt, T_Bill_Checking.SCcmnt, (SELECT l.Name FROM AD_Ref_List l WHERE l.AD_Reference_ID=1000115 AND l.Value=T_Bill_Checking.S_Challan) AS S_Challan, T_Bill_Checking.SD_Amount, T_Bill_Checking.sDeductedTaxAmount, T_Bill_Checking.sDeductedVatAmount, (SELECT M_Product.Name FROM M_Product M_Product WHERE T_Bill_Checking.SDProd_ID=M_Product.M_Product_ID),T_Bill_Checking.SDProd_ID, T_Bill_Checking.SplitPaymentNo, (SELECT NVL(AD_User.Name,'-1') FROM AD_User WHERE T_Bill_Checking.Submitted_By_ID=AD_User.AD_User_ID),T_Bill_Checking.Submitted_By_ID, (SELECT NVL(AD_User.Name,'-1') FROM AD_User WHERE T_Bill_Checking.Supervisor_ID=AD_User.AD_User_ID),T_Bill_Checking.Supervisor_ID, (SELECT l.Name FROM AD_Ref_List l WHERE l.AD_Reference_ID=1000116 AND l.Value=T_Bill_Checking.supplier_challan) AS supplier_challan, T_Bill_Checking.supplierQuery, T_Bill_Checking.supplierQueryCheck, T_Bill_Checking.supplierQueryCheckDate, (SELECT NVL(C_Charge.Name,'-1') FROM C_Charge WHERE T_Bill_Checking.tax_Charge_ID=C_Charge.C_Charge_ID),T_Bill_Checking.tax_Charge_ID, T_Bill_Checking.TaxDedcmnt, T_Bill_Checking.taxdeductpayment, (SELECT M_Product.Name FROM M_Product M_Product WHERE T_Bill_Checking.taxProd_ID=M_Product.M_Product_ID),T_Bill_Checking.taxProd_ID, (SELECT l.Name FROM AD_Ref_List l WHERE l.AD_Reference_ID=1000114 AND l.Value=T_Bill_Checking.TD_Payment) AS TD_Payment, T_Bill_Checking.totalTaxAmt, T_Bill_Checking.totalVatAmt, (SELECT NVL(AD_User.Name,'-1') FROM AD_User WHERE T_Bill_Checking.treasuryAssignTo_ID=AD_User.AD_User_ID),T_Bill_Checking.treasuryAssignTo_ID, (SELECT NVL(C_Charge.Name,'-1') FROM C_Charge WHERE T_Bill_Checking.vat_Charge_ID=C_Charge.C_Charge_ID),T_Bill_Checking.vat_Charge_ID, T_Bill_Checking.VatDedCmnt, (SELECT l.Name FROM AD_Ref_List l WHERE l.AD_Reference_ID=1000120 AND l.Value=T_Bill_Checking.Vat_Deduction) AS Vat_Deduction, (SELECT M_Product.Name FROM M_Product M_Product WHERE T_Bill_Checking.vatProd_ID=M_Product.M_Product_ID),T_Bill_Checking.vatProd_ID, T_Bill_Checking.vcmnt, T_Bill_Checking.IsActive FROM T_Bill_Checking WHERE T_Bill_Checking.IsActive='Y' AND T_Bill_Checking.AD_Client_ID IN(0,1000000) AND (T_Bill_Checking.AD_Org_ID IN (0,1000003,1000004,1000005,1000006,1000000,1000001,1000002,1000007,1000008)) AND  (T_Bill_Checking.T_Bill_Checking_ID IS NULL OR T_Bill_Checking.T_Bill_Checking_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=1000154 AND AD_User_ID<>1000001 AND IsActive='Y'))  ORDER BY 2 [309]
+org.postgresql.util.PSQLException: ERROR: syntax error at or near ")"
+  Position: 3123; State=42601; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.adempiere.webui.panel.InfoPanel.readLine(InfoPanel.java:1186)
+	at org.adempiere.webui.panel.InfoPanel.renderItems(InfoPanel.java:1002)
+	at org.adempiere.webui.panel.InfoPanel.onQueryCallback(InfoPanel.java:2912)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+
+10:55:42.302-----------> Msg.getMsg: NOT found: Bill To Be Assigned [193]
+10:55:42.379===========> WBillCheckAssignment.getInvOrgID: select string_agg(inv_org_id::text,',') from T_BillCheck_Org  where isactive ='Y' and bill_type ='MPF_Payment' and Ad_client_id=1000000 AND bill_org_id =0 [193]
+org.postgresql.util.PSQLException: ERROR: relation "t_billcheck_org" does not exist
+  Position: 46; State=42P01; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getInvOrgID(WBillCheckAssignment.java:1056)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.getBillToBeAssigned(WBillCheckAssignment.java:548)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.addReceiveLines(WBillCheckAssignment.java:487)
+	at org.sysnova.webui.apps.form.WBillCheckAssignment.<init>(WBillCheckAssignment.java:180)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+
+11:15:02.433===========> MLookupFactory.getLookup_TableDirEmbed: No Identifier records found: Checked_By_ID [393]
+11:15:09.446===========> MLookupFactory.getLookup_TableDirEmbed: No Identifier records found: Checked_By_ID [189]
+11:15:26.307-----------> DefaultProcessFactory.newProcessInstance: /u01/adempiereReports/Acknowledgement_Receipt_Bill_Submission.jasper [377]
+java.lang.ClassNotFoundException: /u01/adempiereReports/Acknowledgement_Receipt_Bill_Submission.jasper cannot be found by org.adempiere.base_12.0.0.qualifier
+	at org.eclipse.osgi.internal.loader.BundleLoader.generateException(BundleLoader.java:541)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass0(BundleLoader.java:536)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass(BundleLoader.java:416)
+	at org.eclipse.osgi.internal.loader.ModuleClassLoader.loadClass(ModuleClassLoader.java:168)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	at org.adempiere.base.DefaultProcessFactory.newProcessInstance(DefaultProcessFactory.java:65)
+	at org.adempiere.base.Core.getProcess(Core.java:197)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:162)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
+11:16:40.815-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Submission Form [193]
+11:16:40.826-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Assignment for Checking [193]
+11:16:40.831-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Checking Form [193]
+11:16:40.835-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Bill Receive By Treasury [193]
+11:16:40.840-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create Bill Payment By Treasury [193]
+11:16:40.852-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Summary Report [193]
+11:16:40.853-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process In House Purchase and Payment Report [193]
+11:16:40.853-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Summary Report [193]
+11:16:40.857-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Goods Received Note [193]
+11:16:40.857-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Goods Receive Note Report [193]
+11:16:40.857-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Category Wise Purchase Detail Report [193]
+11:16:40.857-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Accounts Payable & Bank Payment For Finance [193]
+11:16:40.857-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Comparative Statement Report [193]
+11:16:40.858-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Inventory Transaction Detail Report [193]
+11:16:40.858-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Partner Payment Detail [193]
+11:16:40.858-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Product Transaction Report [193]
+11:16:40.859-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Chart of Accounts [193]
+11:16:40.864-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Form [193]
+11:16:40.868-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From PR [193]
+11:16:40.872-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Document Approval Form [193]
+11:16:40.877-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create PO From RFQ [193]
+11:16:40.881-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Create RFQ From PR [193]
+11:16:40.886-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form RFQ Response Entry [193]
+11:16:40.886-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process BPartnerAddProcess [193]
+11:16:40.886-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process ProductAddProcess [193]
+11:16:40.891-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form View Assigned Requisition [193]
+11:16:40.895-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Requisition Assignment Form [193]
+11:16:40.895-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Acknowledgement Receipt(Bill Submission) [193]
+11:16:40.900-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Asset Assignment and Transfer [193]
+11:16:40.904-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form testtest [193]
+11:16:40.904-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Operating Expenses Report [193]
+11:16:41.009-----------> MRole.getFormAccess: Role System Administrator has assigned access incompatible form Route View Form based FO [193]
+11:16:44.613-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Parent Report [493]
+11:16:44.614-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Group Defaults [493]
+11:16:44.615-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Depreciation Table [493]
+11:16:44.615-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Convention Report [493]
+11:16:44.615-----------> MRole.getProcessAccess: Role System Administrator has assigned access incompatible process Asset Depreciation Method [493]
+11:16:44.657===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [493]
+11:16:45.105===========> MTree.loadNodes: Nodes w/o parent - adding to root - [Bill Submission Form, Bill Assignment For Checking Form, Bill Checking Form, Bill Receive By Treasury, Create Bill Payment By Treasury] [493]
+11:17:33.763-----------> RequiredPluginValidator.frameworkEvent: DS Listener - OSGi Framework Error: Exception in org.apache.felix.scr.impl.manager.SingleComponentManager.getService() [24]
+11:17:56.976-----------> GridTable.createSelectSql: Failed to parse where clause. whereClause=(AD_Column.AD_Reference_Value_ID=@AD_Reference_ID@) AND  2=3 [193]
+11:17:57.414-----------> GridTable.createSelectSql: Failed to parse where clause. whereClause=(AD_Column.AD_Reference_Value_ID=@AD_Reference_ID@) AND  2=3 [493]
+11:20:45.692===========> MLookupFactory.getLookup_Table: getLookup_Table - T_Bill_Checking: WHERE should be fully qualified: Bill_Number [193]
+11:21:06.315===========> MLookupFactory.getLookup_TableDirEmbed: No Identifier records found: Checked_By_ID [189]
+11:21:06.568===========> InfoGeneralPanel.testCount: SELECT COUNT(*) FROM T_Bill_Checking WHERE T_Bill_Checking.IsActive='Y' AND  ((Bill_Number)) AND UPPER(T_Bill_Checking.Name) LIKE ? AND T_Bill_Checking.AD_Client_ID IN(0,1000000) AND (T_Bill_Checking.AD_Org_ID IN (0,1000003,1000004,1000005,1000006,1000000,1000001,1000002,1000007,1000008)) AND  (T_Bill_Checking.T_Bill_Checking_ID IS NULL OR T_Bill_Checking.T_Bill_Checking_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=1000154 AND AD_User_ID<>1000001 AND IsActive='Y'))  [189]
+org.postgresql.util.PSQLException: ERROR: argument of AND must be type boolean, not type character varying
+  Position: 80; State=42804; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.adempiere.webui.panel.InfoPanel.testCount(InfoPanel.java:1624)
+	at org.adempiere.webui.panel.InfoGeneralPanel.processQueryValue(InfoGeneralPanel.java:188)
+	at org.adempiere.webui.panel.InfoGeneralPanel.<init>(InfoGeneralPanel.java:125)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:141)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:64)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:217)
+	at org.adempiere.webui.factory.InfoManager.lambda$1(InfoManager.java:86)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:151)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:94)
+	at org.adempiere.webui.editor.WSearchEditor.actionText(WSearchEditor.java:521)
+	at org.adempiere.webui.editor.WSearchEditor.onEvent(WSearchEditor.java:395)
+
+11:21:06.614===========> InfoGeneralPanel.testCount: SELECT COUNT(*) FROM T_Bill_Checking WHERE T_Bill_Checking.IsActive='Y' AND  ((Bill_Number)) AND UPPER(T_Bill_Checking.Value) LIKE ? AND T_Bill_Checking.AD_Client_ID IN(0,1000000) AND (T_Bill_Checking.AD_Org_ID IN (0,1000003,1000004,1000005,1000006,1000000,1000001,1000002,1000007,1000008)) AND  (T_Bill_Checking.T_Bill_Checking_ID IS NULL OR T_Bill_Checking.T_Bill_Checking_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=1000154 AND AD_User_ID<>1000001 AND IsActive='Y'))  [189]
+org.postgresql.util.PSQLException: ERROR: argument of AND must be type boolean, not type character varying
+  Position: 80; State=42804; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.adempiere.webui.panel.InfoPanel.testCount(InfoPanel.java:1624)
+	at org.adempiere.webui.panel.InfoGeneralPanel.processQueryValue(InfoGeneralPanel.java:188)
+	at org.adempiere.webui.panel.InfoGeneralPanel.<init>(InfoGeneralPanel.java:125)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:141)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:64)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:217)
+	at org.adempiere.webui.factory.InfoManager.lambda$1(InfoManager.java:86)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:151)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:94)
+	at org.adempiere.webui.editor.WSearchEditor.actionText(WSearchEditor.java:521)
+	at org.adempiere.webui.editor.WSearchEditor.onEvent(WSearchEditor.java:395)
+
+11:21:06.667===========> InfoGeneralPanel.testCount: SELECT COUNT(*) FROM T_Bill_Checking WHERE T_Bill_Checking.IsActive='Y' AND  ((Bill_Number)) AND UPPER(T_Bill_Checking.DocumentNo) LIKE ? AND T_Bill_Checking.AD_Client_ID IN(0,1000000) AND (T_Bill_Checking.AD_Org_ID IN (0,1000003,1000004,1000005,1000006,1000000,1000001,1000002,1000007,1000008)) AND  (T_Bill_Checking.T_Bill_Checking_ID IS NULL OR T_Bill_Checking.T_Bill_Checking_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=1000154 AND AD_User_ID<>1000001 AND IsActive='Y'))  [189]
+org.postgresql.util.PSQLException: ERROR: argument of AND must be type boolean, not type character varying
+  Position: 80; State=42804; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.adempiere.webui.panel.InfoPanel.testCount(InfoPanel.java:1624)
+	at org.adempiere.webui.panel.InfoGeneralPanel.processQueryValue(InfoGeneralPanel.java:188)
+	at org.adempiere.webui.panel.InfoGeneralPanel.<init>(InfoGeneralPanel.java:125)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:141)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:64)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:217)
+	at org.adempiere.webui.factory.InfoManager.lambda$1(InfoManager.java:86)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:151)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:94)
+	at org.adempiere.webui.editor.WSearchEditor.actionText(WSearchEditor.java:521)
+	at org.adempiere.webui.editor.WSearchEditor.onEvent(WSearchEditor.java:395)
+
+11:21:06.729===========> InfoGeneralPanel.testCount: SELECT COUNT(*) FROM T_Bill_Checking WHERE T_Bill_Checking.IsActive='Y' AND  ((Bill_Number)) AND UPPER(T_Bill_Checking.accuracy_rqacmnt) LIKE ? AND T_Bill_Checking.AD_Client_ID IN(0,1000000) AND (T_Bill_Checking.AD_Org_ID IN (0,1000003,1000004,1000005,1000006,1000000,1000001,1000002,1000007,1000008)) AND  (T_Bill_Checking.T_Bill_Checking_ID IS NULL OR T_Bill_Checking.T_Bill_Checking_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=1000154 AND AD_User_ID<>1000001 AND IsActive='Y'))  [189]
+org.postgresql.util.PSQLException: ERROR: argument of AND must be type boolean, not type character varying
+  Position: 80; State=42804; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.adempiere.webui.panel.InfoPanel.testCount(InfoPanel.java:1624)
+	at org.adempiere.webui.panel.InfoGeneralPanel.processQueryValue(InfoGeneralPanel.java:188)
+	at org.adempiere.webui.panel.InfoGeneralPanel.<init>(InfoGeneralPanel.java:125)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:141)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:64)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:217)
+	at org.adempiere.webui.factory.InfoManager.lambda$1(InfoManager.java:86)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:151)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:94)
+	at org.adempiere.webui.editor.WSearchEditor.actionText(WSearchEditor.java:521)
+	at org.adempiere.webui.editor.WSearchEditor.onEvent(WSearchEditor.java:395)
+
+11:21:06.860===========> InfoGeneralPanel.testCount: SELECT COUNT(*) FROM T_Bill_Checking WHERE T_Bill_Checking.IsActive='Y' AND  ((Bill_Number)) AND UPPER(T_Bill_Checking.Name) LIKE ? AND T_Bill_Checking.AD_Client_ID IN(0,1000000) AND (T_Bill_Checking.AD_Org_ID IN (0,1000003,1000004,1000005,1000006,1000000,1000001,1000002,1000007,1000008)) AND  (T_Bill_Checking.T_Bill_Checking_ID IS NULL OR T_Bill_Checking.T_Bill_Checking_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=1000154 AND AD_User_ID<>1000001 AND IsActive='Y'))  [189]
+org.postgresql.util.PSQLException: ERROR: argument of AND must be type boolean, not type character varying
+  Position: 80; State=42804; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.adempiere.webui.panel.InfoPanel.testCount(InfoPanel.java:1624)
+	at org.adempiere.webui.panel.InfoPanel.executeQuery(InfoPanel.java:758)
+	at org.adempiere.webui.panel.InfoGeneralPanel.<init>(InfoGeneralPanel.java:161)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:141)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:64)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:217)
+	at org.adempiere.webui.factory.InfoManager.lambda$1(InfoManager.java:86)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:151)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:94)
+	at org.adempiere.webui.editor.WSearchEditor.actionText(WSearchEditor.java:521)
+	at org.adempiere.webui.editor.WSearchEditor.onEvent(WSearchEditor.java:395)
+
+11:22:51.501===========> MLookupFactory.getLookup_TableDirEmbed: No Identifier records found: Checked_By_ID [493]
+11:23:00.001===========> InfoGeneralPanel.testCount: SELECT COUNT(*) FROM T_Bill_Checking WHERE T_Bill_Checking.IsActive='Y' AND  ((Bill_Number)) AND T_Bill_Checking.AD_Client_ID IN(0,1000000) AND (T_Bill_Checking.AD_Org_ID IN (0,1000003,1000004,1000005,1000006,1000000,1000001,1000002,1000007,1000008)) AND  (T_Bill_Checking.T_Bill_Checking_ID IS NULL OR T_Bill_Checking.T_Bill_Checking_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=1000154 AND AD_User_ID<>1000001 AND IsActive='Y'))  [493]
+org.postgresql.util.PSQLException: ERROR: argument of AND must be type boolean, not type character varying
+  Position: 80; State=42804; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.adempiere.webui.panel.InfoPanel.testCount(InfoPanel.java:1624)
+	at org.adempiere.webui.panel.InfoPanel.executeQuery(InfoPanel.java:758)
+	at org.adempiere.webui.panel.InfoPanel.onQueryCallback(InfoPanel.java:2910)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+
+11:23:11.799===========> MLookupFactory.getLookup_TableDirEmbed: No Identifier records found: Checked_By_ID [189]
+11:23:14.177===========> InfoGeneralPanel.testCount: SELECT COUNT(*) FROM T_Bill_Checking WHERE T_Bill_Checking.IsActive='Y' AND  ((Bill_Number)) AND T_Bill_Checking.AD_Client_ID IN(0,1000000) AND (T_Bill_Checking.AD_Org_ID IN (0,1000003,1000004,1000005,1000006,1000000,1000001,1000002,1000007,1000008)) AND  (T_Bill_Checking.T_Bill_Checking_ID IS NULL OR T_Bill_Checking.T_Bill_Checking_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=1000154 AND AD_User_ID<>1000001 AND IsActive='Y'))  [189]
+org.postgresql.util.PSQLException: ERROR: argument of AND must be type boolean, not type character varying
+  Position: 80; State=42804; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.adempiere.webui.panel.InfoPanel.testCount(InfoPanel.java:1624)
+	at org.adempiere.webui.panel.InfoPanel.executeQuery(InfoPanel.java:758)
+	at org.adempiere.webui.panel.InfoPanel.onQueryCallback(InfoPanel.java:2910)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+
+11:25:09.099===========> MLookupFactory.getLookup_TableDirEmbed: No Identifier records found: Checked_By_ID [493]
+11:25:09.322===========> InfoGeneralPanel.testCount: SELECT COUNT(*) FROM T_Bill_Checking WHERE T_Bill_Checking.IsActive='Y' AND  ((Bill_Number)) AND UPPER(T_Bill_Checking.Name) LIKE ? AND T_Bill_Checking.AD_Client_ID IN(0,1000000) AND (T_Bill_Checking.AD_Org_ID IN (0,1000003,1000004,1000005,1000006,1000000,1000001,1000002,1000007,1000008)) AND  (T_Bill_Checking.T_Bill_Checking_ID IS NULL OR T_Bill_Checking.T_Bill_Checking_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=1000154 AND AD_User_ID<>1000001 AND IsActive='Y'))  [493]
+org.postgresql.util.PSQLException: ERROR: argument of AND must be type boolean, not type character varying
+  Position: 80; State=42804; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.adempiere.webui.panel.InfoPanel.testCount(InfoPanel.java:1624)
+	at org.adempiere.webui.panel.InfoGeneralPanel.processQueryValue(InfoGeneralPanel.java:188)
+	at org.adempiere.webui.panel.InfoGeneralPanel.<init>(InfoGeneralPanel.java:125)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:141)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:64)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:217)
+	at org.adempiere.webui.factory.InfoManager.lambda$1(InfoManager.java:86)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:151)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:94)
+	at org.adempiere.webui.editor.WSearchEditor.actionText(WSearchEditor.java:521)
+	at org.adempiere.webui.editor.WSearchEditor.onEvent(WSearchEditor.java:395)
+
+11:25:09.360===========> InfoGeneralPanel.testCount: SELECT COUNT(*) FROM T_Bill_Checking WHERE T_Bill_Checking.IsActive='Y' AND  ((Bill_Number)) AND UPPER(T_Bill_Checking.Value) LIKE ? AND T_Bill_Checking.AD_Client_ID IN(0,1000000) AND (T_Bill_Checking.AD_Org_ID IN (0,1000003,1000004,1000005,1000006,1000000,1000001,1000002,1000007,1000008)) AND  (T_Bill_Checking.T_Bill_Checking_ID IS NULL OR T_Bill_Checking.T_Bill_Checking_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=1000154 AND AD_User_ID<>1000001 AND IsActive='Y'))  [493]
+org.postgresql.util.PSQLException: ERROR: argument of AND must be type boolean, not type character varying
+  Position: 80; State=42804; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.adempiere.webui.panel.InfoPanel.testCount(InfoPanel.java:1624)
+	at org.adempiere.webui.panel.InfoGeneralPanel.processQueryValue(InfoGeneralPanel.java:188)
+	at org.adempiere.webui.panel.InfoGeneralPanel.<init>(InfoGeneralPanel.java:125)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:141)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:64)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:217)
+	at org.adempiere.webui.factory.InfoManager.lambda$1(InfoManager.java:86)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:151)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:94)
+	at org.adempiere.webui.editor.WSearchEditor.actionText(WSearchEditor.java:521)
+	at org.adempiere.webui.editor.WSearchEditor.onEvent(WSearchEditor.java:395)
+
+11:25:09.451===========> InfoGeneralPanel.testCount: SELECT COUNT(*) FROM T_Bill_Checking WHERE T_Bill_Checking.IsActive='Y' AND  ((Bill_Number)) AND UPPER(T_Bill_Checking.DocumentNo) LIKE ? AND T_Bill_Checking.AD_Client_ID IN(0,1000000) AND (T_Bill_Checking.AD_Org_ID IN (0,1000003,1000004,1000005,1000006,1000000,1000001,1000002,1000007,1000008)) AND  (T_Bill_Checking.T_Bill_Checking_ID IS NULL OR T_Bill_Checking.T_Bill_Checking_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=1000154 AND AD_User_ID<>1000001 AND IsActive='Y'))  [493]
+org.postgresql.util.PSQLException: ERROR: argument of AND must be type boolean, not type character varying
+  Position: 80; State=42804; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.adempiere.webui.panel.InfoPanel.testCount(InfoPanel.java:1624)
+	at org.adempiere.webui.panel.InfoGeneralPanel.processQueryValue(InfoGeneralPanel.java:188)
+	at org.adempiere.webui.panel.InfoGeneralPanel.<init>(InfoGeneralPanel.java:125)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:141)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:64)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:217)
+	at org.adempiere.webui.factory.InfoManager.lambda$1(InfoManager.java:86)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:151)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:94)
+	at org.adempiere.webui.editor.WSearchEditor.actionText(WSearchEditor.java:521)
+	at org.adempiere.webui.editor.WSearchEditor.onEvent(WSearchEditor.java:395)
+
+11:25:09.492===========> InfoGeneralPanel.testCount: SELECT COUNT(*) FROM T_Bill_Checking WHERE T_Bill_Checking.IsActive='Y' AND  ((Bill_Number)) AND UPPER(T_Bill_Checking.accuracy_rqacmnt) LIKE ? AND T_Bill_Checking.AD_Client_ID IN(0,1000000) AND (T_Bill_Checking.AD_Org_ID IN (0,1000003,1000004,1000005,1000006,1000000,1000001,1000002,1000007,1000008)) AND  (T_Bill_Checking.T_Bill_Checking_ID IS NULL OR T_Bill_Checking.T_Bill_Checking_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=1000154 AND AD_User_ID<>1000001 AND IsActive='Y'))  [493]
+org.postgresql.util.PSQLException: ERROR: argument of AND must be type boolean, not type character varying
+  Position: 80; State=42804; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.adempiere.webui.panel.InfoPanel.testCount(InfoPanel.java:1624)
+	at org.adempiere.webui.panel.InfoGeneralPanel.processQueryValue(InfoGeneralPanel.java:188)
+	at org.adempiere.webui.panel.InfoGeneralPanel.<init>(InfoGeneralPanel.java:125)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:141)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:64)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:217)
+	at org.adempiere.webui.factory.InfoManager.lambda$1(InfoManager.java:86)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:151)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:94)
+	at org.adempiere.webui.editor.WSearchEditor.actionText(WSearchEditor.java:521)
+	at org.adempiere.webui.editor.WSearchEditor.onEvent(WSearchEditor.java:395)
+
+11:25:09.600===========> InfoGeneralPanel.testCount: SELECT COUNT(*) FROM T_Bill_Checking WHERE T_Bill_Checking.IsActive='Y' AND  ((Bill_Number)) AND UPPER(T_Bill_Checking.Name) LIKE ? AND T_Bill_Checking.AD_Client_ID IN(0,1000000) AND (T_Bill_Checking.AD_Org_ID IN (0,1000003,1000004,1000005,1000006,1000000,1000001,1000002,1000007,1000008)) AND  (T_Bill_Checking.T_Bill_Checking_ID IS NULL OR T_Bill_Checking.T_Bill_Checking_ID NOT IN (SELECT Record_ID FROM AD_Private_Access WHERE AD_Table_ID=1000154 AND AD_User_ID<>1000001 AND IsActive='Y'))  [493]
+org.postgresql.util.PSQLException: ERROR: argument of AND must be type boolean, not type character varying
+  Position: 80; State=42804; ErrorCode=0
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeQuery(PgPreparedStatement.java:137)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at jdk.internal.reflect.GeneratedMethodAccessor28.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.compiere.db.StatementProxy.invoke(StatementProxy.java:142)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.executeQuery(Unknown Source)
+	at org.adempiere.webui.panel.InfoPanel.testCount(InfoPanel.java:1624)
+	at org.adempiere.webui.panel.InfoPanel.executeQuery(InfoPanel.java:758)
+	at org.adempiere.webui.panel.InfoGeneralPanel.<init>(InfoGeneralPanel.java:161)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:141)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:64)
+	at org.adempiere.webui.factory.DefaultInfoFactory.create(DefaultInfoFactory.java:217)
+	at org.adempiere.webui.factory.InfoManager.lambda$1(InfoManager.java:86)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:151)
+	at org.adempiere.webui.factory.InfoManager.create(InfoManager.java:94)
+	at org.adempiere.webui.editor.WSearchEditor.actionText(WSearchEditor.java:521)
+	at org.adempiere.webui.editor.WSearchEditor.onEvent(WSearchEditor.java:395)
+
+11:25:13.995-----------> DefaultProcessFactory.newProcessInstance: /u01/adempiereReports/Acknowledgement_Receipt_Bill_Submission.jasper [242]
+java.lang.ClassNotFoundException: /u01/adempiereReports/Acknowledgement_Receipt_Bill_Submission.jasper cannot be found by org.adempiere.base_12.0.0.qualifier
+	at org.eclipse.osgi.internal.loader.BundleLoader.generateException(BundleLoader.java:541)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass0(BundleLoader.java:536)
+	at org.eclipse.osgi.internal.loader.BundleLoader.findClass(BundleLoader.java:416)
+	at org.eclipse.osgi.internal.loader.ModuleClassLoader.loadClass(ModuleClassLoader.java:168)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	at org.adempiere.base.DefaultProcessFactory.newProcessInstance(DefaultProcessFactory.java:65)
+	at org.adempiere.base.Core.getProcess(Core.java:197)
+	at org.adempiere.util.ProcessUtil.startJavaProcess(ProcessUtil.java:162)
+	at org.compiere.apps.AbstractProcessCtl.startProcess(AbstractProcessCtl.java:362)
+	at org.compiere.apps.AbstractProcessCtl.run(AbstractProcessCtl.java:207)
+	at org.adempiere.webui.apps.WProcessCtl.process(WProcessCtl.java:226)
+	at org.adempiere.webui.apps.AbstractProcessDialog$ProcessDialogRunnable.doRun(AbstractProcessDialog.java:1371)
+	at org.adempiere.util.ContextRunnable.run(ContextRunnable.java:53)
+	at org.adempiere.webui.apps.DesktopRunnable.run(DesktopRunnable.java:66)
+
